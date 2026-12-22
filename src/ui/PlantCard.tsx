@@ -94,6 +94,8 @@ interface Props {
   onCopy?: () => void;
   onEdit?: () => void;
   onDelete?: () => void;
+  onRestore?: () => void;
+  deleteLabel?: string;
   /** Opens the plan to put this plant in a bed. */
   onPlant?: () => void;
   /** Whether it's on your Want to grow list, and a way to change that. */
@@ -110,7 +112,7 @@ interface Props {
   month: number;
 }
 
-export function PlantCard({ plant: p, byId, open, onCopy, onEdit, onDelete, onPlant, sowing, where, onShow, onCheck, month, seeds, editor = false }: Props) {
+export function PlantCard({ plant: p, byId, open, onCopy, onEdit, onDelete, onRestore, deleteLabel, onPlant, sowing, where, onShow, onCheck, month, seeds, editor = false }: Props) {
   const app = useApp();
   const c = p.conditions;
   const s = p.size;
@@ -193,12 +195,19 @@ export function PlantCard({ plant: p, byId, open, onCopy, onEdit, onDelete, onPl
             Edit
           </button>
         )}
+        {onRestore && (
+          <button type="button" class="btn btn-primary" onClick={onRestore}>
+            Bring back
+          </button>
+        )}
         {onDelete && (
           <button type="button" class="btn btn-danger" onClick={onDelete}>
-            Delete
+            {deleteLabel ?? 'Delete'}
           </button>
         )}
       </div>
+
+      {p.retired && <p class="muted small">Retired: hidden from your plant lists, kept for past plantings and harvests.</p>}
 
       {notNow(p, month) && <p class="not-now small">{notNow(p, month)}</p>}
 

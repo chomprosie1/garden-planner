@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { Heart } from '../Heart';
-import { blankPlant, canSowIn, copyAsUserPlant, deleteUserPlant, emptyFilter, saveUserPlant, usesOf, type PlantFilter } from '../../library/library';
+import { blankPlant, canSowIn, copyAsUserPlant, deleteUserPlant, emptyFilter, restoreUserPlant, retireUserPlant, saveUserPlant, usesOf, type PlantFilter } from '../../library/library';
 import { beginnerOrder, isEasy, splitCore } from '../../library/order';
 import { plantHere } from '../../lifecycle/growth';
 import { plantCount, searchPlants } from '../search';
@@ -107,13 +107,27 @@ export function Plants({ store, garden, userPlants, go, openId = null, clearOpen
   };
   /** "planting" for one, "3 plantings" for more: after "with its". */
   const its = (n: number, one: string) => (n === 1 ? one : `${n} ${one}s`);
+  const hasHistory = (id: string) => {
+    const uses = usesOf(store.get(), id);
+    return uses.past > 0 || garden.plantings.some((pl) => pl.plantId === id && (pl.picks?.length ?? 0) > 0);
+  };
+  const retired = useMemo(() => userPlants.filter((p) => p.retired), [userPlants]);
   const remove = (p: Plant) => {
+    if (!p.retired && hasHistory(p.id)) {
+      store.apply(retireUserPlant(p.id));
+      setPanel(null);
+      return app.notify(`“${p.commonName}” retired: hidden from your lists, with its history kept.`, { undo: true });
+    }
     const uses = usesOf(store.get(), p.id);
     const went = [uses.plantings && its(uses.plantings, 'planting'), uses.past && its(uses.past, 'past planting'), uses.trays && its(uses.trays, 'tray')].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' and $1');
     if (went && !window.confirm(`Delete “${p.commonName}” and its ${went} in this garden? You can still undo straight after.`)) return;
     store.apply(deleteUserPlant(p.id));
     setPanel(null);
     app.notify(`"${p.commonName}" deleted${went ? `, with its ${went} in this garden` : ''}.`, { undo: true });
+  };
+  const restore = (p: Plant) => {
+    store.apply(restoreUserPlant(p.id));
+    app.notify(`“${p.commonName}” is back in your lists.`, { undo: true });
   };
   /** Where a plant is growing on the plan: "Veg bed", "Bed two". */
   const whereGrowing = (id: string) => {
@@ -211,6 +225,12 @@ export function Plants({ store, garden, userPlants, go, openId = null, clearOpen
           <ul class="plant-list">{more.map((p) => row(p))}</ul>
         </MorePlants>
       )}
+      {retired.length > 0 && (
+        <details class="more-plants">
+          <summary>Retired plants ({retired.length})</summary>
+          <ul class="plant-list">{retired.map((p) => row(p))}</ul>
+        </details>
+      )}
       {library && results.length === 0 && (
         <p class="muted">{wantOnly && !wanted.length ? (garden.wishlist.length ? 'Everything on your list is in the garden.' : 'Nothing on your list yet. Tap the heart on a plant you’d like to grow.') : 'No plants match. Try fewer words or clear a filter.'}</p>
       )}
@@ -235,7 +255,15 @@ export function Plants({ store, garden, userPlants, go, openId = null, clearOpen
         {...(editor && checkPlant && !current.userAdded && !current.verified ? { onCheck: () => checkPlant(current.id) } : {})}
         sowing={{ listed: onWishlist(garden, current.id), toggle: () => store.apply(updateGarden((g) => toggleWishlist(g, current.id))) }}
         {...(current.userAdded
-          ? { onEdit: () => setPanel({ kind: 'form', plant: current }), onDelete: () => remove(current) }
+          ? {
+              onEdit: () => setPanel({ kind: 'form', plant: current }),
+              onDelete: () => remove(current),
+              ...(current.retired
+                ? { onRestore: () => restore(current), deleteLabel: 'Delete forever' }
+                : hasHistory(current.id)
+                  ? { deleteLabel: 'Retire' }
+                  : {}),
+            }
           : { onCopy: () => setPanel({ kind: 'form', plant: copyAsUserPlant(current) }) })}
       />
     ) : null;

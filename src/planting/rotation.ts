@@ -449,6 +449,7 @@ function nextOf(g: Garden, plant: Plant, pl: Planting, bed: Feature, move: (p: P
   if (pl.size) next.size = pl.size;
   if (pl.spreadMm) next.spreadMm = pl.spreadMm;
   if (pl.heightMm) next.heightMm = pl.heightMm;
+  if (pl.variety) next.variety = pl.variety;
   if (pl.batch) next.batch = { ...pl.batch, group: `${pl.batch.group}-${year}` };
   // The same day next year as it was sown (or planted, if it's bought as a plant); never before today.
   const when = (how === 'none' ? pl.stageDates?.transplanted : pl.sownOn) ?? startOf(pl);

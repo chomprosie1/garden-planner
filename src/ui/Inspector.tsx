@@ -48,12 +48,14 @@ import {
   isContainer,
   isSoftGround,
   plantCount,
+  plantingName,
   plantingStatus,
   plantPositions,
   restorePlanting,
   rowSpacingOf,
   setPlantingMm,
   setPlantingSize,
+  setPlantingVariety,
   SIZE_LABEL,
   sizedPlant,
   spreadOf,
@@ -1184,7 +1186,7 @@ function PlantingPanel(props: Props & { pl: Planting }) {
 
   return (
     <div class="inspector-body">
-      <Heading eyebrow={`${LAYOUT_LABEL[layout]}${bed ? ` in ${placeLabel(bed)}` : ''}`} title={plant.commonName} plant={plant} />
+      <Heading eyebrow={`${LAYOUT_LABEL[layout]}${bed ? ` in ${placeLabel(bed)}` : ''}`} title={plantingName(pl, plant)} plant={plant} />
       <p class="status-line">
         <span class={`status-chip status-${status}`}>
           {stageNow(plant, stage, pl, todayIso())}
@@ -1228,6 +1230,38 @@ function PlantingPanel(props: Props & { pl: Planting }) {
                 )}
                 {mine.length > 0 && <FindingsList findings={mine} {...findingsProps(props)} />}
                 {canEdit && <BatchesSection key={pl.id} store={store} garden={garden} pl={pl} plant={plant} select={(id) => setSelected({ type: 'planting', id })} />}
+                {canEdit && (
+                  <label class="field variety-field">
+                    Variety
+                    <input
+                      type="text"
+                      list={`variety-list-${pl.id}`}
+                      maxLength={80}
+                      defaultValue={pl.variety ?? ''}
+                      key={`${pl.id}:${pl.variety ?? ''}`}
+                      placeholder={plant.variety ?? 'e.g. Sungold, Charlotte'}
+                      onBlur={(e) => {
+                        const next = (e.currentTarget as HTMLInputElement).value.trim();
+                        if (next !== (pl.variety ?? '')) commit((g) => setPlantingVariety(g, rows.map((r) => r.id), next));
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') (e.currentTarget as HTMLInputElement).blur();
+                      }}
+                    />
+                    <datalist id={`variety-list-${pl.id}`}>
+                      {[
+                        ...new Set([
+                          ...(plant.variety ? [plant.variety] : []),
+                          ...(garden.seeds ?? [])
+                            .filter((k) => k.name && (k.plantId === plant.id || (plant.varietyOf && k.plantId === plant.varietyOf)))
+                            .map((k) => k.name!),
+                        ]),
+                      ].map((v) => (
+                        <option key={v} value={v} />
+                      ))}
+                    </datalist>
+                  </label>
+                )}
                 <dl class="facts">
                   <dt>{countWord(plant).replace(/^./, (c) => c.toUpperCase())}</dt>
                   <dd>

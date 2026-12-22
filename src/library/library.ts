@@ -122,6 +122,7 @@ export function filterPlants(plants: Plant[], f: PlantFilter): Plant[] {
   const words = fold(f.query).split(/\s+/).filter(Boolean);
   const scored: { plant: Plant; score: number }[] = [];
   for (const p of plants) {
+    if (p.retired) continue;
     if (f.category !== 'all' && p.category !== f.category) continue;
     // Weeds are only listed when you ask for them: by the Weeds filter, or by name.
     if (f.category === 'all' && p.category === 'weed' && words.length === 0) continue;
@@ -220,6 +221,32 @@ export const usesOf = (s: AppState, id: string) => ({
   past: s.garden.plantings.filter((p) => p.plantId === id && p.removedOn).length,
   trays: (s.garden.trays ?? []).filter((t) => t.plantId === id).length,
 });
+
+/**
+ * Retires one of your own plants: hides it from active lists and pickers while keeping all its plantings, notes,
+ * trays and harvests intact. Takes it off Want to grow. One change, so one Undo brings it back.
+ */
+export const retireUserPlant =
+  (id: string): Change =>
+  (s: AppState) => {
+    if (!s.userPlants.some((x) => x.id === id && !x.retired)) return s;
+    const userPlants = s.userPlants.map((x) => (x.id === id ? { ...x, retired: true } : x));
+    const garden = s.garden.wishlist.includes(id) ? { ...s.garden, wishlist: s.garden.wishlist.filter((w) => w !== id) } : s.garden;
+    return { ...s, userPlants, garden };
+  };
+
+/** Brings a retired plant of your own back into active lists and pickers. */
+export const restoreUserPlant =
+  (id: string): Change =>
+  (s: AppState) => {
+    if (!s.userPlants.some((x) => x.id === id && x.retired)) return s;
+    const userPlants = s.userPlants.map((x) => {
+      if (x.id !== id) return x;
+      const { retired: _gone, ...rest } = x;
+      return rest;
+    });
+    return { ...s, userPlants };
+  };
 
 /**
  * Deletes one of your own plants, and with it, in the open garden, all its plantings, past ones too (with their notes,

@@ -197,14 +197,16 @@ export function shoppingList(g: Garden, plantOf: (id: string) => Plant, today: s
     const when = by ? { buyBy: by } : {};
     if (!by) soon.add(plant.id);
     // With nothing on the plan to count: what a square metre takes, to go by.
+    const varieties = [...new Set(list.map((pl) => pl.variety?.trim()).filter((v): v is string => !!v))];
+    const withVarieties = (label: string) => (varieties.length ? `${label} (${varieties.join(', ')})` : label);
     const perMetre = `about ${Math.max(1, Math.round(1e6 / plant.size.spacingMm ** 2))} a square metre`;
     if (from === 'plants') {
-      items.push({ key: `plant:${plant.id}`, kind: 'plant', name: plant.commonName, plantId: plant.id, amount: n ? plural(n, 'plant', 'plants') : perMetre, note: forWhat, ...when });
+      items.push({ key: `plant:${plant.id}`, kind: 'plant', name: withVarieties(plant.commonName), plantId: plant.id, amount: n ? plural(n, 'plant', 'plants') : perMetre, note: forWhat, ...when });
       continue;
     }
     if (from !== 'seed') {
       const item = bulbItem(plant, from, n, Number(sowOn.slice(5, 7)));
-      items.push({ key: `bulb:${plant.id}`, kind: 'bulb', ...item, amount: item.amount ?? perMetre, plantId: plant.id, note: forWhat, ...when });
+      items.push({ key: `bulb:${plant.id}`, kind: 'bulb', ...item, name: withVarieties(item.name), amount: item.amount ?? perMetre, plantId: plant.id, note: forWhat, ...when });
       continue;
     }
     const bed = list[0] && byId.get(list[0].featureId);
@@ -228,7 +230,7 @@ export function shoppingList(g: Garden, plantOf: (id: string) => Plant, today: s
     const old = packetsFor(g, plant, plantOf).length > good.length && !good.length;
     const note = old ? `The packet in your tin is past its sow-by date by then: fresh seed comes up better. ${forWhat}` : good.length ? `Your tin has about ${plural(have, 'seed', 'seeds')}. ${forWhat}` : forWhat;
     const kind = autumnKind(plant, Number(sowOn.slice(5, 7)));
-    items.push({ key: `seed:${plant.id}`, kind: 'seed', name: `${named(plant, 'seed')}${kind ? `, ${kind}` : ''}`, plantId: plant.id, amount: n ? `for about ${plural(n, 'plant', 'plants')}` : 'a packet', note, ...when });
+    items.push({ key: `seed:${plant.id}`, kind: 'seed', name: withVarieties(`${named(plant, 'seed')}${kind ? `, ${kind}` : ''}`), plantId: plant.id, amount: n ? `for about ${plural(n, 'plant', 'plants')}` : 'a packet', note, ...when });
   }
 
   if (sowUnderCover) items.push({ key: 'compost:seed', kind: 'compost', name: 'Seed compost', amount: 'a bag', note: 'For sowing in trays and modules: finer, and lower in feed, than multi-purpose' });

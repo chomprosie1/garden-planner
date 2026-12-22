@@ -17,6 +17,17 @@ export interface NewsEntry {
 
 export const WHATS_NEW: NewsEntry[] = [
   {
+    id: '2026-12-22-notebook',
+    date: '2026-12-22',
+    title: 'Varieties, a Harvests page, and retiring old plants',
+    items: [
+      'Give any planting a variety name, such as Sungold or Charlotte. It shows on the card, turns up in search, and carries over to your shopping list and next year’s draft.',
+      'A new Harvests page tracks what you’ve picked each year in kg and g, lb and oz, or by count. Find it under Today’s menu or Search.',
+      'Removing one of your own plants that has past plantings or harvests now retires it instead of losing its history. You can bring it back from Retired plants under Plants.',
+    ],
+    tryIt: { label: 'Open Harvests', view: 'harvests' },
+  },
+  {
     id: '2026-12-22-easier-to-find',
     date: '2026-12-22',
     title: 'Easier to find your way round',

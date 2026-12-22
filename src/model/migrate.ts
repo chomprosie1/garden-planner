@@ -1,7 +1,7 @@
 // Brings saved gardens and plants from older versions up to the current shape.
 // Bump SCHEMA_VERSION whenever the saved shape changes, and add a step here.
 
-export const SCHEMA_VERSION = 28;
+export const SCHEMA_VERSION = 29;
 
 type Raw = Record<string, unknown>;
 
@@ -149,6 +149,11 @@ export function migrateGarden(raw: unknown): unknown {
   if (version === 27) {
     g = { ...g, schemaVersion: 28 };
     version = 28;
+  }
+  // v29: variety on plantings, count on picks, and retired on user plants. All optional: nothing to change but the version.
+  if (version === 28) {
+    g = { ...g, schemaVersion: 29 };
+    version = 29;
   }
   return g;
 }

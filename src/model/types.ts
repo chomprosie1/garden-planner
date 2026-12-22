@@ -299,17 +299,21 @@ export interface Planting {
   snoozeUntil?: string;
   /** Planned by next year's draft, for this year (the year it's picked): using the draft again replaces it until it's sown. */
   draft?: number;
+  /** The variety you're growing, e.g. "Sungold" or "Charlotte". */
+  variety?: string;
 }
 
 export const PLANT_SIZES = ['small', 'medium', 'large'] as const;
 export type PlantSize = (typeof PLANT_SIZES)[number];
 
-/** One picking: how much, as a rough size or weighed. */
+/** One picking: how much, as a rough size, weighed, or counted. */
 export interface Pick {
   date: string; // ISO date
-  /** Grams, weighed or from the size. */
+  /** Grams, weighed or from the size (0 when logged by count alone). */
   grams: number;
   size?: PickSize;
+  /** Whole items picked, e.g. 6 courgettes. */
+  count?: number;
 }
 
 export const PICK_SIZES = ['handful', 'bowl', 'basket'] as const;
@@ -424,6 +428,8 @@ export interface Plant {
   lastChecked?: string; // ISO date
   verified: boolean;
   userAdded: boolean;
+  /** Hidden from active lists and pickers, kept so past plantings, notes and harvests stay intact. */
+  retired?: boolean;
 }
 
 /** What a perennial does in winter: keeps its leaves, drops them, or dies back to the ground (bulbs, after flowering). */

@@ -169,17 +169,18 @@ export function Dock({ open, setOpen, plants, plantOf, garden, month, onPlant, o
   }, [forSupport, open]);
   const shown = useMemo(() => {
     if (!plants) return [];
+    const active = plants.filter((p) => !p.retired);
     const q = query.trim().toLowerCase();
     // Typed: plural or not, best match first.
-    if (q) return plants.map((p) => ({ p, score: plantMatches(p, q.split(/\s+/)) })).filter((x): x is { p: Plant; score: number } => x.score !== null).sort((a, b) => b.score - a.score).map((x) => x.p);
-    if (filter === 'now') return beginnerOrder(plants.filter((p) => !p.varietyOf && canSowIn(plantHere(p, garden), month)));
-    if (filter === 'easy') return beginnerOrder(plants.filter((p) => !p.varietyOf && isEasy(p)));
-    if (filter === 'climb') return forSupports(beginnerOrder(plants));
-    if (filter === 'mine') return plants.filter((p) => p.userAdded);
-    if (filter === 'list') return stillWanted(garden, plantOf).map(plantOf);
-    if (filter === 'tin') return [...new Set((garden.seeds ?? []).filter((k) => k.count !== 0).map((k) => k.plantId))].map(plantOf);
-    if (filter === 'all') return beginnerOrder(plants.filter((p) => p.category !== 'weed' && !p.varietyOf));
-    if (filter === 'weeds') return plants.filter((p) => p.category === 'weed');
+    if (q) return active.map((p) => ({ p, score: plantMatches(p, q.split(/\s+/)) })).filter((x): x is { p: Plant; score: number } => x.score !== null).sort((a, b) => b.score - a.score).map((x) => x.p);
+    if (filter === 'now') return beginnerOrder(active.filter((p) => !p.varietyOf && canSowIn(plantHere(p, garden), month)));
+    if (filter === 'easy') return beginnerOrder(active.filter((p) => !p.varietyOf && isEasy(p)));
+    if (filter === 'climb') return forSupports(beginnerOrder(active));
+    if (filter === 'mine') return active.filter((p) => p.userAdded);
+    if (filter === 'list') return stillWanted(garden, plantOf).map(plantOf).filter((p) => !p.retired);
+    if (filter === 'tin') return [...new Set((garden.seeds ?? []).filter((k) => k.count !== 0).map((k) => k.plantId))].map(plantOf).filter((p) => !p.retired);
+    if (filter === 'all') return beginnerOrder(active.filter((p) => p.category !== 'weed' && !p.varietyOf));
+    if (filter === 'weeds') return active.filter((p) => p.category === 'weed');
     return [];
   }, [plants, query, filter, month, garden.wishlist, garden.seeds, garden.plantings, garden.latitude, garden.longitude, garden.heightM, garden.frostHollow, garden.lastFrost]);
   // Beyond the core 150, plants wait under More plants until they're checked: in the lists by kind, not a search or your own lists.

@@ -79,7 +79,7 @@ export interface Extra {
   /** A photo, by id, on the note. */
   photo?: string;
   /** How much was picked. */
-  pick?: { size?: PickSize; grams?: number };
+  pick?: { size?: PickSize; grams?: number; count?: number };
 }
 
 /** Records what happened on a date, with a note, a photo and how much was picked if there are any, as one edit. */

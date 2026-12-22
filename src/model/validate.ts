@@ -145,9 +145,19 @@ export function validateGarden(g: unknown): string[] {
       need(p.sowBy === undefined || (isStr(p.sowBy) && /^\d{4}-\d{2}-\d{2}$/.test(p.sowBy)), `${at}.sowBy must be a date.`);
       need(
         p.picks === undefined ||
-          (Array.isArray(p.picks) && p.picks.every((k) => isObject(k) && isStr(k.date) && isNum(k.grams) && (k.grams as number) >= 0 && (k.size === undefined || oneOf(PICK_SIZES, k.size)))),
-        `${at}.picks must each have a date and grams.`,
+          (Array.isArray(p.picks) &&
+            p.picks.every(
+              (k) =>
+                isObject(k) &&
+                isStr(k.date) &&
+                isNum(k.grams) &&
+                (k.grams as number) >= 0 &&
+                (k.size === undefined || oneOf(PICK_SIZES, k.size)) &&
+                (k.count === undefined || (Number.isInteger(k.count) && (k.count as number) >= 1 && (k.count as number) <= 100000)),
+            )),
+        `${at}.picks must each have a date and grams (or a count).`,
       );
+      need(p.variety === undefined || (isStr(p.variety) && p.variety.length <= 80), `${at}.variety must be text.`);
       need(
         p.batch === undefined ||
           (isObject(p.batch) && isStr(p.batch.group) && Number.isInteger(p.batch.n) && Number.isInteger(p.batch.of) && (p.batch.n as number) >= 1 && (p.batch.n as number) <= (p.batch.of as number)),
@@ -350,6 +360,7 @@ export function validatePlant(p: unknown): string[] {
   }
   if (p.varietyOf !== undefined) need(isStr(p.varietyOf) && isStr(p.variety) && (p.variety as string).trim().length > 0, 'a variety needs the plant it is a variety of and its name.');
   if (p.basedOn !== undefined) need(isStr(p.basedOn), 'basedOn must be the id of the plant it was copied from.');
+  if (p.retired !== undefined) need(typeof p.retired === 'boolean', 'retired must be true or false.');
   if (p.feeding !== undefined) {
     const f = p.feeding;
     need(

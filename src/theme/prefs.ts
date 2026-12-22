@@ -3,7 +3,7 @@
 
 import { LOOK_IDS, type LookId } from './looks';
 
-export const VIEWS = ['home', 'plan', 'plants', 'month', 'notes', 'settings', 'check', 'shed', 'new', 'profile', 'help'] as const;
+export const VIEWS = ['home', 'plan', 'plants', 'month', 'notes', 'harvests', 'settings', 'check', 'shed', 'new', 'profile', 'help'] as const;
 export type View = (typeof VIEWS)[number];
 
 /** What each screen is called in the address bar: Today, Garden and Shed are the tabs' names. Old names still work. */
@@ -13,6 +13,7 @@ export const VIEW_HASH: Record<View, string> = {
   plants: 'plants',
   month: 'month',
   notes: 'journal',
+  harvests: 'harvests',
   settings: 'settings',
   check: 'check',
   shed: 'shed',
@@ -107,6 +108,8 @@ export interface Prefs {
   draftPlants: boolean;
   /** Checks you've said are fine ("I know, it's fine"), by the check's id: not raised again on this device. */
   dismissedChecks: string[];
+  /** How harvest weights are shown on the Harvests page: metric (kg / g) or imperial (lb & oz). */
+  weightUnit: 'metric' | 'imperial';
 }
 
 /** Preferences as the screen uses them: high contrast has no photos, as words over a photo are what it's there to avoid. */
@@ -161,6 +164,7 @@ export function defaultPrefs(): Prefs {
     feeding: true,
     draftPlants: false,
     dismissedChecks: [],
+    weightUnit: 'metric',
   };
 }
 
@@ -233,6 +237,7 @@ export function sanitisePrefs(raw: unknown): Prefs {
     feeding: r.feeding !== false,
     draftPlants: r.draftPlants === true,
     dismissedChecks: Array.isArray(r.dismissedChecks) ? r.dismissedChecks.filter((x): x is string => typeof x === 'string').slice(-500) : [],
+    weightUnit: oneOf(['metric', 'imperial'] as const, r.weightUnit, d.weightUnit),
   };
 }
 

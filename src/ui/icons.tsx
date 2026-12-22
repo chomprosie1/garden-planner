@@ -46,6 +46,7 @@ const PATHS = {
   film: 'M4 5h16v14H4zM4 9h16M4 15h16M8 5v4M16 5v4M8 15v4M16 15v4',
   camera: 'M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z',
   paste: 'M8 4h8v3H8zM6 5H5v16h14V5h-1M9 12h6M9 16h4',
+  basket: 'M5 10h14l-1.5 9h-11zM3 10h18M8 10l4-6 4 6M10 14v2M14 14v2',
 } as const;
 
 export type IconName = keyof typeof PATHS;

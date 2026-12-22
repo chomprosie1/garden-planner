@@ -7235,7 +7235,7 @@ summary {
 }
 .home-shortcuts {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 0.65rem;
 }
 .home-shortcut {
@@ -7262,6 +7262,66 @@ summary {
 .home-shortcut strong {
   font-size: 0.95rem;
   font-weight: 600;
+}
+/* Release 58: Harvests page and variety field. */
+.variety-field {
+  margin-bottom: 0.6rem;
+}
+.harvest-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+}
+.harvest-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+.harvest-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.harvest-stat strong {
+  font-size: 1.2rem;
+}
+.harvest-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.harvest-crops,
+.harvest-log {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.harvest-crop-row,
+.harvest-log-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-block: 0.35rem;
+  border-bottom: 1px solid var(--border);
+}
+.harvest-crop-row:last-child,
+.harvest-log-row:last-child {
+  border-bottom: 0;
+}
+.harvest-crop-main,
+.harvest-log-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.harvest-amount {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.harvest-unit-toggle {
+  margin-left: auto;
 }
 @media (max-width: 700px) {
   .toolbar {

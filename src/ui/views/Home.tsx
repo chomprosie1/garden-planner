@@ -80,6 +80,7 @@ export function Home({ store, garden, userPlants, prefs, prefsStore, startHere =
   const more: MenuItem[] = [
     { label: `All ${season.name} jobs`, icon: 'month', onSelect: () => app.go('month') },
     { label: 'Garden journal', icon: 'notes', onSelect: () => app.go('notes') },
+    { label: 'Harvests', icon: 'basket', onSelect: () => app.go('harvests') },
     ...(wrapped ? [{ label: 'Your season, wrapped', onSelect: () => app.openWrapped() }] : []),
     ...(canInstall() ? [{ label: 'Put it on your home screen', onSelect: () => setInstallAsked(true) }] : []),
     ...(setupLeft(garden, prefs, today) ? [{ label: 'Getting started', onSelect: () => setSetupAsked(true) }] : []),
@@ -227,6 +228,20 @@ export function Home({ store, garden, userPlants, prefs, prefsStore, startHere =
               <span>
                 <strong>Garden journal</strong>
                 <span class="muted small">{garden.notes.length ? `${garden.notes.length} ${garden.notes.length === 1 ? 'note' : 'notes'}` : 'Notes and photos'}</span>
+              </span>
+            </a>
+            <a
+              href="#/harvests"
+              class="card home-shortcut"
+              onClick={(e) => {
+                e.preventDefault();
+                app.go('harvests');
+              }}
+            >
+              <Icon name="basket" size={18} />
+              <span>
+                <strong>Harvests</strong>
+                <span class="muted small">What you’ve picked</span>
               </span>
             </a>
           </nav>

@@ -4,7 +4,7 @@
 
 import { useState } from 'preact/hooks';
 import { happenings, isPicking, likelyNext, recordHappening, type HappeningId } from '../lifecycle/happened';
-import { formatWeight, PICK_LABEL } from '../planting/harvest';
+import { formatPick, formatWeight, PICK_LABEL } from '../planting/harvest';
 import { probableStage, shortDate, yearDate, type Step } from '../lifecycle/projection';
 import { currentStage, pathFor, setStage, settledIn, STAGE_EXPLAIN, STAGE_LABEL, stageDate, stageLabel, stageTips, type LifeStage } from '../lifecycle/stages';
 import { todayIso } from '../model/ids';
@@ -41,6 +41,7 @@ export function WhatsHappened({ store, garden, pl, plant, covered = false, toget
   const [photo, setPhoto] = useState<string | null>(null);
   const [size, setSize] = useState<PickSize | null>(null);
   const [grams, setGrams] = useState('');
+  const [count, setCount] = useState('');
   const options = happenings(plant, pl, covered);
   if (!options.length) return null;
   // What it's probably at by now, from the warmth it's had, or simply what comes next.
@@ -55,7 +56,10 @@ export function WhatsHappened({ store, garden, pl, plant, covered = false, toget
     if (!chosen) return;
     const label = options.find((o) => o.id === chosen)!.label;
     const weighed = Number(grams);
-    const pick = isPicking(chosen) && (size || weighed > 0) ? (weighed > 0 ? { grams: weighed } : { size: size! }) : undefined;
+    const counted = Number(count);
+    const hasWeight = weighed > 0 || size !== null;
+    const hasCount = Number.isFinite(counted) && counted >= 1;
+    const pick = isPicking(chosen) && (hasWeight || hasCount) ? { ...(weighed > 0 ? { grams: weighed } : size ? { size } : {}), ...(hasCount ? { count: Math.round(counted) } : {}) } : undefined;
     store.apply(
       updateGarden((g) => {
         let next = recordHappening(g, pl, plant, chosen, date, note, { ...(photo ? { photo } : {}), ...(pick ? { pick } : {}) });
@@ -75,6 +79,7 @@ export function WhatsHappened({ store, garden, pl, plant, covered = false, toget
     setPhoto(null);
     setSize(null);
     setGrams('');
+    setCount('');
     setDate(today);
   };
 
@@ -116,6 +121,10 @@ export function WhatsHappened({ store, garden, pl, plant, covered = false, toget
             <label class="pick-grams">
               <span class="visually-hidden">Weighed, in grams</span>
               <input type="number" inputMode="numeric" min={1} max={100000} placeholder="or grams" value={grams} onInput={(e) => setGrams((e.currentTarget as HTMLInputElement).value)} />
+            </label>
+            <label class="pick-grams">
+              <span class="visually-hidden">Count picked</span>
+              <input type="number" inputMode="numeric" min={1} max={10000} placeholder="or count" value={count} onInput={(e) => setCount((e.currentTarget as HTMLInputElement).value)} />
             </label>
           </div>
         </fieldset>
@@ -170,6 +179,8 @@ export function StageAdvice({ pl, plant, covered = false, over = false }: Omit<P
 export function StageRail({ pl, plant, covered = false, steps = [], photos = [] }: Omit<Props, 'store' | 'garden'> & { steps?: Step[]; photos?: Note[] }) {
   const picks = [...(pl.picks ?? [])].sort((a, b) => (a.date < b.date ? 1 : -1));
   const total = picks.reduce((a, k) => a + k.grams, 0);
+  const totalCount = picks.reduce((a, k) => a + (k.count ?? 0), 0);
+  const totalText = [total > 0 ? formatWeight(total) : '', totalCount > 0 ? `${totalCount} picked` : ''].filter(Boolean).join(', ');
   const now = currentStage(pl);
   const path = pathFor(plant, pl, covered);
   const today = todayIso();
@@ -221,11 +232,11 @@ export function StageRail({ pl, plant, covered = false, steps = [], photos = [] 
       )}
       {picks.length > 0 && (
         <>
-          <h4 class="stage-ahead-title">Picked: {formatWeight(total)} in all</h4>
+          <h4 class="stage-ahead-title">Picked: {totalText} in all</h4>
           <ul class="plain-list stage-ahead">
             {picks.slice(0, 8).map((k, i) => (
               <li key={`${k.date}${i}`}>
-                <span>{k.size ? PICK_LABEL[k.size] : formatWeight(k.grams)}</span>
+                <span>{formatPick(k)}</span>
                 <span class="muted">{shortDate(k.date)}</span>
               </li>
             ))}

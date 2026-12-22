@@ -25,7 +25,7 @@ import { NAME_LENGTH, pasteOneLine } from '../oneLine';
 import { RotationSwitch } from '../RotationSwitch';
 import { fullText, howFull, isListed, listBeds, moveRoom, moveToListBed, OVER_FULL, placeInList, plantableBeds, plantingsCount, plantOutInList, rowsOfSowing, sowingKey, type ListHow } from '../../planting/listPlant';
 import { balconyLight, plantsFor } from '../../planting/balcony';
-import { countWord, isActive, plantCount, spacingStyle, type InGroundAt } from '../../planting/place';
+import { countWord, isActive, plantCount, plantingName, spacingStyle, type InGroundAt } from '../../planting/place';
 import { isPot, litresTyped, potOfLitres, potSize, wetWeightText, litresText } from '../../planting/pots';
 import { isSupport } from '../../planting/supports';
 import { plantHere } from '../../lifecycle/growth';
@@ -454,7 +454,7 @@ function PlantingRow({ pl, plant, count, garden, today, weather, which, open }: 
       <PlantIcon plant={plant} size={46} view="side" {...(now !== 'planned' && now !== 'cleared' ? { stage: now } : {})} />
       <span class="planting-row-main">
         <span class="planting-row-name">
-          {plant.commonName}
+          {plantingName(pl, plant)}
           {n > 1 && <span class="muted"> × {n}</span>}
           {which && <span class="muted small"> · {which}</span>}
         </span>

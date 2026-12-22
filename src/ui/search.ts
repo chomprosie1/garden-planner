@@ -11,6 +11,7 @@ import { STICKERS, treeStickerId } from '../model/stickers';
 import { TREE_TYPES, treeSizeText } from '../model/trees';
 import type { Garden, Plant } from '../model/types';
 import { isList, isListed } from '../planting/listPlant';
+import { plantingName } from '../planting/place';
 import type { View } from '../theme/prefs';
 import type { Lens } from './Lenses';
 import type { Tool } from './PlanCanvas';
@@ -122,6 +123,7 @@ const VIEWS: { view: View; label: string; words: string }[] = [
   { view: 'month', label: 'This month’s jobs', words: 'open page month jobs calendar' },
   { view: 'shed', label: 'Go to the Shed', words: 'open page potting shed seedlings trays sow indoors propagator windowsill seed tin feed shelf' },
   { view: 'notes', label: 'Go to the journal', words: 'open page notes diary' },
+  { view: 'harvests', label: 'Harvests', words: 'open page picked yield weight kg lb oz count log' },
   { view: 'settings', label: 'Settings: your garden, reminders, backups and text size', words: 'open page your garden where location north frost climate weather forecast backup restore spacing name soil reminders look theme dark text size bigger larger' },
   { view: 'new', label: 'What’s new', words: 'open page news changes updates latest release' },
   { view: 'help', label: 'Help', words: 'open page how stuck guide instructions tips' },
@@ -189,9 +191,9 @@ function onPlan(g: Garden, plantOf: (id: string) => Plant): Candidate[] {
     out.push({
       key: `p-${pl.id}`,
       group: 'In your garden',
-      label: plant.commonName,
+      label: plantingName(pl, plant),
       ...(bed ? { detail: `In ${featureLabel(bed)}` } : {}),
-      words: `${find} growing ${plant.latinName ?? ''} ${bed ? featureLabel(bed) : ''}`,
+      words: `${find} growing ${pl.variety ?? ''} ${plant.latinName ?? ''} ${bed ? featureLabel(bed) : ''}`,
       command: { kind: 'show', target: { type: 'planting', id: pl.id } },
       plantId: plant.id,
     });
@@ -244,6 +246,7 @@ export function search(query: string, ctx: SearchContext): Result[] {
   const typed = verb.rest.map(singular).join(' ');
   let named = false;
   for (const p of ctx.plants ?? []) {
+    if (p.retired) continue;
     const score = plantMatches(p, verb.rest, true);
     if (score === null) continue;
     if (wordsOf(p.commonName).map(singular).join(' ') === typed) named = true;

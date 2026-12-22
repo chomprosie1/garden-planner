@@ -11,7 +11,7 @@ import { featureLabel } from '../model/features';
 import { todayIso } from '../model/ids';
 import { updateGarden, type Store } from '../model/store';
 import type { Garden, Plant, Planting } from '../model/types';
-import { isActive, plantCount } from '../planting/place';
+import { isActive, plantCount, plantingName } from '../planting/place';
 import { applyDraft, draftNextYear, GROUP_LABEL, LEFT_OUT_TEXT, PAST_CROPS, pastCrop, STAYS_TEXT, swapSources, type DraftBed, type DraftItem } from '../planting/rotation';
 import { useApp } from './appContext';
 import { MiniPlan } from './MiniPlan';
@@ -64,7 +64,7 @@ export function NextYearDialog({ garden, store, plantOf, close }: { garden: Gard
   const label = (i: DraftItem) => {
     const plant = plantOf(i.next.plantId);
     const n = plantCount(i.next, plant);
-    return `${plant.commonName}${n > 1 ? ` (${n})` : ''}`;
+    return `${plantingName(i.next, plant)}${n > 1 ? ` (${n})` : ''}`;
   };
   const toggle = (i: DraftItem, on: boolean) => setChosen((c) => ({ ...c, [i.was.id]: on }));
   const lowerNames = (pls: Planting[]) => listed([...new Set(pls.map((p) => plantOf(p.plantId).commonName.toLowerCase()))]);

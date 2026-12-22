@@ -68,7 +68,7 @@ describe('the harvest log', () => {
       { date: '2027-08-10', grams: 1250 },
       { date: '2026-08-10', grams: 2000, size: 'basket' },
     ]);
-    expect(picksIn(g, 2027)).toEqual([{ plantId: 'tomato', grams: 1750, picks: 2, first: '2027-07-30', last: '2027-08-10' }]);
+    expect(picksIn(g, 2027)).toEqual([{ plantId: 'tomato', grams: 1750, count: 0, varieties: [], picks: 2, first: '2027-07-30', last: '2027-08-10' }]);
     expect(validateGarden(g)).toEqual([]);
     expect(validateGarden({ ...g, plantings: [{ ...pl, picks: [{ date: '2027-08-01', grams: -1 }] }] })).toHaveLength(1);
     expect(formatWeight(450)).toBe('450 g');

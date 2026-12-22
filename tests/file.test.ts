@@ -114,14 +114,14 @@ describe('export and import', () => {
     }
   });
 
-  it('loads a schema 27 garden as 28 with its garden and own plants unchanged', () => {
+  it('loads a schema 27 garden as the current version with its garden and own plants unchanged', () => {
     const s = fullState();
     const old = { ...toFile(s), schemaVersion: 27, garden: { ...s.garden, schemaVersion: 27 } };
     const result = parseFile(old);
     expect(result.ok).toBe(true);
     if (!result.ok) return;
-    expect(result.state.garden.schemaVersion).toBe(28);
-    expect(result.state.garden).toEqual({ ...s.garden, schemaVersion: 28 });
+    expect(result.state.garden.schemaVersion).toBe(SCHEMA_VERSION);
+    expect(result.state.garden).toEqual({ ...s.garden, schemaVersion: SCHEMA_VERSION });
     expect(result.state.userPlants).toEqual(s.userPlants);
   });
 

@@ -334,6 +334,25 @@ export function makePlanting(plant: Plant, featureId: string, layout: Layout, st
 
 export const addPlanting = (g: Garden, pl: Planting): Garden => ({ ...g, plantings: [...g.plantings, pl] });
 
+/** "Tomato (Sungold)" when a variety is set on the planting, otherwise the plant's common name. */
+export const plantingName = (pl: Pick<Planting, 'variety'>, plant: Pick<Plant, 'commonName'>): string =>
+  pl.variety?.trim() ? `${plant.commonName} (${pl.variety.trim()})` : plant.commonName;
+
+/** Sets the variety name on these plantings, or clears it when blank. */
+export function setPlantingVariety(g: Garden, ids: string[], variety: string): Garden {
+  const clean = variety.trim().slice(0, 80);
+  const set = new Set(ids);
+  return {
+    ...g,
+    plantings: g.plantings.map((p) => {
+      if (!set.has(p.id)) return p;
+      if (clean) return { ...p, variety: clean };
+      const { variety: _gone, ...rest } = p;
+      return rest;
+    }),
+  };
+}
+
 export function updatePlanting(g: Garden, id: string, patch: Partial<Planting>): Garden {
   if (!g.plantings.some((p) => p.id === id)) return g;
   return { ...g, plantings: g.plantings.map((p) => (p.id === id ? { ...p, ...patch } : p)) };

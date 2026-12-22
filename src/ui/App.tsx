@@ -18,6 +18,7 @@ import { useAppState } from './useStore';
 import { useWeatherFeed, WeatherContext } from './useWeather';
 import { CheckPlants } from './views/CheckPlants';
 import { Home } from './views/Home';
+import { Harvests } from './views/Harvests';
 import { Month } from './views/Month';
 import { Notes } from './views/Notes';
 import { Plan, type PlanIntent } from './views/Plan';
@@ -45,10 +46,10 @@ const NAV: { view: View; label: string; icon: IconName }[] = [
 ];
 
 /** Pages that sit under a tab rather than being one: they highlight their parent. */
-const PARENT: Partial<Record<View, View>> = { notes: 'home', check: 'plants', month: 'home', new: 'home', help: 'home', settings: 'home' };
+const PARENT: Partial<Record<View, View>> = { notes: 'home', harvests: 'home', check: 'plants', month: 'home', new: 'home', help: 'home', settings: 'home' };
 
 /** Pages you go into and come back from. */
-const SUB_PAGES: View[] = ['settings', 'check', 'notes', 'month', 'new', 'profile', 'help'];
+const SUB_PAGES: View[] = ['settings', 'check', 'notes', 'harvests', 'month', 'new', 'profile', 'help'];
 
 const isTyping = (t: EventTarget | null) =>
   t instanceof HTMLElement && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName));
@@ -361,6 +362,8 @@ export function App({ store, prefsStore }: { store: Store; prefsStore: PrefsStor
         );
       case 'notes':
         return <Notes store={store} garden={garden} userPlants={userPlants} back={back} />;
+      case 'harvests':
+        return <Harvests store={store} garden={garden} userPlants={userPlants} prefs={prefs} prefsStore={prefsStore} back={back} />;
       case 'shed':
         return <Shed store={store} garden={garden} userPlants={userPlants} sowPlantId={shedSow} clearSow={() => setShedSow(null)} />;
       case 'check':

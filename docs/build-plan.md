@@ -3361,6 +3361,14 @@ Built 19 Dec 2026, pushed 22 Dec 2026. No schema change.
 - **Search and small UI fixes:** search button added to Today, Beds, Plants and Shed; `"All [season] jobs"` shortcut in Today's menu; direct `"Show it as a plan"` link on Beds; keyboard tab navigation and ARIA `tabpanel`s on Shed; backdrop click-to-close on Next Year and Shopping dialogs; unused `KitchenCard` and `SeasonCard` removed; `rel="noopener noreferrer"` on external photo/credit links.
 - **Correctness and resilience:** whole-id matching for multi-pot watering ticks (`src/calendar/watering.ts`); pot-aware season feeding (`src/feeding/schedule.ts`); soil-preference crop rotation (`src/planting/rotation.ts`) and shared parent seed-packet deduction (`src/planting/shopping.ts`), both with tests in `tests/next-year.test.ts`; scored search ordering (`src/library/library.ts`); `closeSpacingMm <= spacingMm` fixes for pea, spring onion and radish (`data/plants/vegetable.json`, checked in `tests/plants.test.ts`); confirmation before deleting an in-use custom plant (`src/ui/views/Plants.tsx`); 10 s fetch timeouts (`src/weather/openMeteo.ts`, `src/weather/places.ts`, `public/sw.js`); pooled IndexedDB connection and safer autosave/blob tidying/SW cache eviction; timelapse recorder error and cancel cleanup (`src/share/timelapse.ts`); `VITE_BASE` support in `vite.config.ts`.
 
+### Release 58 — The notebook (as built, schema 29, 0.58.0)
+Built and pushed 22 Dec 2026. Schema 29: optional `variety` on `Planting`, optional `count` on `Pick`, and optional `retired` on `Plant`.
+
+- **Varieties on plantings:** editable in the planting panel with suggestions from the seed tin and library varieties (`src/planting/place.ts`, `src/ui/Inspector.tsx`); shown in the panel heading, `PlanList`, `Beds`, `NextYear`, and `search`; carried into `shoppingList` item names and `draftNextYear`.
+- **Harvests page (`#/harvests`):** year selector, metric/imperial toggle (`weightUnit` pref), quick form to log rough sizes, weights (kg/g or lb & oz), or counts, crop totals with varieties, and a full picking log with remove + Undo (`src/planting/harvest.ts`, `src/ui/views/Harvests.tsx`). Logging counts also works from `WhatsHappened` in a planting's panel.
+- **Retiring custom plants with history:** deleting a custom plant that has past plantings or harvests now retires it (`retireUserPlant` / `restoreUserPlant` in `src/library/library.ts`): hidden from active lists, pickers and search while keeping history intact. Folded `Retired plants` section in `Plants` lets users restore or delete forever.
+- Tests: `tests/notebook.test.ts`.
+
 ### Release 57k — Basic UX (as built, 0.57.12)
 Built and pushed 22 Dec 2026. No schema change.
 
