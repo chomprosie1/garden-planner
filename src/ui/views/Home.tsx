@@ -199,6 +199,38 @@ export function Home({ store, garden, userPlants, prefs, prefsStore, startHere =
         {/* Below: news, installing (once, or when asked), the garden at a glance, and a line about a copy (asked here only when Getting started isn't asking). */}
         <WhatsNewCard prefs={prefs} prefsStore={prefsStore} />
         {(installOnce || installAsked) && <InstallCard hidden={false} prefsStore={prefsStore} />}
+        {!journalOnce && (
+          <nav class="home-shortcuts" aria-label="More on Today">
+            <a
+              href="#/month"
+              class="card home-shortcut"
+              onClick={(e) => {
+                e.preventDefault();
+                app.go('month');
+              }}
+            >
+              <Icon name="month" size={18} />
+              <span>
+                <strong>All {season.name} jobs</strong>
+                <span class="muted small">The full month</span>
+              </span>
+            </a>
+            <a
+              href="#/notes"
+              class="card home-shortcut"
+              onClick={(e) => {
+                e.preventDefault();
+                app.go('notes');
+              }}
+            >
+              <Icon name="notes" size={18} />
+              <span>
+                <strong>Garden journal</strong>
+                <span class="muted small">{garden.notes.length ? `${garden.notes.length} ${garden.notes.length === 1 ? 'note' : 'notes'}` : 'Notes and photos'}</span>
+              </span>
+            </a>
+          </nav>
+        )}
         <GardenCard garden={garden} prefs={prefs} plants={plants} plantOf={plantOf} />
         <SafetyLine store={store} garden={garden} prefs={prefs} prefsStore={prefsStore} now={now} />
       </div>

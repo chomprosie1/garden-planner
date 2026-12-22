@@ -67,11 +67,14 @@ export function TodayJobs({ store, garden, plantOf, jobs, month, year, startHere
       <section class="card today-jobs" aria-labelledby="now-title">
         <div class="card-head">
           <h2 id="now-title">This month</h2>
-          {general > 0 && (
-            <span class="muted small">
-              {jobsDoneCount(garden, month, year)} of {general} done
-            </span>
-          )}
+          <span class="card-head-meta muted small">
+            {general > 0 && (
+              <>
+                {jobsDoneCount(garden, month, year)} of {general} done ·{' '}
+              </>
+            )}
+            {allLink}
+          </span>
         </div>
         {general > 0 ? <JobList store={store} garden={garden} month={month} year={year} limit={4} {...(plantOf ? { plantOf } : {})} /> : <p>Nothing needs doing this month.</p>}
         <p class="card-foot">
@@ -86,8 +89,8 @@ export function TodayJobs({ store, garden, plantOf, jobs, month, year, startHere
     <section class="card today-jobs" aria-labelledby="now-title">
       <div class="card-head">
         <h2 id="now-title">Now</h2>
-        <span class="muted small">
-          {doneOf(garden, jobs)} of {jobs.length} done this month
+        <span class="card-head-meta muted small">
+          {doneOf(garden, jobs)} of {jobs.length} done this month · {allLink}
         </span>
       </div>
       {now.length > 0 ? (

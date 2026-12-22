@@ -3361,9 +3361,14 @@ Built 19 Dec 2026, pushed 22 Dec 2026. No schema change.
 - **Search and small UI fixes:** search button added to Today, Beds, Plants and Shed; `"All [season] jobs"` shortcut in Today's menu; direct `"Show it as a plan"` link on Beds; keyboard tab navigation and ARIA `tabpanel`s on Shed; backdrop click-to-close on Next Year and Shopping dialogs; unused `KitchenCard` and `SeasonCard` removed; `rel="noopener noreferrer"` on external photo/credit links.
 - **Correctness and resilience:** whole-id matching for multi-pot watering ticks (`src/calendar/watering.ts`); pot-aware season feeding (`src/feeding/schedule.ts`); soil-preference crop rotation (`src/planting/rotation.ts`) and shared parent seed-packet deduction (`src/planting/shopping.ts`), both with tests in `tests/next-year.test.ts`; scored search ordering (`src/library/library.ts`); `closeSpacingMm <= spacingMm` fixes for pea, spring onion and radish (`data/plants/vegetable.json`, checked in `tests/plants.test.ts`); confirmation before deleting an in-use custom plant (`src/ui/views/Plants.tsx`); 10 s fetch timeouts (`src/weather/openMeteo.ts`, `src/weather/places.ts`, `public/sw.js`); pooled IndexedDB connection and safer autosave/blob tidying/SW cache eviction; timelapse recorder error and cancel cleanup (`src/share/timelapse.ts`); `VITE_BASE` support in `vite.config.ts`.
 
-### Release 57k — Basic UX (started)
-- "No room" says nothing was added. None of those notices offered Undo, and an empty change records no Undo step.
-- Still to do: the walk-through (finding the month view, the list of beds and Notes, a less crowded plan on a phone).
+### Release 57k — Basic UX (as built, 0.57.12)
+Built and pushed 22 Dec 2026. No schema change.
+
+- **"No room"** says nothing was added. None of those notices offered Undo, and an empty change records no Undo step.
+- **Finding the month view:** `TodayJobs` puts the link to all the month's jobs in the card header beside the done count as well as at the foot.
+- **Finding Notes and the month view after first visit:** once the journal card folds away under Today's menu, a quiet two-link bar (`All [month] jobs` and `Garden journal`) stays visible above `Your garden`.
+- **Finding the list of beds and tidying the phone plan toolbar:** desktop adds a direct List of beds and plants button to the plan toolbar; on phones, search, lock and help tuck into `···`, with `List of beds and plants` at the top, and `.toolbar` padding/gaps tighten so the top bar stays on one row at 390 px.
+- **Retiring a plant with history** moves into Release 58 alongside its schema 29 bump.
 
 ## Repo layout
 ```

@@ -17,6 +17,17 @@ export interface NewsEntry {
 
 export const WHATS_NEW: NewsEntry[] = [
   {
+    id: '2026-12-22-easier-to-find',
+    date: '2026-12-22',
+    title: 'Easier to find your way round',
+    items: [
+      'All the month’s jobs and your garden journal now stay one tap away on Today.',
+      'The list of beds and plants is right at the top of the plan’s menu, and on the top bar on larger screens.',
+      'On a phone, the plan’s top bar is tidier, leaving more room for your garden.',
+    ],
+    tryIt: { label: 'See Today', view: 'home' },
+  },
+  {
     id: '2026-12-22-steady-and-fast',
     date: '2026-12-22',
     title: 'Faster, steadier, and easier to search',

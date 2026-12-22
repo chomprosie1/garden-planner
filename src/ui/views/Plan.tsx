@@ -648,11 +648,18 @@ export function Plan({ store, garden, userPlants, prefs, prefsStore, intent = nu
               <span class="visually-hidden"> {warnings === 1 ? 'thing' : 'things'} to check</span>
             </button>
           )}
-          <button type="button" class="icon-btn" aria-label="Search everything" title="Search everything (Ctrl+K)" onClick={() => app.openSearch()}>
-            <Icon name="search" />
-          </button>
-          {/* Sun and shade fold the switch, lock and undo into the menu, for room to see. */}
-          {!simple && !sunOn && lockButton}
+          {!phone && (
+            <button type="button" class="icon-btn" aria-label="Search everything" title="Search everything (Ctrl+K)" onClick={() => app.openSearch()}>
+              <Icon name="search" />
+            </button>
+          )}
+          {!phone && !empty && (
+            <button type="button" class="icon-btn" aria-label="List of beds and plants" title="List of beds and plants" onClick={() => setListing(true)}>
+              <Icon name="notes" />
+            </button>
+          )}
+          {/* On phones, search and lock live in the ··· menu so the top bar stays on one row. */}
+          {!phone && !simple && !sunOn && lockButton}
           {!sunOn && (
             <button type="button" class="icon-btn" aria-label="Undo" title="Undo (Ctrl+Z)" disabled={!store.canUndo()} onClick={() => store.undo()}>
               <Icon name="undo" />
@@ -666,6 +673,9 @@ export function Plan({ store, garden, userPlants, prefs, prefsStore, intent = nu
                     { label: locked ? 'Unlock the layout' : 'Lock the layout', icon: (locked ? 'unlock' : 'lock') as IconName, onSelect: toggleLock },
                   ]
                 : []),
+              ...(!empty ? [{ label: 'List of beds and plants', icon: 'notes' as const, onSelect: () => setListing(true) }] : []),
+              ...(phone ? [{ label: 'Search everything', icon: 'search' as const, onSelect: () => app.openSearch() }] : []),
+              ...(phone && !simple && !sunOn ? [{ label: locked ? 'Unlock the layout' : 'Lock the layout', icon: (locked ? 'unlock' : 'lock') as IconName, onSelect: toggleLock }] : []),
               simple
                 ? { label: 'Advanced tools: draw, reshape, sun and shade', icon: 'pencil' as const, onSelect: () => switchMode('advanced') }
                 : { label: 'Simple tools: drop and drag', icon: 'plan' as const, onSelect: () => switchMode('simple') },
@@ -676,7 +686,6 @@ export function Plan({ store, garden, userPlants, prefs, prefsStore, intent = nu
               ...(prefs.photos === 'full' && !phone
                 ? [{ label: hidePhotos ? 'Show photos around the plan' : 'Hide photos around the plan', icon: (hidePhotos ? 'image-off' : 'image') as IconName, keys: 'H', onSelect: () => prefsStore.set({ focus: !hidePhotos }) }]
                 : []),
-              ...(!empty ? [{ label: 'List of beds and plants', icon: 'notes' as const, onSelect: () => setListing(true) }] : []),
               ...(!empty ? [{ label: 'See it in 3D', icon: 'cube' as const, onSelect: () => setThreeD(true) }] : []),
               ...(phone && !empty && !lensAsked && lens === 'none' ? [{ label: 'Show: sun, shade, flowers, picking or water', icon: 'sun' as IconName, onSelect: () => setLensAsked(true) }] : []),
               ...(phone && !empty && !yearAsked ? [{ label: 'The year ahead: a slider, and Play the year', icon: 'month' as const, onSelect: () => (setYearAsked(true), setYearOpen(true)) }] : []),
@@ -687,7 +696,7 @@ export function Plan({ store, garden, userPlants, prefs, prefsStore, intent = nu
               { label: 'Help with the plan', icon: 'help', onSelect: () => app.openHelp() },
             ]}
           />
-          <HelpButton topic="adding-plants" />
+          {!phone && <HelpButton topic="adding-plants" />}
           <SettingsButton />
         </div>
       </header>
