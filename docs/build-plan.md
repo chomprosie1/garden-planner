@@ -3394,6 +3394,23 @@ Built and pushed 22 Dec 2026. No schema change.
 - **Finding the list of beds and tidying the phone plan toolbar:** desktop adds a direct List of beds and plants button to the plan toolbar; on phones, search, lock and help tuck into `···`, with `List of beds and plants` at the top, and `.toolbar` padding/gaps tighten so the top bar stays on one row at 390 px.
 - **Retiring a plant with history** moves into Release 58 alongside its schema 29 bump.
 
+## Next round: Unified 2.5D/3D Planner Redesign & Relay Planting (planned 22 Dec 2026)
+
+Agreed direction while single-user (we can break legacy planner UX to make it genuinely better): replace the split CAD 2D canvas + read-only 3D modal with one unified WebGL/Three.js **warm architectural / storybook maquette** planner (`src/planner/`), leaving 100% of the horticultural engine (`src/model/`, `src/library/`, jobs, warmth, frost watch, rotation, shopping, Shed, Harvests) untouched.
+
+- **Three instant camera modes on one live scene:** 3/4 Isometric (default: warm timber, terracotta, matte stylized 3D flora, gentle soft sunlight shadows), Top-Down Orthographic (exact layout & inline clickable edge dimensions), and Eye-Level Walk.
+- **Two natural scales:**
+  - **Plot Studio (metres):** parametric shapes (rectangle, L-shape/side-return, circle/pot, line/fence/path), direct drag/resize/rotate, magnetic guides, inline clickable edge dimensions, and optional ground-plane photo trace + 2-point scale calibration (~180 lines, no CAD polygon clutter).
+  - **Bed Focus (cm):** tap any bed to glide/zoom straight onto it, painting bed-local strips/rows/blocks/spots (`Planting.zone`, schema 30) that auto-pack by spacing and automatically reflow when a bed moves or resizes. Compact floating HUD replaces the 1,592-line `Inspector.tsx` wall.
+- **Signature feature — One-tap Relay Planting (12-month bed succession timeline):** inside Bed Focus, each bed strip shows a 12-month bar (`Jan–Dec`) highlighting open gaps after crops clear (`goneBy`). Tapping a gap suggests 3–5 follow-on crops filtered by remaining UK GDD warmth, local frost dates, that bed's sun/soil, and crop rotation. One tap slots the follow-on crop into the same strip, schedules its Potting Shed sowing lead-time automatically so seedlings are ready on handover day, and updates the shopping list.
+- **Milestones:**
+  1. `0.59.0` — Visual engine (`engine.ts`, `structures.ts`, `flora.ts`: warm maquette + stylized 3D botanical geometry) previewed on your real garden.
+  2. `0.60.0` — Plot Studio direct editing, inline edge dimensions, optional photo trace, cut `#/garden` over.
+  3. `0.61.0` — Schema 30 `Planting.zone`, Bed Focus strip planting, and **One-tap Relay Planting (12-month bed succession timeline)**.
+  4. `0.62.0` — Delete legacy 2D/3D planner monoliths (~5,000–6,000 lines) and split `Inspector.tsx`.
+  5. `0.62.1` — Split `src/styles.css` into modular `src/styles/*.css` and harden mobile/desktop Playwright E2E coverage.
+- *(Releases 59 Listening and 60 Paying remain paused until live providers are chosen.)*
+
 ## Repo layout
 ```
 garden-planner/
