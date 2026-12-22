@@ -133,11 +133,11 @@ export function Settings({ store, garden, prefs, prefsStore, back, go, showShort
           {PHOTOS.map((p) => (
             <li key={p.id}>
               {SEASONS[p.month - 1]!.name}:{' '}
-              <a href={p.sourceUrl} target="_blank" rel="noopener">
+              <a href={p.sourceUrl} target="_blank" rel="noopener noreferrer">
                 {p.title}
               </a>{' '}
               by {p.author},{' '}
-              <a href={p.licenceUrl} target="_blank" rel="noopener license">
+              <a href={p.licenceUrl} target="_blank" rel="noopener noreferrer license">
                 {p.licence}
               </a>
               . {p.changes}

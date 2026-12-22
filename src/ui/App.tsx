@@ -45,7 +45,7 @@ const NAV: { view: View; label: string; icon: IconName }[] = [
 ];
 
 /** Pages that sit under a tab rather than being one: they highlight their parent. */
-const PARENT: Partial<Record<View, View>> = { notes: 'home', check: 'plants', month: 'home', new: 'home' };
+const PARENT: Partial<Record<View, View>> = { notes: 'home', check: 'plants', month: 'home', new: 'home', help: 'home', settings: 'home' };
 
 /** Pages you go into and come back from. */
 const SUB_PAGES: View[] = ['settings', 'check', 'notes', 'month', 'new', 'profile', 'help'];

@@ -17,6 +17,19 @@ export interface NewsEntry {
 
 export const WHATS_NEW: NewsEntry[] = [
   {
+    id: '2026-12-22-steady-and-fast',
+    date: '2026-12-22',
+    title: 'Faster, steadier, and easier to search',
+    items: [
+      'Sun hours are worked out in the background now, so large gardens stay smooth to move around.',
+      'The 3D view only redraws when something moves, saving battery.',
+      'Search is right at the top of Today, Plants, the Shed and your list of beds.',
+      'Next year’s draft now prefers beds whose soil suits each crop, and the shopping list shares one seed packet across varieties.',
+      'Watering and feeding in pots, saving backups, and deleting your own plants are all steadier.',
+    ],
+    tryIt: { label: 'See your garden', view: 'plan' },
+  },
+  {
     id: '2026-11-11-own-plants',
     date: '2026-11-11',
     title: 'Your own plants, properly',

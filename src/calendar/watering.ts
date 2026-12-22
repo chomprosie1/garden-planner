@@ -150,8 +150,15 @@ function howDry(warmest: number, known: boolean): string {
 
 /** The day a pot was last watered by ticking its job, before today. */
 function lastTicked(g: Garden, f: Feature, today: string): string | null {
-  // One job for many pots names them in its key, so it only counts for those.
-  const days = g.jobsDone.filter((j) => j.key.startsWith(`water:${f.id}:`) || (j.key.startsWith('water:pots:') && j.key.includes(f.id))).map((j) => j.key.slice(-10));
+  // One job for many pots names them in its key (`water:pots:id1,id2:YYYY-MM-DD`), so match whole ids only.
+  const days = g.jobsDone
+    .filter((j) => {
+      if (j.key.startsWith(`water:${f.id}:`)) return true;
+      if (!j.key.startsWith('water:pots:')) return false;
+      const tail = j.key.lastIndexOf(':');
+      return tail > 11 && j.key.slice(11, tail).split(',').includes(f.id);
+    })
+    .map((j) => j.key.slice(-10));
   return days.filter((d) => d < today).sort().pop() ?? null;
 }
 

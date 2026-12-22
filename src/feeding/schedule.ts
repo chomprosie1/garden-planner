@@ -198,13 +198,17 @@ export function timesInSeason(p: Plant, s: FeedStep): number {
  */
 export function seasonFeeding(g: Garden, plantOf: (id: string) => Plant): SeasonFeeding {
   const by = new Map<string, { amount: number; plants: Map<string, number> }>();
+  const byId = new Map(g.features.map((f) => [f.id, f]));
   for (const pl of g.plantings) {
     if (!isActive(pl)) continue;
     const plant = plantOf(pl.plantId);
     if (plant.category === 'weed' || !plant.feeding) continue;
+    const bed = byId.get(pl.featureId);
+    const inPot = bed?.kind === 'pot' || bed?.kind === 'planter';
+    const steps = inPot ? potFeedSteps(plant.feeding.steps) : plant.feeding.steps;
     const each = (plant.size.spacingMm / 1000) ** 2;
     const area = Math.max(0.05, plantCount(pl, plant) * each);
-    for (const s of plant.feeding.steps) {
+    for (const s of steps) {
       const feed = feedById(s.feed);
       if (!feed) continue;
       const entry = by.get(feed.id) ?? { amount: 0, plants: new Map<string, number>() };

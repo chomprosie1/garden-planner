@@ -16,6 +16,7 @@ import { MoreMenu, type MenuItem } from '../MoreMenu';
 import { useApp } from '../appContext';
 import { SettingsButton } from '../SettingsButton';
 import { HelpButton } from '../HelpLink';
+import { Icon } from '../icons';
 import { PhotoCredit, SeasonPhoto } from '../SeasonPhoto';
 import { ReadyCard } from '../ShedCards';
 import { BehindCard } from '../BehindCard';
@@ -77,6 +78,7 @@ export function Home({ store, garden, userPlants, prefs, prefsStore, startHere =
   const [setupAsked, setSetupAsked] = useState(false);
   const wrapped = !!plants && seasonReady(garden, plantOf, today);
   const more: MenuItem[] = [
+    { label: `All ${season.name} jobs`, icon: 'month', onSelect: () => app.go('month') },
     { label: 'Garden journal', icon: 'notes', onSelect: () => app.go('notes') },
     ...(wrapped ? [{ label: 'Your season, wrapped', onSelect: () => app.openWrapped() }] : []),
     ...(canInstall() ? [{ label: 'Put it on your home screen', onSelect: () => setInstallAsked(true) }] : []),
@@ -92,6 +94,9 @@ export function Home({ store, garden, userPlants, prefs, prefsStore, startHere =
   // Help for Today, and Settings: the same two buttons as every tab.
   const settingsButton = (
     <span class="home-top-actions">
+      <button type="button" class="icon-btn home-settings" aria-label="Search everything" title="Search everything (Ctrl+K)" onClick={() => app.openSearch()}>
+        <Icon name="search" />
+      </button>
       <HelpButton topic="this-week" class="home-settings" />
       <MoreMenu items={more} label="More on Today" />
       <SettingsButton class="home-settings" />

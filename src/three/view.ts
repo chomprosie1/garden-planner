@@ -324,6 +324,8 @@ export class GardenView {
   private lastGarden: unknown = null;
   private dirty = true;
   private frame = 0;
+  private disposed = false;
+  private loop: () => void = () => undefined;
   private centre = new THREE.Vector3();
   private extent = 10;
   private bounds = { minX: 0, maxX: 0, minZ: 0, maxZ: 0 };
@@ -366,7 +368,7 @@ export class GardenView {
     this.controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
     this.controls.addEventListener('change', () => {
       this.keepInGarden();
-      this.dirty = true;
+      this.markDirty();
     });
     this.sun.castShadow = true;
     const map = opts.phone ? 1024 : 2048;
@@ -374,10 +376,11 @@ export class GardenView {
     this.sun.shadow.bias = -0.0005;
     this.sun.shadow.normalBias = 0.02;
     this.scene.add(this.sky, this.sun, this.sun.target, this.world);
-    const loop = () => {
-      this.frame = requestAnimationFrame(loop);
+    this.loop = () => {
+      this.frame = 0;
+      if (this.disposed) return;
       const now = performance.now();
-      const dt = Math.min(0.1, (now - this.lastTime) / 1000);
+      const dt = this.lastTime ? Math.min(0.1, (now - this.lastTime) / 1000) : 0;
       this.lastTime = now;
       this.stepGlide();
       this.stepWalk(dt);
@@ -386,8 +389,21 @@ export class GardenView {
         this.dirty = false;
         this.renderer.render(this.scene, this.camera);
       }
+      const moving = !!this.glide || (!!this.walking && (!!this.walking.target || !!this.move.forward || !!this.move.strafe || !!this.move.turn));
+      if (turned || this.dirty || moving) this.wake();
+      else this.lastTime = 0;
     };
-    loop();
+    this.wake();
+  }
+
+  private markDirty(): void {
+    this.dirty = true;
+    this.wake();
+  }
+
+  private wake(): void {
+    if (this.disposed || this.frame) return;
+    this.frame = requestAnimationFrame(this.loop);
   }
 
   resize(w: number, h: number): void {
@@ -396,7 +412,7 @@ export class GardenView {
     // A wider view on a tall, narrow screen, so standing in the garden still shows its width.
     this.camera.fov = this.camera.aspect < 1 ? 55 : 40;
     this.camera.updateProjectionMatrix();
-    this.dirty = true;
+    this.markDirty();
   }
 
   private texture(key: string, make: () => THREE.Texture): THREE.Texture {
@@ -433,17 +449,21 @@ export class GardenView {
     this.names = s.names;
     this.light(s);
     if (first) this.preset('above');
-    this.dirty = true;
+    this.markDirty();
   }
 
   private clear(): void {
     this.world.traverse((o) => {
       const m = o as THREE.Mesh;
       if (m.geometry) m.geometry.dispose();
+      if (m.customDepthMaterial) m.customDepthMaterial.dispose();
       const mats = m.material ? (Array.isArray(m.material) ? m.material : [m.material]) : [];
       for (const mat of mats) mat.dispose();
     });
     this.world.clear();
+    for (const t of this.textures.values()) t.dispose();
+    this.textures.clear();
+    this.frostables = [];
   }
 
   private build(s: Scene3, style: ViewStyle): void {
@@ -940,7 +960,7 @@ export class GardenView {
     cam.near = 0.5;
     cam.far = d * 2.5;
     cam.updateProjectionMatrix();
-    this.dirty = true;
+    this.markDirty();
   }
 
   get isWalking(): boolean {
@@ -978,7 +998,10 @@ export class GardenView {
   /** Walking from the keys or the thumb pad, each -1 to 1. Any of it stops a walk to a tapped spot. */
   setMove(forward: number, strafe: number, turn: number): void {
     this.move = { forward, strafe, turn };
-    if (this.walking && (forward || strafe || turn)) this.walking.target = null;
+    if (this.walking && (forward || strafe || turn)) {
+      this.walking.target = null;
+      this.wake();
+    }
   }
 
   /** Looking round by dragging, in screen pixels: the view follows your finger, as when turning round the garden. */
@@ -1008,6 +1031,7 @@ export class GardenView {
       if (p.ground) {
         const end = walkTowards(this.last.s, this.obstacles, w.at, [Math.round(h.point.x / M), Math.round(-h.point.z / M)]);
         w.target = end;
+        this.wake();
         return null;
       }
       if (p.plantingIds && h.instanceId !== undefined) {
@@ -1028,7 +1052,7 @@ export class GardenView {
     this.camera.position.copy(eye);
     const look = new THREE.Vector3(Math.cos(w.heading) * Math.cos(w.pitch), Math.sin(w.pitch), -Math.sin(w.heading) * Math.cos(w.pitch));
     this.camera.lookAt(eye.add(look));
-    this.dirty = true;
+    this.markDirty();
   }
 
   /** One frame of walking: from the keys or thumb pad, or on towards a tapped spot, never through anything. */
@@ -1082,7 +1106,7 @@ export class GardenView {
       this.controls.target.set(c.x, 0.6, c.z);
     }
     this.controls.update();
-    this.dirty = true;
+    this.markDirty();
   }
 
   /** How far past the garden's edge you can move, metres. */
@@ -1127,10 +1151,11 @@ export class GardenView {
       this.controls.target.copy(to);
       this.camera.position.copy(cam);
       this.controls.update();
-      this.dirty = true;
+      this.markDirty();
       return true;
     }
     this.glide = { from: [this.camera.position.clone(), this.controls.target.clone()], to: [cam, to], start: performance.now() };
+    this.wake();
     return true;
   }
 
@@ -1173,11 +1198,11 @@ export class GardenView {
   }
 
   dispose(): void {
+    this.disposed = true;
     cancelAnimationFrame(this.frame);
+    this.frame = 0;
     this.controls.dispose();
     this.clear();
-    for (const t of this.textures.values()) t.dispose();
-    this.textures.clear();
     this.renderer.dispose();
   }
 }

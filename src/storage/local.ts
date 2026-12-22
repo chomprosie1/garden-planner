@@ -61,12 +61,10 @@ export function autosave(store: Store, delayMs = 400): void {
   // The same garden open in another tab: that tab has just saved, so this one follows it. Otherwise the next save here
   // would write over what it did. Undo starts afresh, as it does after any change of garden.
   addEventListener('storage', (e) => {
-    if (stopped || !e.newValue || !changesOpen(e.key)) return;
+    if (stopped || pending || !e.newValue || !changesOpen(e.key)) return;
     const next = readOpen();
     const now = store.get();
     if (!next || (JSON.stringify(next.garden) === JSON.stringify(now.garden) && JSON.stringify(next.userPlants) === JSON.stringify(now.userPlants))) return;
-    clearTimeout(timer);
-    pending = null;
     following = true;
     store.replace(next);
     following = false;

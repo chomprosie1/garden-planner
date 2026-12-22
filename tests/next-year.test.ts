@@ -230,6 +230,17 @@ describe('next year, drafted', () => {
     expect(jobsFor(used, plantOf, 10, 2026).some((j) => j.kind === 'plant-out' && j.plantingIds.includes(next.id))).toBe(true);
     expect(jobsFor(used, plantOf, 9, 2026).some((j) => j.plantingIds.includes(next.id))).toBe(false);
   });
+
+  it('prefers a bed whose soil suits a crop over one that clashes', () => {
+    const chalk = { ...bedAt(0, 'Chalk'), soil: 'chalky' as const };
+    const acid = { ...bedAt(3000, 'Acid'), soil: 'ericaceous' as const };
+    const base = { ...bedAt(6000, 'Start'), soil: 'chalky' as const };
+    const acidPlant: Plant = { ...plantOf('pea'), id: 'user-acid-pea', commonName: 'Acid pea', conditions: { ...plantOf('pea').conditions, soil: 'Acid, ericaceous' } };
+    const lookup = (id: string) => (id === 'user-acid-pea' ? acidPlant : plantOf(id));
+    const g = withAll(newGarden(), [chalk, acid, base], [{ ...makePlanting(acidPlant, base.id, 'single', [6600, 600]), sownOn: '2026-04-01', stage: 'transplanted', stageDates: { transplanted: '2026-05-01' } }]);
+    const draft = draftNextYear(g, lookup, '2026-10-15');
+    expect(draft.items[0]!.next.featureId).toBe(acid.id);
+  });
 });
 
 describe('the shopping list', () => {
@@ -270,6 +281,19 @@ describe('the shopping list', () => {
     expect(shoppingList(eric, plantOf, today).map((i) => i.key)).toContain('compost:ericaceous');
     const growing = addPlanting(g, { ...makePlanting(plantOf('chives'), pot.id, 'single', [5050, 5000]), stage: 'transplanted' });
     expect(shoppingList(growing, plantOf, today).some((i) => i.key.startsWith('compost:pots'))).toBe(false);
+  });
+
+  it('deducts seeds from a shared parent packet across varieties instead of counting it twice', () => {
+    const bed = bedAt(0, 'Veg');
+    const cherry: Plant = { ...plantOf('tomato'), id: 'tomato-cherry-test', varietyOf: 'tomato', commonName: 'Tomato', variety: 'Cherry' };
+    const beef: Plant = { ...plantOf('tomato'), id: 'tomato-beef-test', varietyOf: 'tomato', commonName: 'Tomato', variety: 'Beefsteak' };
+    const lookup = (id: string) => (id === cherry.id ? cherry : id === beef.id ? beef : plantOf(id));
+    const p1: Planting = { ...makePlanting(cherry, bed.id, 'row', [300, 300]), count: 15, endPoint: [2100, 300] };
+    const p2: Planting = { ...makePlanting(beef, bed.id, 'row', [300, 900]), count: 15, endPoint: [2100, 900] };
+    const g = addPacket(withAll(newGarden(), [bed], [p1, p2]), makePacket('tomato', '2026-12-01', { count: 20, sowBy: '2028-01' }));
+    const seeds = shoppingList(g, lookup, today).filter((i) => i.kind === 'seed');
+    // 20 seeds cover the first 15-plant variety, leaving 5 — short for the second 15-plant variety.
+    expect(seeds.map((i) => i.key)).toEqual([`seed:${beef.id}`]);
   });
 
   it('adds feeds you can buy, unless one on the shelf will do', () => {

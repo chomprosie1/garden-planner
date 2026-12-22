@@ -27,6 +27,7 @@ import type { Feature, Garden, Plant, Planting, Point } from '../model/types';
 import type { Weather } from '../weather/weather';
 import { fillPlanting } from './fill';
 import { plantCount, plantPositions } from './place';
+import { phOf, soilClash, soilOf } from './soil';
 
 export type RotationGroup = 'legumes' | 'brassicas' | 'potatoes' | 'onions' | 'roots';
 
@@ -303,7 +304,16 @@ export function draftNextYear(g: Garden, plantOf: (id: string) => Plant, today: 
   // A bed that's taken loses whatever would have come to it.
   const grew = new Map(beds.map((f) => [f.id, groupsIn(crops.get(f.id)!, plantOf)]));
   const grewIn = (id: string) => grew.get(id)!;
-  const fit = (to: string, src: string) => (taken.has(to) ? -20 * crops.get(src)!.length : fitScore(grewIn(to), grewIn(src)));
+  const soilPenalty = (to: string, src: string) => {
+    const bed = byId.get(to);
+    const soil = soilOf(g, bed);
+    const ph = phOf(g, bed);
+    if (!soil && ph === null) return 0;
+    let pen = 0;
+    for (const pl of crops.get(src)!) if (soilClash(plantOf(pl.plantId), soil, ph, '')) pen -= 5;
+    return pen;
+  };
+  const fit = (to: string, src: string) => (taken.has(to) ? -20 * crops.get(src)!.length : fitScore(grewIn(to), grewIn(src)) + soilPenalty(to, src));
   let best = 0;
   let bestScore = -Infinity;
   for (let k = 0; k < n; k++) {

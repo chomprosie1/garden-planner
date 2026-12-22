@@ -36,6 +36,7 @@ import { PhoneDrawBar, PhoneHandBar, PhoneSheet, PlantingBar } from '../PhonePla
 import { canDrawByHand, geometryForTool, helpForMessage, PlanCanvas, type CanvasApi, type Placing, type SketchPen, type Tool } from '../PlanCanvas';
 import { HelpButton, HelpLink, StuckNote } from '../HelpLink';
 import { SeasonPhoto } from '../SeasonPhoto';
+import { isDefaultLocation } from '../setup';
 import { PlanChips } from '../PlanChips';
 import { PlanList } from '../PlanList';
 import { PlanTips } from '../PlanTips';
@@ -705,7 +706,7 @@ export function Plan({ store, garden, userPlants, prefs, prefsStore, intent = nu
           sun={sun}
           grid={viewGrid}
           spot={phone ? spotText : null}
-          defaultLocation={garden.latitude === 52.5 && garden.longitude === -1.5}
+          defaultLocation={isDefaultLocation(garden)}
         />
       )}
       {!phone && tool === 'sketch' && sketchBar}

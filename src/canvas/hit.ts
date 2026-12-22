@@ -63,9 +63,10 @@ export function hitEdge(points: Point[], closed: boolean, p: Point, toleranceMm:
 export function hitPlanting(g: Garden, plantOf: (id: string) => Plant, p: Point, toleranceMm: number): Planting | null {
   // In the order they're drawn: the tallest is on top.
   const order = byHeight(g.plantings.filter(isActive), plantOf);
+  const byId = new Map(g.features.map((f) => [f.id, f]));
   for (let i = order.length - 1; i >= 0; i--) {
     const pl = order[i]!;
-    const plant = asDrawn(sizedPlant(plantOf(pl.plantId), pl), g.features.find((f) => f.id === pl.featureId));
+    const plant = asDrawn(sizedPlant(plantOf(pl.plantId), pl), byId.get(pl.featureId));
     if (closest(plantingShape(pl, plant), { kind: 'point', p }).d <= spreadOf(plant) / 2 + toleranceMm) return pl;
   }
   return null;

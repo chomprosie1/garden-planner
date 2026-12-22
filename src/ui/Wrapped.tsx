@@ -4,12 +4,9 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { todayIso } from '../model/ids';
 import type { Garden, Plant } from '../model/types';
-import { formatWeight, picksIn } from '../planting/harvest';
 import { fileSafe, posterFile } from '../share/poster';
 import { drawWrappedCard, seasonStats, seasonsWorth, seasonYear, wrappedCards } from '../share/wrapped';
 import { photoUrl } from '../storage/photos';
-import { useApp } from './appContext';
-import { PlantIcon } from './PlantIcon';
 import { useKitchen } from './Kitchen';
 import { harvestWorth } from '../kitchen/recipes';
 import { canShareFiles, download } from './ShareDialog';
@@ -98,50 +95,9 @@ export function WrappedDialog({ garden, plantOf, known, close }: { garden: Garde
   );
 }
 
-/** Today: what you've picked this year, and the season wrapped from September on, once there's a season's worth. */
 /** Whether there's a season's worth to wrap up: from September to January, with enough grown. */
 export function seasonReady(garden: Garden, plantOf: (id: string) => Plant, today: string): boolean {
   const month = Number(today.slice(5, 7));
   if (!(month >= 9 || month === 1)) return false;
   return seasonsWorth(seasonStats(garden, seasonYear(today), undefined, (id) => plantOf(id).category === 'weed'));
-}
-
-export function SeasonCard({ garden, plantOf }: { garden: Garden; plantOf: (id: string) => Plant }) {
-  const app = useApp();
-  const today = todayIso();
-  const year = Number(today.slice(0, 4));
-  const picked = useMemo(() => picksIn(garden, year), [garden, year]);
-  const month = Number(today.slice(5, 7));
-  const wrapTime = month >= 9 || month === 1;
-  // Wrapped only once there's a season's worth: not after the first pick of the year.
-  const grown = useMemo(() => {
-    if (!wrapTime) return 0;
-    const s = seasonStats(garden, seasonYear(today), undefined, (id) => plantOf(id).category === 'weed');
-    return seasonsWorth(s) ? s.plantings : 0;
-  }, [garden, wrapTime, today]);
-  if (!picked.length && !grown) return null;
-  const total = picked.reduce((a, t) => a + t.grams, 0);
-  return (
-    <section class="card season-card" aria-labelledby="season-title">
-      <div class="card-head">
-        <h2 id="season-title">{picked.length ? `Picked this year: ${formatWeight(total)}` : `Your ${seasonYear(today)} season`}</h2>
-      </div>
-      {picked.length > 0 && (
-        <ul class="plain-list season-top">
-          {picked.slice(0, 3).map((t) => (
-            <li key={t.plantId}>
-              <PlantIcon plant={plantOf(t.plantId)} size={24} stage="harvesting" />
-              <span>{plantOf(t.plantId).commonName}</span>
-              <span class="muted">{formatWeight(t.grams)}</span>
-            </li>
-          ))}
-        </ul>
-      )}
-      {wrapTime && grown > 0 && (
-        <button type="button" class="btn btn-primary" onClick={() => app.openWrapped()}>
-          Your season, wrapped
-        </button>
-      )}
-    </section>
-  );
 }

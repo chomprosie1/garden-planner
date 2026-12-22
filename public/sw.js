@@ -24,7 +24,12 @@ self.addEventListener('activate', (event) => {
 async function keep(cache, request, response) {
   await cache.put(request, response);
   const keys = await cache.keys();
-  for (const old of keys.slice(0, Math.max(0, keys.length - MAX_FILES))) await cache.delete(old);
+  const excess = keys.length - MAX_FILES;
+  if (excess <= 0) return;
+  // Evict seasonal photos before core app shell, scripts, styles, or fonts.
+  const photos = keys.filter((k) => k.url.includes('/seasons/'));
+  const others = keys.filter((k) => !k.url.includes('/seasons/') && k.url !== self.registration.scope);
+  for (const old of [...photos, ...others].slice(0, excess)) await cache.delete(old);
 }
 
 self.addEventListener('fetch', (event) => {
@@ -95,6 +100,18 @@ self.addEventListener('message', (event) => {
 
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
+async function fetchJson(url) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 10000);
+  try {
+    const res = await fetch(url, { signal: ctl.signal });
+    if (!res.ok) return null;
+    return await res.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function frostCheck() {
   const state = await caches.open(STATE);
   const saved = await state.match(SNAPSHOT);
@@ -102,7 +119,8 @@ async function frostCheck() {
   const snap = await saved.json();
   if (!snap.on || !Array.isArray(snap.items) || !snap.items.length) return;
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${snap.lat}&longitude=${snap.lon}&daily=temperature_2m_min&timezone=Europe%2FLondon&forecast_days=3`;
-  const reply = await (await fetch(url)).json();
+  const reply = await fetchJson(url);
+  if (!reply) return;
   const days = reply?.daily?.time || [];
   const mins = reply?.daily?.temperature_2m_min || [];
   for (let i = 0; i < days.length; i++) {
@@ -112,7 +130,7 @@ async function frostCheck() {
     const atRisk = snap.items.filter((it) => (it.nightGain > 0 ? min + it.nightGain <= 1 : min <= 3));
     if (!atRisk.length) continue;
     const told = `told-${days[i]}`;
-    if (await state.match(told)) return;
+    if (await state.match(told)) continue;
     await state.put(told, new Response('1'));
     const names = [...new Set(atRisk.map((a) => a.name))];
     const day = DAYS[new Date(`${days[i]}T12:00:00Z`).getUTCDay()];
@@ -165,7 +183,7 @@ async function uvCheck() {
   const told = `told-uv-${today}`;
   if (await state.match(told)) return;
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${snap.lat}&longitude=${snap.lon}&daily=uv_index_max&timezone=Europe%2FLondon&forecast_days=1`;
-  const reply = await (await fetch(url)).json();
+  const reply = await fetchJson(url);
   const uv = reply && reply.daily && reply.daily.uv_index_max && reply.daily.uv_index_max[0];
   if (typeof uv !== 'number' || Math.round(uv) < 6) return;
   await state.put(told, new Response('1'));

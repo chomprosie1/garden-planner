@@ -226,12 +226,10 @@ export function potProblems(g: Garden, plantOf: (id: string) => Plant): PotProbl
     if (!here.length) continue;
     const label = featureLabel(f).toLowerCase();
     const where = f.kind === 'pot' ? `this ${label === 'pot' ? 'pot' : label}` : `the ${label}`;
-    let tooSmall = false;
     for (const pl of here) {
       const plant = plantOf(pl.plantId);
       const need = potNeeds(plant);
       if (need <= size.across * 1.05) continue;
-      tooSmall = true;
       out.push({
         kind: 'small',
         feature: f,
@@ -244,7 +242,7 @@ export function potProblems(g: Garden, plantOf: (id: string) => Plant): PotProbl
     }
     // Counted by plants, not plantings: a block of lettuce is several plants.
     const counts = here.map((pl) => plantCount(pl, plantOf(pl.plantId)));
-    if (tooSmall || counts.reduce((a, b) => a + b, 0) < 2) continue;
+    if (counts.reduce((a, b) => a + b, 0) < 2) continue;
     // Together, more room than the pot has is crowded: the same figure as its badge, which keeps what's planned for a
     // date (next year's draft) apart from what's in it now.
     const plants = here.map((pl) => plantOf(pl.plantId));

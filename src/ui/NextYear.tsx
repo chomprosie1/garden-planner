@@ -123,7 +123,7 @@ export function NextYearDialog({ garden, store, plantOf, close }: { garden: Gard
   };
 
   return (
-    <dialog ref={ref} class="dialog clear-dialog next-dialog" aria-labelledby="next-title" onClose={close}>
+    <dialog ref={ref} class="dialog clear-dialog next-dialog" aria-labelledby="next-title" onClose={close} onClick={(e) => e.target === ref.current && ref.current?.close()}>
       <div class="dialog-body">
         <h2 id="next-title" class="title">
           Next year, drafted

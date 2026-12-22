@@ -402,9 +402,9 @@ export function gardenOutOfBounds(g: Garden): string[] {
   return errors;
 }
 
-/** A real calendar day, written YYYY-MM-DD. */
+/** A real calendar day, written YYYY-MM-DD (or an ISO UTC timestamp starting with one). */
 const isRealDay = (v: string): boolean => {
-  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(v);
+  const m = /^(\d{4})-(\d{2})-(\d{2})(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2}))?$/.exec(v);
   if (!m) return false;
   const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])];
   const t = new Date(Date.UTC(y, mo - 1, d));

@@ -191,9 +191,11 @@ export function startUp(fresh: () => Garden, s: Kv | null = safe(), now = new Da
 export function saveOpen(state: AppState, s: Kv | null = safe(), now = new Date()): boolean {
   const idx = loadIndex(s, now);
   if (!idx) return addGarden(state.garden, s, now, true) !== null && put(s, PLANTS, JSON.stringify(state.userPlants));
-  const ok = writeGarden(s, idx.open, state.garden, now) && put(s, PLANTS, JSON.stringify(state.userPlants));
+  let ok = writeGarden(s, idx.open, state.garden, now) && put(s, PLANTS, JSON.stringify(state.userPlants));
   const e = idx.gardens.find((g) => g.id === idx.open);
-  if (e && e.name !== state.garden.name) writeIndex(s, { ...idx, gardens: idx.gardens.map((g) => (g === e ? { ...g, name: state.garden.name } : g)) });
+  if (e && e.name !== state.garden.name) {
+    ok = writeIndex(s, { ...idx, gardens: idx.gardens.map((g) => (g === e ? { ...g, name: state.garden.name } : g)) }) && ok;
+  }
   return ok;
 }
 
@@ -300,9 +302,8 @@ export function blobsInUse(s: Kv | null = safe()): { photos: Set<string>; traces
   for (const e of idx.gardens) {
     const g = peekGarden(e.id, s);
     if (!g) {
-      // Unreadable, not gone: keep what might be its.
-      traces.add(traceKeyOf(e));
-      continue;
+      // Unreadable, not gone: skip tidying altogether so its photos and trace stay safe.
+      return null;
     }
     for (const n of g.notes) if (n.photo) photos.add(n.photo);
     for (const k of g.seeds ?? []) if (k.photo) photos.add(k.photo);

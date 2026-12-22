@@ -150,6 +150,9 @@ export function Beds({ store, garden, userPlants, prefs, intent, clearIntent }: 
               },
             ]}
           />
+          <button type="button" class="icon-btn" aria-label="Search everything" title="Search everything (Ctrl+K)" onClick={() => app.openSearch()}>
+            <Icon name="search" />
+          </button>
           <HelpButton topic="list" />
           <SettingsButton />
         </div>
@@ -212,15 +215,15 @@ export function Beds({ store, garden, userPlants, prefs, intent, clearIntent }: 
       <p class="muted small beds-foot">
         Want to see it laid out?{' '}
         <a
-          href="#/settings"
+          href="#/garden"
           onClick={(e) => {
             e.preventDefault();
-            app.go('settings');
+            showAsPlan(store, app.notify);
           }}
         >
-          Switch to a plan
-        </a>{' '}
-        in Settings: your beds are set out neatly, ready to arrange.
+          Show it as a plan
+        </a>
+        : your beds are set out neatly, ready to arrange.
       </p>
 
       {sheet && plants && (

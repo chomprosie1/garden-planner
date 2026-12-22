@@ -2,12 +2,10 @@
 // store and use a crop (and its recipes) on its plant card, a hint after you
 // log a pick, and what the year's harvest would have cost in the shops.
 
-import { useEffect, useMemo, useState } from 'preact/hooks';
-import { cropOf, croppingNow, KEEP_LABEL, minutesText, recipesFor, recipesWith, type Kitchen, type Recipe } from '../kitchen/recipes';
-import { todayIso } from '../model/ids';
-import type { Garden, Plant } from '../model/types';
+import { useEffect, useState } from 'preact/hooks';
+import { cropOf, KEEP_LABEL, minutesText, recipesWith, type Kitchen, type Recipe } from '../kitchen/recipes';
+import type { Plant } from '../model/types';
 import { PlantIcon } from './PlantIcon';
-import { useWeatherNow } from './useWeather';
 
 let loaded: Kitchen | null = null;
 
@@ -57,43 +55,6 @@ export function RecipeItem({ recipe, plantOf }: { recipe: Recipe; plantOf: (id: 
         </ol>
       </div>
     </details>
-  );
-}
-
-/** Today: what's cropping this week, and a few recipes for it. No pounds: shop prices go stale (what it's worth is in Wrapped, for fun). */
-export function KitchenCard({ garden, plantOf }: { garden: Garden; plantOf: (id: string) => Plant }) {
-  const kitchen = useKitchen();
-  const { weather } = useWeatherNow();
-  const today = todayIso();
-  const month = Number(today.slice(5, 7));
-  const crops = useMemo(() => (kitchen ? croppingNow(garden, plantOf, kitchen, today, weather) : []), [kitchen, garden, plantOf, today, weather]);
-  const recipes = useMemo(() => (kitchen ? recipesFor(crops, month, kitchen.recipes) : []), [kitchen, crops, month]);
-  if (!kitchen || !crops.length) return null;
-  return (
-    <section class="card kitchen-card" aria-labelledby="kitchen-title">
-      <div class="section-head">
-        <h2 id="kitchen-title">In the kitchen this week</h2>
-      </div>
-      {crops.length > 0 && (
-        <>
-          <ul class="kitchen-crops" aria-label="Ready to pick">
-            {crops.map((id) => (
-              <li key={id}>
-                <PlantIcon plant={plantOf(id)} size={28} stage="harvesting" />
-                <span>{plantOf(id).commonName}</span>
-              </li>
-            ))}
-          </ul>
-          {recipes.length > 0 && (
-            <div class="recipes">
-              {recipes.map((r) => (
-                <RecipeItem key={r.id} recipe={r} plantOf={plantOf} />
-              ))}
-            </div>
-          )}
-        </>
-      )}
-    </section>
   );
 }
 

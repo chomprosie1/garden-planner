@@ -41,7 +41,7 @@ export function ShoppingDialog({ garden, store, plantOf, feeding, close }: { gar
   };
 
   return (
-    <dialog ref={ref} class="dialog clear-dialog shop-dialog" aria-labelledby="shop-title" onClose={close}>
+    <dialog ref={ref} class="dialog clear-dialog shop-dialog" aria-labelledby="shop-title" onClose={close} onClick={(e) => e.target === ref.current && ref.current?.close()}>
       <div class="dialog-body">
         <h2 id="shop-title" class="title">
           Shopping list

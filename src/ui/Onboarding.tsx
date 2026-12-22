@@ -127,12 +127,26 @@ export function Onboarding({ store, garden, prefs, prefsStore, go, notify, again
     const file = input.files?.[0];
     input.value = '';
     if (!file) return;
-    const result = parseFileText(await file.text());
+    let result;
+    try {
+      result = parseFileText(await file.text());
+    } catch {
+      return setMessage({ kind: 'error', lines: ['That file couldn’t be read.'] });
+    }
     if (!result.ok) return setMessage({ kind: 'error', lines: ['That file couldn’t be restored:', ...result.errors.slice(0, 4)] });
     // Nothing else on this screen while it's coming back: the steps of setting up would overwrite it.
     setMessage(null);
     setRestoring(true);
-    await restoreBackup(store, prefsStore, result, false, false);
+    let restored: unknown;
+    try {
+      restored = await restoreBackup(store, prefsStore, result, false, false);
+    } catch {
+      restored = null;
+    }
+    if (restored === null) {
+      setRestoring(false);
+      return setMessage({ kind: 'error', lines: ['There wasn’t enough room in this browser to restore that garden. Try clearing space or removing a backup with photos.'] });
+    }
     // It's been set up already, on the old device.
     prefsStore.set({ onboarded: true, welcomeAgain: false, seenNews: latestNews().id, welcomedOn: todayIso(), setupHidden: true, northChecked: true });
     go('home');

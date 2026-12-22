@@ -29,10 +29,21 @@ export const ATTRIBUTION = 'Weather data by Open-Meteo.com';
  * This year's weather for a place. The forecast is the one that matters most: if the archive fails, the forecast is
  * enough; if the forecast fails, it throws.
  */
+async function fetchWithTimeout(get: typeof fetch, url: string, ms = 10_000): Promise<Response> {
+  if (get !== fetch || typeof AbortController === 'undefined') return get(url);
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  try {
+    return await get(url, { signal: ctl.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 export async function fetchWeather(lat: number, lon: number, today: string, now: Date = new Date(), get: typeof fetch = fetch): Promise<Weather> {
   const urls = weatherUrls(lat, lon, today);
   const load = async (url: string) => {
-    const res = await get(url);
+    const res = await fetchWithTimeout(get, url);
     if (!res.ok) throw new Error(`Open-Meteo said ${res.status}.`);
     return parseDaily(await res.json());
   };

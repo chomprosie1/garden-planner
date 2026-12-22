@@ -120,19 +120,26 @@ export function plantMatches(p: Plant, typed: string[], kinds = false): number |
 
 export function filterPlants(plants: Plant[], f: PlantFilter): Plant[] {
   const words = fold(f.query).split(/\s+/).filter(Boolean);
-  return plants.filter((p) => {
-    if (f.category !== 'all' && p.category !== f.category) return false;
+  const scored: { plant: Plant; score: number }[] = [];
+  for (const p of plants) {
+    if (f.category !== 'all' && p.category !== f.category) continue;
     // Weeds are only listed when you ask for them: by the Weeds filter, or by name.
-    if (f.category === 'all' && p.category === 'weed' && words.length === 0) return false;
+    if (f.category === 'all' && p.category === 'weed' && words.length === 0) continue;
     // Varieties are listed on their plant's card, and found by name.
-    if (p.varietyOf && words.length === 0) return false;
-    if (f.light !== 'all' && p.conditions.light !== f.light) return false;
-    if (f.sowMonth !== null && !canSowIn(p, f.sowMonth)) return false;
-    if (f.checkedOnly && !p.verified && !p.userAdded) return false;
-    if (f.easyOnly && !isEasy(p)) return false;
-    if (words.length === 0) return true;
-    return plantMatches(p, words) !== null;
-  });
+    if (p.varietyOf && words.length === 0) continue;
+    if (f.light !== 'all' && p.conditions.light !== f.light) continue;
+    if (f.sowMonth !== null && !canSowIn(p, f.sowMonth)) continue;
+    if (f.checkedOnly && !p.verified && !p.userAdded) continue;
+    if (f.easyOnly && !isEasy(p)) continue;
+    if (words.length === 0) {
+      scored.push({ plant: p, score: 0 });
+      continue;
+    }
+    const score = plantMatches(p, words);
+    if (score !== null) scored.push({ plant: p, score });
+  }
+  if (words.length > 0) scored.sort((a, b) => b.score - a.score);
+  return scored.map((s) => s.plant);
 }
 
 const MONTH_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

@@ -109,9 +109,10 @@ export function Plants({ store, garden, userPlants, go, openId = null, clearOpen
   const its = (n: number, one: string) => (n === 1 ? one : `${n} ${one}s`);
   const remove = (p: Plant) => {
     const uses = usesOf(store.get(), p.id);
+    const went = [uses.plantings && its(uses.plantings, 'planting'), uses.past && its(uses.past, 'past planting'), uses.trays && its(uses.trays, 'tray')].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' and $1');
+    if (went && !window.confirm(`Delete “${p.commonName}” and its ${went} in this garden? You can still undo straight after.`)) return;
     store.apply(deleteUserPlant(p.id));
     setPanel(null);
-    const went = [uses.plantings && its(uses.plantings, 'planting'), uses.past && its(uses.past, 'past planting'), uses.trays && its(uses.trays, 'tray')].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' and $1');
     app.notify(`"${p.commonName}" deleted${went ? `, with its ${went} in this garden` : ''}.`, { undo: true });
   };
   /** Where a plant is growing on the plan: "Veg bed", "Bed two". */
@@ -147,6 +148,9 @@ export function Plants({ store, garden, userPlants, go, openId = null, clearOpen
     <div class="plants-list-pane">
       <header class="page-head">
         <h1 class="title">Plants</h1>
+        <button type="button" class="icon-btn" aria-label="Search everything" title="Search everything (Ctrl+K)" onClick={() => app.openSearch()}>
+          <Icon name="search" />
+        </button>
         <HelpButton topic="adding-plants" />
         <SettingsButton />
       </header>
@@ -156,7 +160,7 @@ export function Plants({ store, garden, userPlants, go, openId = null, clearOpen
         <input type="search" placeholder="Search by name, e.g. bean or Allium" value={filter.query} onInput={(e) => setFilter({ ...filter, query: (e.currentTarget as HTMLInputElement).value, ...(filter.query.trim() ? {} : { easyOnly: false }) })} />
       </label>
       <div class="filters">
-        <select aria-label="Kind of plant" value={filter.category} onChange={(e) => setFilter({ ...filter, category: (e.currentTarget as HTMLSelectElement).value as PlantFilter['category'] })}>
+        <select aria-label="Kind of plant" value={filter.category} onChange={(e) => setFilter({ ...filter, category: (e.currentTarget as HTMLSelectElement).value as PlantFilter['category'], easyOnly: false })}>
           <option value="all">All kinds</option>
           {PLANT_CATEGORIES.map((c) => (
             <option key={c} value={c}>

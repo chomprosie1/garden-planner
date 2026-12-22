@@ -31,29 +31,45 @@ export async function record(canvas: HTMLCanvasElement, frames: number, draw: (i
     stream = canvas.captureStream(fps);
     track = stream.getVideoTracks()[0] as FrameTrack | undefined;
   }
-  const rec = new MediaRecorder(stream, { mimeType: type, videoBitsPerSecond: 5_000_000 });
+  let rec: MediaRecorder;
+  try {
+    rec = new MediaRecorder(stream, { mimeType: type, videoBitsPerSecond: 5_000_000 });
+  } catch (err) {
+    stream.getTracks().forEach((t) => t.stop());
+    throw err;
+  }
   const chunks: Blob[] = [];
   rec.ondataavailable = (e) => {
     if (e.data.size) chunks.push(e.data);
   };
-  const stopped = new Promise<void>((r) => (rec.onstop = () => r()));
-  rec.start();
-  for (let i = 0; i < frames; i++) {
-    if (opts.cancelled?.()) break;
-    const started = performance.now();
-    draw(i);
-    track?.requestFrame?.();
-    opts.progress?.(i + 1);
-    await sleep(Math.max(0, 1000 / fps - (performance.now() - started)));
+  const stopped = new Promise<void>((resolve, reject) => {
+    rec.onstop = () => resolve();
+    rec.onerror = (e) => reject((e as Event & { error?: unknown }).error ?? new Error('Video recording failed.'));
+  });
+  try {
+    rec.start();
+    for (let i = 0; i < frames; i++) {
+      if (opts.cancelled?.()) break;
+      const started = performance.now();
+      draw(i);
+      track?.requestFrame?.();
+      opts.progress?.(i + 1);
+      await sleep(Math.max(0, 1000 / fps - (performance.now() - started)));
+    }
+    // Hold the last week for a moment, unless cancelled.
+    if (!opts.cancelled?.()) {
+      for (let k = 0; k < fps; k++) {
+        if (opts.cancelled?.()) break;
+        track?.requestFrame?.();
+        await sleep(1000 / fps);
+      }
+    }
+    if (rec.state !== 'inactive') rec.stop();
+    await stopped;
+  } finally {
+    if (rec.state !== 'inactive') rec.stop();
+    stream.getTracks().forEach((t) => t.stop());
   }
-  // Hold the last week for a moment.
-  for (let k = 0; k < fps; k++) {
-    track?.requestFrame?.();
-    await sleep(1000 / fps);
-  }
-  rec.stop();
-  await stopped;
-  track?.stop();
   if (opts.cancelled?.()) return null;
   const base = type.split(';')[0]!;
   return new File(chunks, `${opts.name}.${base === 'video/mp4' ? 'mp4' : 'webm'}`, { type: base });

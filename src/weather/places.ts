@@ -61,11 +61,22 @@ export function placeUrl(query: string): { url: string; kind: 'postcode' | 'outc
   return { url: `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=6&language=en&format=json&countryCode=GB`, kind: 'name' };
 }
 
+async function fetchWithTimeout(get: typeof fetch, url: string, ms = 10_000): Promise<Response> {
+  if (get !== fetch || typeof AbortController === 'undefined') return get(url);
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  try {
+    return await get(url, { signal: ctl.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 /** Places matching what you typed; none if nothing matches. Throws if the search couldn't be made (offline, say). */
 export async function searchPlaces(query: string, get: typeof fetch = fetch): Promise<Place[]> {
   if (query.trim().length < 2) return [];
   const { url, kind } = placeUrl(query);
-  const res = await get(url);
+  const res = await fetchWithTimeout(get, url);
   // "LS63", typed without its space, reads as a first half that doesn't exist: try it as "LS6 3".
   if (res.status === 404 && kind === 'outcode' && /^[A-Z]{1,2}\d[A-Z\d]?\d$/i.test(query.trim())) return searchPlaces(`${query.trim().slice(0, -1)} ${query.trim().slice(-1)}`, get);
   // postcodes.io says 404 for a postcode it doesn't know: that's no match, not a failure.

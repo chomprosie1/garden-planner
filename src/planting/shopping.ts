@@ -181,6 +181,8 @@ export function shoppingList(g: Garden, plantOf: (id: string) => Plant, today: s
   let sowUnderCover = false;
   /** Plants going in soon. */
   const soon = new Set<string>();
+  /** Seeds left in each packet as we allocate them across planned plants and varieties. */
+  const seedsLeft = new Map<string, number>((g.seeds ?? []).map((p) => [p.id, p.count === undefined ? Infinity : p.count]));
   for (const plant of plants) {
     const list = planned.get(plant.id) ?? [];
     const n = list.reduce((t, pl) => t + plantCount(pl, plant), 0);
@@ -209,8 +211,20 @@ export function shoppingList(g: Garden, plantOf: (id: string) => Plant, today: s
     if (sowingNow(plant, Number(sowOn.slice(5, 7)), list[0])?.method !== 'direct' && !(bed ? sowsInPot(g, plant, bed) : sowsOnBalcony(g, plant))) sowUnderCover = true;
     // Seed in date when it's sown, and enough of it: a packet with no count is taken to be enough.
     const good = packetsFor(g, plant, plantOf).filter((p) => seedState(p, sowOn) !== 'old');
-    const have = good.some((p) => p.count === undefined) ? Infinity : good.reduce((t, p) => t + (p.count ?? 0), 0);
-    if (good.length && have >= Math.max(1, n)) continue;
+    const need = Math.max(1, n);
+    const have = good.reduce((t, p) => t + (seedsLeft.get(p.id) ?? 0), 0);
+    if (good.length && have >= need) {
+      let left = need;
+      for (const p of good) {
+        if (left <= 0) break;
+        const avail = seedsLeft.get(p.id) ?? 0;
+        if (avail === Infinity) break;
+        const take = Math.min(avail, left);
+        seedsLeft.set(p.id, avail - take);
+        left -= take;
+      }
+      continue;
+    }
     const old = packetsFor(g, plant, plantOf).length > good.length && !good.length;
     const note = old ? `The packet in your tin is past its sow-by date by then: fresh seed comes up better. ${forWhat}` : good.length ? `Your tin has about ${plural(have, 'seed', 'seeds')}. ${forWhat}` : forWhat;
     const kind = autumnKind(plant, Number(sowOn.slice(5, 7)));

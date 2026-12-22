@@ -7,7 +7,7 @@ const { version } = JSON.parse(readFileSync(new URL('./package.json', import.met
 
 // Served from https://chomprosie1.github.io/garden-planner/
 export default defineConfig({
-  base: '/garden-planner/',
+  base: process.env.VITE_BASE ?? '/garden-planner/',
   plugins: [preact()],
   define: {
     __APP_VERSION__: JSON.stringify(version),

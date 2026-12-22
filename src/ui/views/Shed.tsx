@@ -133,14 +133,17 @@ export function Shed({ store, garden, userPlants, sowPlantId = null, clearSow }:
     <div class="page shed-page">
       <header class="page-head">
         <h1 class="title">{shedName(garden)}</h1>
-        <HelpButton topic="sowing" />
-        <SettingsButton />
         <button type="button" class="btn btn-primary shed-sow-btn" onClick={() => (show('trays'), setSowing(''))}>
           Sow seeds
         </button>
+        <button type="button" class="icon-btn" aria-label="Search everything" title="Search everything (Ctrl+K)" onClick={() => app.openSearch()}>
+          <Icon name="search" />
+        </button>
+        <HelpButton topic="sowing" />
+        <SettingsButton />
       </header>
       <p class="muted small shed-frost">
-        <GlossText text={lastFrostText(frost.lastFrost)} /> First frost about {short(inYear(frost.firstFrost, 2027))}
+        <GlossText text={lastFrostText(frost.lastFrost)} /> First frost about {short(inYear(frost.firstFrost, year))}
         {frost.estimated ? ', estimated from your location' : ''}.{' '}
         <a
           href="#/settings"
@@ -154,18 +157,48 @@ export function Shed({ store, garden, userPlants, sowPlantId = null, clearSow }:
       </p>
 
       <div class="shed-tabs shed-pages" role="tablist" aria-label="In the shed">
-        {SHED_PAGES.map(([id, label]) => (
-          <button key={id} type="button" role="tab" class="mode-tab" aria-selected={page === id} onClick={() => show(id)}>
+        {SHED_PAGES.map(([id, label], idx) => (
+          <button
+            key={id}
+            id={`shed-tab-${id}`}
+            type="button"
+            role="tab"
+            class="mode-tab"
+            aria-selected={page === id}
+            aria-controls={`shed-panel-${id}`}
+            tabIndex={page === id ? 0 : -1}
+            onClick={() => show(id)}
+            onKeyDown={(e) => {
+              let next = -1;
+              if (e.key === 'ArrowRight') next = (idx + 1) % SHED_PAGES.length;
+              else if (e.key === 'ArrowLeft') next = (idx + SHED_PAGES.length - 1) % SHED_PAGES.length;
+              else if (e.key === 'Home') next = 0;
+              else if (e.key === 'End') next = SHED_PAGES.length - 1;
+              if (next < 0) return;
+              e.preventDefault();
+              const nextId = SHED_PAGES[next]![0];
+              show(nextId);
+              document.getElementById(`shed-tab-${nextId}`)?.focus();
+            }}
+          >
             {label}
           </button>
         ))}
       </div>
 
-      {page === 'seeds' && plants && <SeedTin store={store} garden={garden} plants={plants} plantOf={plantOf} />}
-      {page === 'feeds' && plants && <FeedShelf store={store} garden={garden} plantOf={plantOf} />}
+      {page === 'seeds' && plants && (
+        <div role="tabpanel" id="shed-panel-seeds" aria-labelledby="shed-tab-seeds">
+          <SeedTin store={store} garden={garden} plants={plants} plantOf={plantOf} />
+        </div>
+      )}
+      {page === 'feeds' && plants && (
+        <div role="tabpanel" id="shed-panel-feeds" aria-labelledby="shed-tab-feeds">
+          <FeedShelf store={store} garden={garden} plantOf={plantOf} />
+        </div>
+      )}
 
       {page === 'trays' && (
-        <>
+        <div role="tabpanel" id="shed-panel-trays" aria-labelledby="shed-tab-trays">
           {ready.length > 0 && (
             <section class="card shed-ready" aria-labelledby="ready-head">
               <h2 id="ready-head">Ready for the garden</h2>
@@ -333,7 +366,7 @@ export function Shed({ store, garden, userPlants, sowPlantId = null, clearSow }:
 
           <AddPlace onAdd={(kind) => commit((g) => addPlace(g, makePlace(kind)))} />
           <p class="assumption">Germination times and frost dates are averages. Seeds come up faster somewhere warm, and a late frost can catch anyone out.</p>
-        </>
+        </div>
       )}
     </div>
   );

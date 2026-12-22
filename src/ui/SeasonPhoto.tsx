@@ -43,11 +43,11 @@ export function PhotoCredit({ photo, inline = false }: { photo: Photo; inline?: 
         </span>
       </summary>
       <div class="credit-full">
-        <a href={photo.sourceUrl} target="_blank" rel="noopener">
+        <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer">
           {photo.title}
         </a>{' '}
         by {photo.author}.{' '}
-        <a href={photo.licenceUrl} target="_blank" rel="noopener license">
+        <a href={photo.licenceUrl} target="_blank" rel="noopener noreferrer license">
           {photo.licence}
         </a>
         . {photo.changes}

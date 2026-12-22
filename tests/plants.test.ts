@@ -49,6 +49,7 @@ describe('starter library', () => {
       it('has spacing no wider than it is sensible for the spread', () => {
         expect(p.size.spacingMm).toBeGreaterThan(0);
         expect(p.size.spacingMm).toBeLessThanOrEqual(3000);
+        if (p.size.closeSpacingMm !== undefined) expect(p.size.closeSpacingMm).toBeLessThanOrEqual(p.size.spacingMm);
       });
     });
   }

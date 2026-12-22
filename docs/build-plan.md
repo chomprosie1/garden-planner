@@ -3354,6 +3354,13 @@ Built 9 to 11 Nov 2026, pushed 11 Nov. Schema 28: a copy remembers the plant it 
 - **The sweep, followed up:** cape gooseberry and ground cherry get picking jobs in their own year (the sweep looked a year on). Hart's tongue and male fern, pittosporum and euonymus still get no jobs: their care needs sourced dates, for the data track.
 - Open: retiring a plant with a history, rather than deleting it, would need a new field. Your call.
 
+### Maintenance pass — Speed, search and steadiness (as built, 0.57.11)
+Built 19 Dec 2026, pushed 22 Dec 2026. No schema change.
+
+- **Performance:** sun hours run off the main thread in `src/sun/hours.worker.ts` (via `src/ui/useSunHours.ts`); the 3D view renders on demand and disposes textures and depth materials cleanly (`src/three/view.ts`); fonts load Latin subsets only (`src/theme/fonts.ts`); `hitPlanting` indexes features by id (`src/canvas/hit.ts`).
+- **Search and small UI fixes:** search button added to Today, Beds, Plants and Shed; `"All [season] jobs"` shortcut in Today's menu; direct `"Show it as a plan"` link on Beds; keyboard tab navigation and ARIA `tabpanel`s on Shed; backdrop click-to-close on Next Year and Shopping dialogs; unused `KitchenCard` and `SeasonCard` removed; `rel="noopener noreferrer"` on external photo/credit links.
+- **Correctness and resilience:** whole-id matching for multi-pot watering ticks (`src/calendar/watering.ts`); pot-aware season feeding (`src/feeding/schedule.ts`); soil-preference crop rotation (`src/planting/rotation.ts`) and shared parent seed-packet deduction (`src/planting/shopping.ts`), both with tests in `tests/next-year.test.ts`; scored search ordering (`src/library/library.ts`); `closeSpacingMm <= spacingMm` fixes for pea, spring onion and radish (`data/plants/vegetable.json`, checked in `tests/plants.test.ts`); confirmation before deleting an in-use custom plant (`src/ui/views/Plants.tsx`); 10 s fetch timeouts (`src/weather/openMeteo.ts`, `src/weather/places.ts`, `public/sw.js`); pooled IndexedDB connection and safer autosave/blob tidying/SW cache eviction; timelapse recorder error and cancel cleanup (`src/share/timelapse.ts`); `VITE_BASE` support in `vite.config.ts`.
+
 ### Release 57k — Basic UX (started)
 - "No room" says nothing was added. None of those notices offered Undo, and an empty change records no Undo step.
 - Still to do: the walk-through (finding the month view, the list of beds and Notes, a less crowded plan on a phone).

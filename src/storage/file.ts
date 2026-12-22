@@ -117,5 +117,5 @@ export function saveToDevice(file: File): void {
   a.href = URL.createObjectURL(file);
   a.download = file.name;
   a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
 }
