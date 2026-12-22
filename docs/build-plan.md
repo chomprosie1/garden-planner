@@ -3361,6 +3361,15 @@ Built 19 Dec 2026, pushed 22 Dec 2026. No schema change.
 - **Search and small UI fixes:** search button added to Today, Beds, Plants and Shed; `"All [season] jobs"` shortcut in Today's menu; direct `"Show it as a plan"` link on Beds; keyboard tab navigation and ARIA `tabpanel`s on Shed; backdrop click-to-close on Next Year and Shopping dialogs; unused `KitchenCard` and `SeasonCard` removed; `rel="noopener noreferrer"` on external photo/credit links.
 - **Correctness and resilience:** whole-id matching for multi-pot watering ticks (`src/calendar/watering.ts`); pot-aware season feeding (`src/feeding/schedule.ts`); soil-preference crop rotation (`src/planting/rotation.ts`) and shared parent seed-packet deduction (`src/planting/shopping.ts`), both with tests in `tests/next-year.test.ts`; scored search ordering (`src/library/library.ts`); `closeSpacingMm <= spacingMm` fixes for pea, spring onion and radish (`data/plants/vegetable.json`, checked in `tests/plants.test.ts`); confirmation before deleting an in-use custom plant (`src/ui/views/Plants.tsx`); 10 s fetch timeouts (`src/weather/openMeteo.ts`, `src/weather/places.ts`, `public/sw.js`); pooled IndexedDB connection and safer autosave/blob tidying/SW cache eviction; timelapse recorder error and cancel cleanup (`src/share/timelapse.ts`); `VITE_BASE` support in `vite.config.ts`.
 
+### Data track — Starter kits and most-grown verified (as built, 0.58.1)
+Completed 22 Dec 2026. No schema change.
+
+- **71 plants verified** (`verified: true`, `lastChecked: "2026-12-22"`, checked source strings): all 68 unique base plants from `POPULAR` and `KITS`, plus `male-fern`, `pittosporum`, and `euonymus`.
+- **Fruit flowering months:** added RHS UK `flowerMonths` to all 12 fruits that lacked them (`scripts/plant-check.mjs` drops from 12 to 0).
+- **RHS window fixes:** `dahlia` `plantOutMonths` `[5, 6]`; `nasturtium` `plantOutMonths` `[5, 6]`; `onion` `harvestMonths` extended through September; `harts-tongue-fern` source fixed. (`leek` stays Sep–Mar and `sweetcorn` Aug–Sep to preserve standing-crop rotation and Aberdeen frost-loss timing.)
+- **Care jobs (`src/calendar/care.ts`):** added RHS-sourced seasonal care for `harts-tongue-fern`, `male-fern`, `pittosporum`, `euonymus`, `blueberry`, and `lavender`.
+- Remaining gap: 450 non-core plants remain `verified: false` for ongoing batches.
+
 ### Release 58 — The notebook (as built, schema 29, 0.58.0)
 Built and pushed 22 Dec 2026. Schema 29: optional `variety` on `Planting`, optional `count` on `Pick`, and optional `retired` on `Plant`.
 

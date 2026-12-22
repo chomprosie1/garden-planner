@@ -131,8 +131,10 @@ describe('checking plants (U5)', () => {
     const store = createChecksStore(storage);
     store.check('carrot', '2026-10-06');
     expect(createChecksStore(storage).get()).toEqual({ carrot: '2026-10-06' });
+    const carrotUnchecked: Plant = { ...plantOf('carrot'), verified: false };
+    const onionUnchecked: Plant = { ...plantOf('onion'), verified: false };
     const mine: Plant = { ...plantOf('carrot'), id: 'user-x', userAdded: true, verified: false };
-    const out = applyChecks([plantOf('carrot'), plantOf('onion'), mine], { carrot: '2026-10-06', 'user-x': '2026-10-06' });
+    const out = applyChecks([carrotUnchecked, onionUnchecked, mine], { carrot: '2026-10-06', 'user-x': '2026-10-06' });
     expect(out[0]).toMatchObject({ verified: true, lastChecked: '2026-10-06' });
     expect(out[1]!.verified).toBe(false);
     expect(out[2]!.verified).toBe(false);

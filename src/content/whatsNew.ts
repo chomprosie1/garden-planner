@@ -17,6 +17,17 @@ export interface NewsEntry {
 
 export const WHATS_NEW: NewsEntry[] = [
   {
+    id: '2026-12-22-checked-plants',
+    date: '2026-12-22',
+    title: 'Top plants checked against RHS advice',
+    items: [
+      'All 71 plants in the starter kits and most-grown list have been checked against RHS growing guides, with sources and check dates recorded.',
+      'Added flowering months for every fruit in the library and seasonal care jobs for ferns, blueberries, lavender, pittosporum and euonymus.',
+      'Tightened planting-out and harvest windows for dahlias, nasturtiums and onions.',
+    ],
+    tryIt: { label: 'Browse Plants', view: 'plants' },
+  },
+  {
     id: '2026-12-22-notebook',
     date: '2026-12-22',
     title: 'Varieties, a Harvests page, and retiring old plants',

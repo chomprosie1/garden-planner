@@ -10,6 +10,12 @@
 // - apples: free-standing trees in winter, trained ones in late summer;
 // - chives: after flowering, the flower stalks or the clump cut to about 5 cm;
 // - rosemary and thyme: a light trim after flowering, not into old wood.
+// Checked 22 Dec 2026 against RHS plant guides:
+// - hart's tongue fern and male fern: cut old/dead fronds back before spring growth;
+// - pittosporum: light trim in mid-spring within green growth, never into bare wood;
+// - euonymus: snip dead, damaged or stray shoots in early spring;
+// - blueberry: late-winter thinning of oldest stems once established;
+// - lavender: trim spent flower stalks and 2–3 cm of green growth after flowering.
 // Pure: a plant and a month in, what to do out.
 
 import { runEnds } from '../library/library';
@@ -42,6 +48,12 @@ const CARE: Record<string, Care[]> = {
   chives: [{ verb: 'Trim', text: 'Now it’s finished flowering, snip out the flower stalks at the base, or cut the clump to about 5 cm for a flush of fresh leaves.' }],
   rosemary: [{ verb: 'Trim', text: 'Now the flowers have faded, trim it lightly to keep it compact. Don’t cut back into old wood.' }],
   thyme: [{ verb: 'Trim', text: 'Now it’s finished flowering, trim it lightly. Don’t cut into old wood: it may not grow back.' }],
+  'harts-tongue-fern': [{ verb: 'Tidy', months: [3], text: 'Cut away old, brown or tattered fronds near the base before fresh ones unfurl.' }],
+  'male-fern': [{ verb: 'Tidy', months: [3], text: 'Cut dead fronds back to the base before new ones unfurl in spring.' }],
+  pittosporum: [{ verb: 'Prune', months: [4], text: 'Lightly trim dead, frost-damaged or stray shoots within the green growth. Don’t cut back into bare old wood.' }],
+  euonymus: [{ verb: 'Prune', months: [3], text: 'Snip out dead, damaged or stray shoots before new growth starts.' }],
+  blueberry: [{ verb: 'Prune', months: [2, 3], text: 'Once established, take out one or two of the oldest stems near the base in late winter to make room for young fruiting wood.' }],
+  lavender: [{ verb: 'Trim', text: 'Once flowering finishes, trim back spent stalks and about 2 to 3 cm of green growth to keep it compact. Don’t cut into bare old wood.' }],
 };
 
 /** What wants doing this month for a plant that's settled in, by its own name or the plant it's a kind of. */
