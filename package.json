@@ -1,7 +1,7 @@
 {
   "name": "garden-planner",
   "private": true,
-  "version": "0.58.1",
+  "version": "0.58.2",
   "description": "A to-scale garden planner: layout, plants, jobs by month, and sun and shade.",
   "type": "module",
   "scripts": {
@@ -9,6 +9,9 @@
     "build": "tsc -p tsconfig.json && tsc -p tsconfig.node.json && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:fast": "vitest run --exclude tests/art.test.ts --exclude tests/three.test.ts",
+    "test:heavy": "vitest run tests/art.test.ts tests/three.test.ts",
+    "test:e2e": "playwright test",
     "test:watch": "vitest",
     "add-photo": "node tools/add-photo.ts",
     "icons": "node tools/make-icons.ts"
@@ -28,6 +31,7 @@
     "three": "^0.186.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.4",
     "@types/three": "^0.186.0",

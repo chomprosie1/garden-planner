@@ -7323,6 +7323,10 @@ summary {
 .harvest-unit-toggle {
   margin-left: auto;
 }
+.lazy-loading {
+  padding: 2rem var(--gutter);
+  text-align: center;
+}
 @media (max-width: 700px) {
   .toolbar {
     padding: 0.35rem 0.5rem;

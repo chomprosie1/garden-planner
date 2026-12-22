@@ -3361,6 +3361,13 @@ Built 19 Dec 2026, pushed 22 Dec 2026. No schema change.
 - **Search and small UI fixes:** search button added to Today, Beds, Plants and Shed; `"All [season] jobs"` shortcut in Today's menu; direct `"Show it as a plan"` link on Beds; keyboard tab navigation and ARIA `tabpanel`s on Shed; backdrop click-to-close on Next Year and Shopping dialogs; unused `KitchenCard` and `SeasonCard` removed; `rel="noopener noreferrer"` on external photo/credit links.
 - **Correctness and resilience:** whole-id matching for multi-pot watering ticks (`src/calendar/watering.ts`); pot-aware season feeding (`src/feeding/schedule.ts`); soil-preference crop rotation (`src/planting/rotation.ts`) and shared parent seed-packet deduction (`src/planting/shopping.ts`), both with tests in `tests/next-year.test.ts`; scored search ordering (`src/library/library.ts`); `closeSpacingMm <= spacingMm` fixes for pea, spring onion and radish (`data/plants/vegetable.json`, checked in `tests/plants.test.ts`); confirmation before deleting an in-use custom plant (`src/ui/views/Plants.tsx`); 10 s fetch timeouts (`src/weather/openMeteo.ts`, `src/weather/places.ts`, `public/sw.js`); pooled IndexedDB connection and safer autosave/blob tidying/SW cache eviction; timelapse recorder error and cancel cleanup (`src/share/timelapse.ts`); `VITE_BASE` support in `vite.config.ts`.
 
+### Engineering pass — Test speed, bundle splitting and E2E smoke tests (as built, 0.58.2)
+Built and pushed 22 Dec 2026. No schema change.
+
+- **Vitest speed (`vite.config.ts`, `package.json`):** enabled `isolate: false` and `fsModuleCache: true`, and added `test:fast` (excludes `art.test.ts` and `three.test.ts`), `test:heavy`, and `test:e2e`. Full 79-file run dropped from ~55–60 s to **12.08 s** (`test:fast` **10.24 s** cold), with all 4,369 tests passing.
+- **Route and dialog code-splitting (`src/ui/lazyView.tsx`, `src/ui/App.tsx`, `src/ui/views/Plan.tsx`, `src/ui/views/Beds.tsx`):** kept `Home` and `Welcome` eager and lazy-loaded all secondary views and heavy dialogs. Main JS chunk (`dist/assets/index-*.js`) dropped from **1,008.71 kB** (`339.52 kB` gzip) to **321.98 kB** (`108.84 kB` gzip) — **-68%**.
+- **Playwright E2E smoke tests (`playwright.config.ts`, `e2e/smoke.spec.ts`, `.github/workflows/deploy.yml`):** 6 mobile (390 px) and desktop (1280 px) smoke tests covering onboarding, the Undo toast regression (page never collapses), varieties + Harvests (kg/g, lb & oz, count), opening every lazy-loaded route, backup restore persistence, and Extra large + High contrast overflow. Runs in CI on push.
+
 ### Data track — Starter kits and most-grown verified (as built, 0.58.1)
 Completed 22 Dec 2026. No schema change.
 

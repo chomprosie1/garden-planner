@@ -21,7 +21,7 @@ This is still a proof of concept. Test what a change could break, not everything
    - `data/plants/*.json` or `data/varieties.json` changed: run `tests/plants.test.ts`, `tests/art.test.ts`, `tests/varieties.test.ts` and `tests/feeding.test.ts`;
    - a schema change: add a migration test;
    - colours changed: run `tests/contrast.test.ts`.
-5. **End of a release:** one full `npm test` and `npm run build` (CI runs both again on push). Take screenshots in a 390 px frame only of the screens the release changed. Skip the browser for logic-only changes.
+5. **End of a release:** one full `npm test`, `npm run build`, and `npm run test:e2e` (CI runs all three on push). Use `npm run test:fast` while iterating (skips `art.test.ts` and `three.test.ts`). Take screenshots in a 390 px frame only of the screens the release changed. Skip the browser for logic-only changes.
 6. **New tests:** cover behaviour that would hurt if wrong: lost data, wrong dates, plants in the wrong place, bad migrations. Don't test pure styling or wording.
 7. **No tests at all here,** so check by hand when touched: `src/ui/views/*` and most `src/ui/*.tsx`, `public/sw.js`, `src/storage/idb.ts` and `local.ts`, `src/storage/photos.ts`, `src/canvas/materials.ts`, `src/share/timelapse.ts`.
 

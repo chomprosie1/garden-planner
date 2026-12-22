@@ -30,13 +30,15 @@ import { isPot, litresTyped, potOfLitres, potSize, wetWeightText, litresText } f
 import { isSupport } from '../../planting/supports';
 import { plantHere } from '../../lifecycle/growth';
 import { nextStep } from '../../planting/windows';
-import { NextYearDialog } from '../NextYear';
-import { ShoppingDialog } from '../Shopping';
+import { lazyView } from '../lazyView';
 import type { Prefs, PrefsStore } from '../../theme/prefs';
 import { useApp } from '../appContext';
 import { useChecks } from '../useChecks';
-import { ClearBedsDialog } from '../ClearBeds';
 import { Icon } from '../icons';
+
+const NextYearDialog = lazyView(() => import('../NextYear').then((m) => m.NextYearDialog));
+const ShoppingDialog = lazyView(() => import('../Shopping').then((m) => m.ShoppingDialog));
+const ClearBedsDialog = lazyView(() => import('../ClearBeds').then((m) => m.ClearBedsDialog));
 import { Inspector } from '../Inspector';
 import { InspireButton } from '../Inspire';
 import { MiniPlan } from '../MiniPlan';

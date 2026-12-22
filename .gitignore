@@ -5,3 +5,5 @@ dist/
 Thumbs.db
 desktop.ini
 .vscode/
+test-results/
+playwright-report/
