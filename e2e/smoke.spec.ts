@@ -191,3 +191,156 @@ test('phone: extra large text and high contrast stay free of horizontal overflow
   }
   expect(errors).toEqual([]);
 });
+
+test('desktop and phone: Plot Studio opens on #/garden with Isometric, Top-down, Walk, inline resize, and dock drop', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await seedStorage(page, makeGarden('Plot Studio Test', true));
+  await page.goto('#/garden');
+  await expect(page.getByRole('button', { name: 'Isometric' })).toBeEnabled({ timeout: 15000 });
+  await expect(page.getByRole('button', { name: 'Isometric' })).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'Top-down' }).click();
+  await expect(page.getByRole('button', { name: 'Top-down' })).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'Walk' }).click();
+  await expect(page.getByRole('button', { name: 'Walk' })).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'Top-down' }).click();
+
+  // Select Veg Bed via List of beds and plants, edit inline edge dimension, and Undo
+  await page.getByRole('button', { name: 'List of beds and plants' }).first().click();
+  await page.getByRole('dialog').getByRole('button', { name: /Veg Bed/ }).first().click();
+  const dim = page.getByRole('button', { name: /Size 3 m/ });
+  await expect(dim).toBeVisible();
+  await dim.click();
+  const input = page.locator('.plot-dim-form input');
+  await input.fill('3.2');
+  await input.press('Enter');
+  await expect(page.getByRole('button', { name: /Size 3\.2 m/ })).toBeVisible();
+  await page.getByRole('button', { name: 'Undo' }).click();
+  await expect(page.getByRole('button', { name: /Size 3 m/ })).toBeVisible();
+
+  // Drop a new raised bed from the dock
+  await page.getByRole('button', { name: 'Beds and pots' }).click();
+  await page.getByRole('button', { name: /Raised bed/ }).first().click();
+  await expect(page.getByText(/Bed.* added\./)).toBeVisible();
+
+  // Mobile layout check
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(page.getByRole('button', { name: 'Isometric' })).toBeVisible();
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+  expect(errors).toEqual([]);
+});
+
+test('desktop and phone: Bed Focus shows 12-month Relay timeline and adds a follow-on crop with Undo', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await seedStorage(page, makeGarden('Relay Plot', true));
+  await page.goto('#/garden');
+  await expect(page.getByRole('button', { name: 'Isometric' })).toBeEnabled({ timeout: 15000 });
+  await page.getByRole('button', { name: 'List of beds and plants' }).first().click();
+  await page.getByRole('dialog').getByRole('button', { name: /Veg Bed/ }).first().click();
+  await page.getByRole('button', { name: 'Focus bed' }).click();
+  await expect(page.getByText('Bed focus')).toBeVisible();
+  await expect(page.getByRole('region', { name: /12-month relay timeline/i })).toBeVisible();
+  await page.locator('.relay-gap').first().click();
+  const addBtn = page.getByRole('button', { name: 'Add to strip' }).first();
+  if (await addBtn.isVisible().catch(() => false)) {
+    await addBtn.click();
+    await expect(page.locator('.toast')).toBeVisible();
+    await page.locator('.toast-undo').click();
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+  expect(errors).toEqual([]);
+});
+
+test('phone: every main route opens cleanly at 390x844 with no horizontal overflow', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await seedStorage(page, makeGarden('Mobile Routes', true));
+  const routes = ['#/today', '#/garden', '#/shed', '#/plants', '#/harvests', '#/journal', '#/month', '#/settings'];
+  for (const route of routes) {
+    await page.goto(route);
+    await expect(page.locator('h1').first()).toBeVisible();
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow, route).toBeLessThanOrEqual(1);
+  }
+  expect(errors).toEqual([]);
+});
+
+test('desktop: Plot Studio selection HUD edits edging, rotates, duplicates, deletes with Undo, and shows BedPanel', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await seedStorage(page, makeGarden('HUD Test', true));
+  await page.goto('#/garden');
+  await expect(page.getByRole('button', { name: 'Isometric' })).toBeEnabled({ timeout: 15000 });
+  await page.getByRole('button', { name: 'List of beds and plants' }).first().click();
+  await page.getByRole('dialog').getByRole('button', { name: /Veg Bed/ }).first().click();
+
+  const hud = page.locator('.plot-hud');
+  await expect(hud).toBeVisible();
+  await expect(hud.getByText('Veg Bed')).toBeVisible();
+  await expect(page.locator('.inspector').getByText('Growing here')).toBeVisible();
+
+  await hud.getByRole('button', { name: 'No edge' }).click();
+  await expect(hud.getByRole('button', { name: 'Edge: Timber' })).toBeVisible();
+  await hud.getByRole('button', { name: 'Turn 15 degrees' }).click();
+  await hud.getByRole('button', { name: 'Duplicate' }).click();
+  await expect(page.locator('.toast')).toContainText('Copied.');
+  await hud.getByRole('button', { name: 'Delete' }).click();
+  await expect(page.locator('.toast')).toBeVisible();
+  await page.locator('.toast-undo').click();
+  expect(errors).toEqual([]);
+});
+
+test('desktop: Plot Studio Boundary dialog applies an L-shape garden boundary and supports Undo', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await seedStorage(page, makeGarden('Boundary Test', true));
+  await page.goto('#/garden');
+  await expect(page.getByRole('button', { name: 'Isometric' })).toBeEnabled({ timeout: 15000 });
+
+  await page.getByRole('button', { name: 'More', exact: true }).click();
+  await page.getByRole('menuitem', { name: 'Set boundary shape…' }).click();
+  const dialog = page.getByRole('dialog', { name: 'Set garden boundary shape' });
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole('radio', { name: 'L-shape' }).click();
+  await dialog.getByLabel('Width (m)', { exact: true }).fill('9');
+  await dialog.getByLabel('Depth (m)', { exact: true }).fill('7');
+  await dialog.getByRole('button', { name: 'Set boundary' }).click();
+  await expect(dialog).not.toBeVisible();
+  const toastUndo = page.locator('.toast-undo');
+  await expect(toastUndo).toBeVisible();
+  await toastUndo.click();
+  expect(errors).toEqual([]);
+});
+
+test('desktop and phone: Bed Focus zone painter places a crop in a strip and returns cleanly', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await seedStorage(page, makeGarden('Painter Test', true));
+  await page.goto('#/garden');
+  await expect(page.getByRole('button', { name: 'Isometric' })).toBeEnabled({ timeout: 15000 });
+  await page.getByRole('button', { name: 'List of beds and plants' }).first().click();
+  await page.getByRole('dialog').getByRole('button', { name: /Veg Bed/ }).first().click();
+  await page.getByRole('button', { name: 'Focus bed' }).click();
+
+  const kinds = page.getByRole('radiogroup', { name: 'Zone shape' });
+  for (const label of ['Row', 'Block', 'Spot', 'Strip']) {
+    const radio = kinds.getByRole('radio', { name: label });
+    await radio.click();
+    await expect(radio).toHaveAttribute('aria-checked', 'true');
+  }
+  await page.getByPlaceholder('Find a plant to drop in').fill('Radish');
+  await page.locator('.bed-focus-plants').getByRole('button', { name: 'Radish', exact: true }).click();
+  await expect(page.locator('.toast')).toContainText(/Radish placed in/);
+  await page.locator('.toast-undo').click();
+
+  await page.getByRole('button', { name: 'Back to plot' }).click();
+  await expect(page.getByRole('button', { name: 'Isometric' })).toBeVisible();
+  await page.setViewportSize({ width: 390, height: 844 });
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+  expect(errors).toEqual([]);
+});

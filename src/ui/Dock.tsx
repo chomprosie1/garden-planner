@@ -18,7 +18,7 @@ import { forSupports } from '../planting/supports';
 import { DRAWERS_IN, showsSticker, type PlanMode } from './planMode';
 import { Icon, type IconName } from './icons';
 import { MiniPlan } from './MiniPlan';
-import { canDrawByHand, PLANT_DRAG_TYPE, STICKER_DRAG_TYPE, TRAY_DRAG_TYPE, type Tool } from './PlanCanvas';
+import { canDrawByHand, PLANT_DRAG_TYPE, STICKER_DRAG_TYPE, TRAY_DRAG_TYPE, type Tool } from './planTypes';
 import { PlantIcon } from './PlantIcon';
 
 export type Drawer = 'plants' | StickerGroup | 'draw';

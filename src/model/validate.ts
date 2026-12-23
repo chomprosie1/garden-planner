@@ -32,6 +32,7 @@ import {
   WEED_SPREADS,
   WINTER_HABITS,
   WINTERING_TYPES,
+  ZONE_KINDS,
   type Garden,
   type Plant,
 } from './types';
@@ -158,6 +159,22 @@ export function validateGarden(g: unknown): string[] {
         `${at}.picks must each have a date and grams (or a count).`,
       );
       need(p.variety === undefined || (isStr(p.variety) && p.variety.length <= 80), `${at}.variety must be text.`);
+      if (p.zone !== undefined) {
+        const z = p.zone;
+        const unit = (n: unknown): n is number => isNum(n) && n >= 0 && n <= 1;
+        need(
+          isObject(z) &&
+            oneOf(ZONE_KINDS, z.kind) &&
+            unit(z.u0) &&
+            unit(z.v0) &&
+            unit(z.u1) &&
+            unit(z.v1) &&
+            z.u0 <= z.u1 &&
+            z.v0 <= z.v1 &&
+            (z.strip === undefined || (Number.isInteger(z.strip) && (z.strip as number) >= 0 && (z.strip as number) <= 50)),
+          `${at}.zone must have a valid kind, normalized bounds (0 to 1), and optional strip index.`,
+        );
+      }
       need(
         p.batch === undefined ||
           (isObject(p.batch) && isStr(p.batch.group) && Number.isInteger(p.batch.n) && Number.isInteger(p.batch.of) && (p.batch.n as number) >= 1 && (p.batch.n as number) <= (p.batch.of as number)),

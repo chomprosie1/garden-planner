@@ -2,11 +2,16 @@
 // squeezed the whole page out of a phone's one column, from release 53, with every test passing.
 
 import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import postcss from 'postcss';
 import { describe, expect, it } from 'vitest';
 
-const css = readFileSync(join(__dirname, '../src/styles.css'), 'utf8');
+function loadStylesheet(filePath: string): string {
+  const raw = readFileSync(filePath, 'utf8');
+  return raw.replace(/@import\s+['"]([^'"]+)['"]\s*;/g, (_, rel: string) => loadStylesheet(join(dirname(filePath), rel)));
+}
+
+const css = loadStylesheet(join(__dirname, '../src/styles.css'));
 
 /**
  * Each small-screen declaration that doesn't survive to the end of the stylesheet: a later top-level rule, for the very
@@ -37,6 +42,13 @@ function overridden(source: string): string[] {
 }
 
 describe('rules for small screens', () => {
+  it('resolves all modular stylesheet imports in order', () => {
+    expect(css).toContain('.toast');
+    expect(css).toContain('.plot-hud');
+    expect(css).toContain('.bed-focus');
+    expect(css).toContain('.harvest-crops');
+  });
+
   it('none is undone by a later general rule', () => {
     expect(overridden(css)).toEqual([]);
   });

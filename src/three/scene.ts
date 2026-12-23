@@ -5,7 +5,7 @@
 // The sun comes from the real sky over the garden that day.
 //
 // Everything is in garden millimetres: x along the plan, y up the plan, z up
-// from the ground. src/three/view.ts turns this into three.js objects.
+// from the ground. src/planner/engine.ts turns this into three.js objects.
 
 import { artFor, seasonal, stageLook, type Look } from '../art/plants';
 import { lookKey } from '../art/sprites';
@@ -64,6 +64,10 @@ export interface Solid {
   support?: Feature['support'];
   /** A line's centre line, for a trellis. */
   line?: Point[];
+  /** A bed not built yet: drawn with a lighter dashed/translucent feel. */
+  toMake?: boolean;
+  /** Next door's structure over the fence: drawn softly for shade context. */
+  nextDoor?: boolean;
 }
 
 export interface Tree3 {
@@ -87,6 +91,10 @@ export interface Tree3 {
   leaf: TreeLeaf;
   /** The soil it grows in, above the ground: a fruit tree in a pot or raised bed. Absent: the ground. */
   baseMm?: number;
+  /** Next door's tree over the fence: drawn softly for shade context. */
+  nextDoor?: boolean;
+  /** Tree species id from src/model/trees.ts, when applicable (e.g. birch bark). */
+  treeType?: string;
 }
 
 /** One plant on the plan. */
@@ -269,6 +277,8 @@ export function buildScene(input: SceneInput): Scene3 {
         bare: !!f.deciduous && !leafy,
         foliage: type?.foliage ?? '#5e8a4a',
         leaf: type?.leaf ?? 'broad',
+        ...(f.nextDoor ? { nextDoor: true } : {}),
+        ...(f.treeType ? { treeType: f.treeType } : {}),
       });
       return;
     }
@@ -289,6 +299,8 @@ export function buildScene(input: SceneInput): Scene3 {
       ...(isCover(f) || microclimateAt(g, pivotOf(f)) ? { covered: true } : {}),
       ...(f.support ? { support: f.support } : {}),
       ...(f.support && f.line ? { line: f.line } : {}),
+      ...(f.toMake ? { toMake: true } : {}),
+      ...(f.nextDoor ? { nextDoor: true } : {}),
     });
   });
 

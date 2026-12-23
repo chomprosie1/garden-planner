@@ -1,0 +1,1267 @@
+/* ---------- Release 11a: room to see ---------- */
+/* While sun or shade is on, the dock folds to a handle along the bottom, to pull back up. */
+.tools-handle {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.35rem 1rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  touch-action: none;
+  position: relative;
+  z-index: 2;
+}
+.tools-handle-open {
+  border-bottom: 0;
+  min-height: 36px;
+}
+.tools-handle-grip {
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--border);
+}
+.sun-day-picker select {
+  max-width: none;
+}
+.year-compact {
+  padding: 0.3rem 0.6rem;
+}
+.year-compact .year-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex: 1;
+}
+/* On a phone the year slider folds to one line for more of the plan; the chevron opens or folds it. */
+.year-fold-up,
+.year-fold-down {
+  display: inline-flex;
+}
+.year-fold-up {
+  transform: rotate(-90deg);
+}
+.year-fold-down {
+  transform: rotate(90deg);
+}
+/* UV on Today: a plain card at Moderate, the warning colours from High. */
+.uv-card h2 {
+  margin: 0 0 0.3rem;
+}
+.uv-card p {
+  margin: 0.3rem 0;
+}
+.uv-high,
+.uv-very-high,
+.uv-extreme {
+  border: 1px solid var(--warn-border);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+.uv-high h2,
+.uv-very-high h2,
+.uv-extreme h2 {
+  color: inherit;
+}
+.uv-high .muted,
+.uv-very-high .muted,
+.uv-extreme .muted {
+  color: inherit;
+  opacity: 0.85;
+}
+/* Which way a shed place faces, and its sun. */
+.shed-sun {
+  margin: 0;
+  padding: 0.4rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+}
+.shed-sow-sun {
+  margin: 0.2rem 0 0.6rem;
+}
+.shed-sun-low {
+  color: var(--warn-text);
+}
+/* Clear beds: a checklist of beds and pots. */
+.clear-group {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.4rem 0.75rem 0.6rem;
+  margin: 0.6rem 0;
+}
+.clear-group legend {
+  font-weight: 600;
+  padding: 0 0.3rem;
+}
+.clear-group ul {
+  max-height: 14rem;
+  overflow-y: auto;
+}
+.clear-all-row {
+  margin: 0 0 0.3rem;
+  gap: 0.75rem;
+}
+/* On a phone, the looks in Settings wrap into two columns, all in view, instead of a row running off the edge. */
+@media (max-width: 700px) {
+  .settings .look-picker {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-columns: auto;
+    overflow-x: visible;
+    scroll-snap-type: none;
+    padding-bottom: 0;
+  }
+  .settings .look-preview {
+    height: 104px;
+  }
+  .settings .look-preview-photo {
+    height: 36px;
+  }
+  .settings .look-summary {
+    font-size: 0.8rem;
+  }
+}
+.clear-what {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0.5rem 0;
+}
+.clear-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 36px;
+  cursor: pointer;
+}
+.clear-option input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  flex: none;
+}
+.clear-group .plain-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* ---------- Release 11b: your gardens ---------- */
+.garden-list {
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.garden-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.4rem 0.75rem;
+  align-items: center;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.garden-row.is-open {
+  border-color: var(--link);
+}
+.garden-thumb {
+  grid-row: span 2;
+  width: 64px;
+  height: 52px;
+  border-radius: 6px;
+  background: var(--bg);
+}
+.garden-row-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.garden-row-text strong {
+  overflow-wrap: anywhere;
+}
+.garden-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+}
+.btn-small {
+  min-height: 36px;
+  padding: 0.25rem 0.8rem;
+  font-size: 0.9rem;
+}
+.garden-rename {
+  display: flex;
+  gap: 0.4rem;
+}
+.garden-rename input {
+  min-width: 0;
+  flex: 1;
+  font: inherit;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+}
+.garden-hidden {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+.garden-hidden h3 {
+  margin: 0 0 0.4rem;
+}
+.garden-hidden-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 0.75rem;
+}
+.careful-choices {
+  list-style: none;
+  padding: 0;
+  gap: 0.75rem;
+  margin: 0.5rem 0 1rem;
+}
+.careful-choices li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+.careful-goes {
+  margin: 0.3rem 0 0.8rem;
+}
+.restore-choice p {
+  margin: 0 0 0.5rem;
+}
+/* Hold to confirm: the button fills from the left while it's held. */
+.hold-btn {
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.hold-fill {
+  position: absolute;
+  inset: 0;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: currentColor;
+  opacity: 0.22;
+}
+.hold-btn.is-held .hold-fill {
+  transform: scaleX(1);
+  transition: transform var(--hold-ms, 2s) linear;
+}
+.hold-label {
+  position: relative;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hold-btn.is-held .hold-fill {
+    transition: none;
+    transform: scaleX(1);
+  }
+}
+
+/* ---------- Release 12: a new look ----------
+   A garden notebook rather than a stack of boxes. Today reads as a page, its parts set apart by type, space and a
+   fine rule; only what needs you now sits in a tinted panel. A real type scale, quieter secondary buttons, rows
+   that breathe, and a little motion where it helps. Every look keeps its own colours, fonts and corners. */
+:root {
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.2rem;
+  --step-2: 1.5rem;
+  --step-3: 1.95rem;
+  --step-4: 2.85rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 1.75rem;
+  --space-xl: 2.75rem;
+}
+h2 {
+  font-size: var(--step-1);
+  line-height: 1.2;
+}
+.title {
+  font-size: var(--step-3);
+}
+.home .month-title {
+  font-size: var(--step-4);
+}
+
+/* Secondary buttons: a tone, not a box. Primary, quiet, danger and on-photo buttons keep their own. */
+.btn:not(.btn-primary):not(.btn-quiet):not(.btn-danger):not(.btn-on-photo) {
+  background: var(--surface2);
+  border-color: transparent;
+}
+.btn:not(.btn-primary):not(.btn-quiet):not(.btn-danger):not(.btn-on-photo):hover {
+  background: color-mix(in srgb, var(--surface2) 80%, var(--text) 8%);
+}
+
+/* Cards everywhere: no outline, just a surface. Heritage and Minimal keep their ruled sections. */
+.card {
+  border-color: transparent;
+}
+[data-look='heritage'] .card,
+[data-look='minimal'] .card {
+  border-color: var(--border);
+}
+
+/* ---------- Today as a page ---------- */
+.home-body {
+  gap: 0;
+  padding-top: var(--space-m);
+  padding-bottom: var(--space-l);
+}
+.home-body > .card:not(.panel) {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  padding: var(--space-l) 0 var(--space-m);
+}
+.home-body > :first-child {
+  border-top: 0 !important;
+}
+.home-body > .card:not(.panel) > .card-head h2,
+.home-body > .card:not(.panel) > h2,
+.section-head h2 {
+  font-size: var(--step-2);
+}
+.home-body > .card:not(.panel) .card-head,
+.section-head {
+  margin-bottom: 0.2rem;
+}
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+/* What needs you now: a tinted panel, no outline. Two at most, after the jobs; the rest wait their turn. */
+.home-now {
+  display: flex;
+  flex-direction: column;
+}
+.home-now:empty {
+  display: none;
+}
+.home-now > :nth-child(n + 3) {
+  display: none;
+}
+.home-now > .card {
+  border: 0;
+  border-radius: var(--radius-card);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: var(--space-m);
+}
+.home-now > .card:not(.panel) {
+  background: var(--surface2);
+}
+.home-body > .panel {
+  border: 0;
+  border-radius: var(--radius-card);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: var(--space-m);
+}
+.home-now > .shed-ready,
+.home-now > .moment-card {
+  background: var(--selected-bg);
+  color: var(--selected-text);
+}
+.home-now > .shed-ready .muted,
+.home-now > .moment-card .muted {
+  color: inherit;
+  opacity: 0.85;
+}
+.home-body > .news-card {
+  background: var(--surface2);
+}
+.home-body > .garden-card {
+  margin-top: var(--space-m);
+  background: var(--surface);
+}
+.home-body > .panel + .card:not(.panel),
+.home-body > .home-now + .card:not(.panel) {
+  border-top: 0;
+}
+/* The jobs: Now, then Later this month and what to look out for. */
+.today-sub {
+  margin-top: var(--space-m);
+  font-size: var(--step-1) !important;
+}
+.look-out {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.4rem;
+}
+.look-out li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.job-start {
+  background: var(--selected-bg);
+  color: var(--selected-text);
+  border-radius: var(--radius);
+  padding: 0 0.5rem;
+  margin: 0 -0.5rem;
+}
+.job-start .muted {
+  color: inherit;
+}
+.job-start-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+/* Rows in a section on the page sit on the page's own colour. */
+.home-body > .card:not(.panel) {
+  --row-bg: var(--bg);
+}
+
+/* A moment in the garden's year. */
+.moment-card {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.9rem;
+}
+.moment-title {
+  font-size: var(--step-1);
+  margin-bottom: 0.15rem;
+}
+.moment-art {
+  flex: none;
+}
+
+/* ---------- Jobs that breathe, and swipe to tick ---------- */
+.job-line {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+.job-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.1rem;
+  padding: 0 0 0.3rem calc(1.75rem + 0.75rem);
+  margin-top: -0.2rem;
+}
+.job-actions .job-link {
+  padding: 0;
+}
+.job-pick {
+  padding-left: calc(1.75rem + 0.75rem);
+}
+.job-text > span:first-child {
+  font-size: var(--step-0);
+}
+.swipe-row {
+  position: relative;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+.swipe-body {
+  position: relative;
+  background: var(--row-bg, var(--surface));
+}
+.swipe-hint {
+  position: absolute;
+  left: 0.6rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 1.3rem;
+  font-weight: 700;
+  transition: transform 0.15s ease;
+}
+.swipe-ready .swipe-hint {
+  transform: translateY(-50%) scale(1.35);
+}
+/* A tick pops a little. */
+.job input:checked {
+  animation: tick-pop 0.22s ease-out;
+}
+@keyframes tick-pop {
+  50% {
+    transform: scale(1.22);
+  }
+}
+
+/* ---------- Motion: Today settles in ---------- */
+.home-body > * {
+  animation: settle 0.42s ease-out both;
+}
+.home-body > :nth-child(2) {
+  animation-delay: 0.04s;
+}
+.home-body > :nth-child(3) {
+  animation-delay: 0.08s;
+}
+.home-body > :nth-child(4) {
+  animation-delay: 0.12s;
+}
+.home-body > :nth-child(n + 5) {
+  animation-delay: 0.16s;
+}
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-body > *,
+  .job input:checked {
+    animation: none;
+  }
+}
+
+/* ---------- Sheets you can pull ---------- */
+.phone-sheet {
+  transition: transform 0.18s ease;
+}
+.phone-sheet-head {
+  touch-action: none;
+}
+.phone-sheet-grip {
+  width: 40px;
+  height: 5px;
+}
+
+/* Desktop: the page is a column, not a full-width stack. */
+@media (min-width: 701px) {
+  .home-body {
+    max-width: 760px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+/* Running behind: its three answers sit on one line where they fit. */
+.behind-card .button-row .btn {
+  min-height: 38px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.92rem;
+}
+
+/* ---------- Release 13: from plot to plate ---------- */
+.kitchen-crops {
+  list-style: none;
+  margin: 0.5rem 0 0.4rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+.kitchen-crops li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+.recipes {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+  margin-top: 0.4rem;
+}
+.recipe {
+  border-bottom: 1px solid var(--border);
+}
+.recipe summary {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 52px;
+  padding: 0.4rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+.recipe summary::-webkit-details-marker {
+  display: none;
+}
+.recipe summary::after {
+  content: '+';
+  margin-left: auto;
+  font-size: 1.3rem;
+  color: var(--muted);
+  transition: transform 0.15s ease;
+}
+.recipe[open] summary::after {
+  transform: rotate(45deg);
+}
+.recipe-art {
+  flex: none;
+}
+.recipe-name {
+  display: flex;
+  flex-direction: column;
+}
+.recipe-name strong {
+  font-family: var(--font-display);
+  font-size: var(--step-0, 1rem);
+}
+.recipe-body {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0 0 0.9rem calc(30px + 0.7rem);
+}
+.recipe-ingredients {
+  margin: 0;
+  padding-left: 1.1rem;
+  columns: 2 12rem;
+  column-gap: 1.5rem;
+}
+.recipe-ingredients li {
+  break-inside: avoid;
+}
+.recipe-method {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.kitchen-worth {
+  margin-top: 0.8rem;
+}
+.kitchen-worth-big {
+  font-family: var(--font-display);
+  font-size: var(--step-2, 1.5rem);
+  font-weight: 700;
+  margin-right: 0.15rem;
+}
+.kitchen-facts {
+  margin: 0;
+  display: grid;
+  gap: 0.15rem 1rem;
+}
+.kitchen-facts dt {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 0.4rem;
+}
+.kitchen-facts dd {
+  margin: 0;
+}
+.kitchen-keeps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+/* Facts, not buttons: a quiet tag. */
+.chip-static {
+  cursor: default;
+  min-height: 28px;
+  padding: 0.1rem 0.65rem;
+  border-color: transparent;
+  background: var(--surface2);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.kitchen-hint {
+  margin: 0.3rem 0 0.7rem calc(22px + 0.75rem);
+  padding: 0.7rem 0.9rem 0.2rem;
+  border-radius: var(--radius);
+  background: var(--selected-bg);
+  color: var(--selected-text);
+}
+.kitchen-hint .muted {
+  color: inherit;
+  opacity: 0.85;
+}
+.kitchen-hint .recipe:last-child {
+  border-bottom: 0;
+}
+
+/* Release 14: feeding. The feed shelf on the Seedlings page, and its parts of the shed. */
+.shed-pages {
+  margin: 0.2rem 0 0.4rem;
+}
+.feed-kind h3 {
+  margin: 1rem 0 0.3rem;
+}
+.feed-list,
+.feed-uses {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.feed-row {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.feed-row:last-child {
+  border-bottom: 0;
+}
+.feed-for {
+  margin: 0.1rem 0 0 calc(22px + 0.6rem);
+}
+.feed-more {
+  margin: 0.2rem 0 0 calc(22px + 0.6rem);
+}
+.feed-more summary {
+  cursor: pointer;
+  color: var(--link);
+}
+.feed-more .kitchen-facts {
+  margin-top: 0.2rem;
+}
+.feed-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+.feed-check input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 0.1rem 0 0;
+  accent-color: var(--accent);
+}
+.feed-uses li {
+  padding: 0.3rem 0;
+}
+
+/* Release 15: the seed tin, varieties and the seed badge. */
+.badge-seed {
+  background: var(--surface2);
+  border-color: transparent;
+  color: var(--text);
+}
+.seed-have {
+  margin: 0.2rem 0 0;
+}
+.variety-of {
+  margin: 0.2rem 0 0;
+}
+.kinds-list {
+  list-style: none;
+  padding: 0;
+}
+.seed-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.seed-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+.seed-chosen {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+.seed-found {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.3rem;
+  gap: 0.1rem;
+}
+.seed-found-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 40px;
+  padding: 0.2rem 0.4rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.seed-found-btn:hover,
+.seed-found-btn:focus-visible {
+  background: var(--surface2);
+}
+.seed-list {
+  list-style: none;
+  padding: 0;
+}
+.seed-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.seed-item:last-child {
+  border-bottom: 0;
+}
+.seed-photo {
+  width: 52px;
+  height: 52px;
+  flex: none;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+.seed-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+.seed-state {
+  color: var(--warn-text);
+}
+.seed-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+}
+
+/* ---------- Inspire me (release 16) ---------- */
+.inspire-dialog {
+  width: min(40rem, calc(100% - 2rem));
+}
+.inspire-qs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.inspire-q {
+  margin: 0;
+}
+.inspire-ideas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.inspire-idea {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.8rem;
+  padding: 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface2);
+}
+.inspire-pics {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  align-content: start;
+  gap: 0.2rem;
+  width: 3.5rem;
+}
+.inspire-pics:has(> :only-child) {
+  grid-template-columns: auto;
+}
+.inspire-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+.inspire-text h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+.inspire-facts {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.9rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.inspire-facts span:first-letter {
+  text-transform: uppercase;
+}
+.inspire-why {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.9rem;
+}
+.inspire-text .btn {
+  align-self: flex-start;
+  margin-top: 0.2rem;
+}
+.inspire-none {
+  padding: 0.8rem;
+  border-radius: var(--radius);
+  background: var(--surface2);
+}
+.inspire-card .choice-row {
+  margin-top: 0.4rem;
+}
+
+/* ---------- Walking in 3D (release 17) ---------- */
+.garden-3d-canvas.walking {
+  cursor: crosshair;
+}
+.thumb-pad {
+  position: absolute;
+  left: 1rem;
+  bottom: 3rem;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--text) 30%, transparent);
+  background: color-mix(in srgb, var(--surface) 55%, transparent);
+  display: grid;
+  place-items: center;
+  touch-action: none;
+}
+.thumb-knob {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: var(--shadow);
+  pointer-events: none;
+}
+
+/* ---------- Help (release 19) ---------- */
+.help-group h2,
+.help-related h2 {
+  margin: 0 0 0.5rem;
+}
+.help-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.help-list li + li {
+  border-top: 1px solid var(--border);
+}
+.help-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.65rem 0;
+  min-height: 44px;
+  color: var(--text);
+  text-decoration: none;
+}
+.help-list-title {
+  font-weight: 600;
+  color: var(--link);
+}
+.help-steps {
+  margin: 0 0 0.6rem;
+  padding-left: 1.4rem;
+}
+.help-steps li {
+  padding-left: 0.2rem;
+}
+.help-steps li + li {
+  margin-top: 0.55rem;
+}
+.help-note {
+  margin: 0.6rem 0 0;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius);
+  background: var(--surface2);
+}
+.help-topic .button-row {
+  margin-top: 0.9rem;
+}
+.help-link {
+  white-space: nowrap;
+}
+.stuck-note {
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.stuck-note p {
+  margin: 0;
+}
+.plan-stuck {
+  position: absolute;
+  left: 50%;
+  top: 0.75rem;
+  transform: translateX(-50%);
+  width: min(24rem, calc(100% - 32px));
+  z-index: 3;
+}
+
+/* ---------- Welcome on launch (release 20) ---------- */
+.launch {
+  min-height: 100dvh;
+}
+.launch-quote {
+  margin: 0.25rem 0 0.5rem;
+  padding: 0;
+  max-width: 30rem;
+}
+.launch-quote p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.launch-choices {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin-top: 0.4rem;
+}
+.launch-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.launch-new {
+  margin-left: 0.4rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: #fff;
+  color: #2f3a26;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-shadow: none;
+}
+.launch .link-btn.launch-continue {
+  color: #fff;
+}
+.launch-version {
+  margin: 0.6rem 0 0;
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+.app-version {
+  text-align: center;
+  margin: 1rem 0 0;
+}
+.launch-plain {
+  background: #33472d;
+}
+
+/* ---------- Sowing picker in Seedlings (release 22) ---------- */
+.sow-pick {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.sow-search {
+  flex: none;
+  align-self: flex-start;
+  width: 100%;
+  max-width: 22rem;
+}
+.sow-group-title {
+  margin: 0.4rem 0 0.4rem;
+  font-size: 0.95rem;
+}
+.sow-group summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.35rem 0;
+}
+.sow-tiles {
+  list-style: none;
+  margin: 0 0 0.3rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 0.4rem;
+}
+.sow-tile {
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.45rem 0.3rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.82rem;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
+.sow-tile[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--selected-bg);
+  color: var(--selected-text);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.shed-sow-plant strong {
+  font-size: 1.05rem;
+}
+
+/* ---------- Release 27: next year, the shopping list ---------- */
+.plan-ahead-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0;
+}
+.plan-ahead-row + .plan-ahead-row {
+  border-top: 1px solid var(--border);
+}
+.next-plan {
+  align-self: center;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.next-groups,
+.next-from {
+  margin: 0.1rem 0 0.35rem;
+}
+.next-from {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+.next-from select {
+  max-width: 100%;
+  padding: 0.5rem 0.7rem;
+  font-size: 1rem;
+}
+.next-add {
+  margin: 0 0 0.35rem;
+}
+.next-said {
+  margin: 0;
+}
+.next-badge {
+  margin-left: 0.4rem;
+}
+/* Release 36: a quiet "?" beside a card's heading. */
+.help-title {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+.icon-btn.help-quiet {
+  width: 34px;
+  height: 34px;
+  margin: -5px 0;
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+}
+.icon-btn.help-quiet:hover {
+  color: var(--text);
+}
+.next-bed-on {
+  border-color: var(--accent);
+}
+.next-stays {
+  margin: 0.25rem 0 0;
+}
+.shop-item {
+  align-items: flex-start;
+  padding: 0.25rem 0;
+}
+.shop-item input {
+  margin-top: 0.15rem;
+}
+.shop-note {
+  display: block;
+}
+.shop-bought strong {
+  text-decoration: line-through;
+  font-weight: 500;
+}
+.shop-dialog .clear-group ul,
+.next-dialog .clear-group ul {
+  max-height: none;
+}
+
+/* ---------- Release 29: trim and tidy ---------- */
+.setup-fold {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.setup-folded {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.more-plants {
+  margin: 0.75rem 0;
+}
+.more-plants > summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.dock-more {
+  display: block;
+  margin: 0.4rem auto 0.2rem;
+}
+.more-settings h3 {
+  margin-top: 0.6rem;
+}
+.more-plants > summary::-webkit-details-marker {
+  display: none;
+}
+.more-plants > summary::before {
+  content: '▸';
+  width: 1em;
+}
+.more-plants[open] > summary::before {
+  content: '▾';
+}
+

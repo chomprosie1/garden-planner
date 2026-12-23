@@ -13,8 +13,7 @@ import type { Garden, Plant } from '../model/types';
 import { isList, isListed } from '../planting/listPlant';
 import { plantingName } from '../planting/place';
 import type { View } from '../theme/prefs';
-import type { Lens } from './Lenses';
-import type { Tool } from './PlanCanvas';
+import type { Lens, Tool } from './planTypes';
 
 export type Command =
   | { kind: 'go'; view: View }

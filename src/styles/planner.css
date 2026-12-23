@@ -1,0 +1,675 @@
+/* ---------- The garden in 3D (release 10) ---------- */
+.garden-3d {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.6rem var(--gutter, 16px) max(0.6rem, env(safe-area-inset-bottom));
+  background: var(--bg);
+  color: var(--text);
+}
+.garden-3d-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.garden-3d-bar .button-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.garden-3d-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.garden-3d-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: var(--surface);
+}
+.garden-3d-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+.garden-3d-canvas:active {
+  cursor: grabbing;
+}
+.garden-3d-note {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--muted);
+}
+.garden-3d-hint {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.5rem;
+  margin: 0;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+/* While walking: choose where the next walk starts. Top right, clear of the thumb pad and the hint. */
+.garden-3d-start {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  max-width: calc(100% - 1rem);
+}
+.garden-3d-start .chip {
+  background: var(--surface);
+}
+
+.garden-3d-label {
+  position: absolute;
+  transform: translate(-50%, calc(-100% - 12px));
+  margin: 0;
+  padding: 0.3rem 0.6rem;
+  max-width: 16rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+.garden-3d-time label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.garden-3d-time span {
+  flex: none;
+  min-width: 9.5rem;
+}
+.garden-3d-time input {
+  flex: 1;
+  min-width: 0;
+}
+.garden-3d-time input {
+  accent-color: var(--accent);
+}
+.planner-bar {
+  gap: 0.5rem;
+}
+.planner-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+.planner-modes {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: calc(var(--radius) + 2px);
+  border: 1px solid var(--border);
+  background: var(--surface2);
+}
+.planner-mode-chip {
+  min-height: var(--tap, 44px);
+  padding: 0 0.7rem;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+.planner-mode-chip[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+.garden-3d-canvas.top-down {
+  cursor: move;
+}
+@media (max-width: 700px) {
+  .planner-bar {
+    gap: 0.35rem;
+  }
+  .planner-controls {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+  }
+  .planner-modes {
+    flex: 1;
+    min-width: 0;
+  }
+  .planner-mode-chip {
+    flex: 1;
+    padding: 0 0.35rem;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+}
+
+/* ---------- Plot Studio (0.60.0) ---------- */
+.plot-studio {
+  height: 100%;
+  min-height: 0;
+}
+.plot-toolbar {
+  gap: 0.45rem;
+}
+.plot-modes {
+  flex: none;
+}
+.plot-sun-toggle[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+.plot-sunbar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.35rem var(--gutter, 16px);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.plot-sun-slider {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.plot-sun-slider input {
+  flex: 1;
+  min-width: 0;
+  accent-color: var(--accent);
+}
+.plot-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-height: 0;
+  min-width: 0;
+}
+.plot-viewport {
+  position: relative;
+  flex: 1;
+  min-height: 220px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: var(--surface);
+}
+.garden-3d-canvas.placing {
+  cursor: crosshair;
+}
+.plot-dims {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6;
+}
+.plot-dim {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  min-height: var(--tap, 44px);
+  min-width: var(--tap, 44px);
+  padding: 0 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.plot-dim:hover,
+.plot-dim:focus-visible {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.plot-dim-form {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.35rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--accent);
+  background: var(--surface);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  z-index: 12;
+}
+.plot-dim-form input {
+  width: 4.5rem;
+  min-height: 36px;
+  padding: 0.15rem 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 2px);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.plot-dim-unit {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.plot-dim-save {
+  min-height: 36px;
+  padding: 0 0.55rem;
+  border: 0;
+  border-radius: calc(var(--radius) - 2px);
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+  cursor: pointer;
+}
+.plot-dim-error {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 4px);
+  transform: translateX(-50%);
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-text);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+.plot-hud {
+  position: absolute;
+  left: 50%;
+  bottom: 0.65rem;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  max-width: calc(100% - 1rem);
+  overflow-x: auto;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.plot-hud-name {
+  padding: 0 0.35rem;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  max-width: 11rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.plot-trace-bar {
+  position: absolute;
+  left: 50%;
+  top: 0.65rem;
+  transform: translateX(-50%);
+  z-index: 12;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.plot-boundary-dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.plot-shape-choices {
+  display: flex;
+  gap: 0.5rem;
+}
+.plot-shape-choices .chip[aria-checked='true'] {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+.plot-boundary-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+.plot-boundary-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+.plot-hint {
+  max-width: calc(100% - 1.2rem);
+}
+@media (max-width: 700px) {
+  .plot-toolbar {
+    flex-wrap: wrap;
+    padding: 0.35rem 0.5rem;
+  }
+  .plot-toolbar .toolbar-title {
+    flex: 1;
+    min-width: 0;
+  }
+  .plot-toolbar .plot-modes {
+    order: 3;
+    width: 100%;
+    display: flex;
+  }
+  .plot-viewport {
+    border-radius: var(--radius);
+    min-height: 200px;
+  }
+  .plot-hud {
+    left: 0.45rem;
+    right: 0.45rem;
+    bottom: 0.45rem;
+    transform: none;
+    max-width: none;
+    justify-content: flex-start;
+    border-radius: var(--radius-card);
+    padding: 0.25rem 0.45rem;
+    gap: 0.25rem;
+  }
+  .plot-hud > * {
+    flex: none;
+  }
+  .plot-dim {
+    min-height: 36px;
+    min-width: 36px;
+    padding: 0 0.45rem;
+    font-size: 0.76rem;
+  }
+  .plot-hint {
+    font-size: 0.78rem;
+  }
+  .plot-boundary-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Bed Focus & One-tap Relay Planting (0.61.0) ---------- */
+.bed-focus {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.bed-focus-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+.bed-focus-head .eyebrow {
+  margin: 0 0 0.15rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.bed-focus-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+.bed-focus-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+.bed-focus-section h3,
+.relay-head h3 {
+  margin: 0;
+  font-size: 0.96rem;
+}
+.relay-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.relay-months {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  padding-left: 4.25rem;
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-align: center;
+}
+.relay-lanes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.relay-lane {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+}
+.relay-lane.is-active {
+  background: var(--surface2);
+  border-color: var(--accent);
+}
+.relay-lane-label {
+  flex: none;
+  width: 3.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.relay-lane-label .link-btn {
+  padding: 0;
+  min-height: 36px;
+  text-align: left;
+  font-size: 0.8rem;
+}
+.relay-track {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2px;
+  align-items: center;
+}
+.relay-span {
+  min-height: 30px;
+  padding: 0 0.35rem;
+  border: 0;
+  border-radius: 6px;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  font-size: 0.72rem;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  text-align: left;
+}
+.relay-span.is-planned {
+  outline: 2px dashed rgba(255, 255, 255, 0.8);
+  outline-offset: -3px;
+}
+.relay-gap {
+  min-height: 30px;
+  padding: 0 0.25rem;
+  border: 1px dashed var(--accent);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--link);
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.relay-gap:hover,
+.relay-gap.is-open {
+  background: var(--selected-bg);
+  color: var(--selected-text);
+  border-style: solid;
+}
+.relay-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.65rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface2);
+}
+.relay-sug-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+}
+.relay-sug-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.relay-sug-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.relay-sug-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-size: 0.85rem;
+}
+.relay-add-btn {
+  flex: none;
+  min-height: var(--tap, 44px);
+  padding: 0 0.6rem;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.bed-focus-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+.bed-focus-kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.bed-focus-kinds .chip[aria-checked='true'] {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+.bed-focus-lane-select select,
+.bed-focus-search input {
+  width: 100%;
+  min-height: var(--tap, 44px);
+  padding: 0 0.6rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+.bed-focus-plants {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+.bed-focus-plant-btn {
+  width: 100%;
+  min-height: var(--tap, 44px);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.45rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.82rem;
+  text-align: left;
+  cursor: pointer;
+}
+.bed-focus-plant-btn:hover {
+  border-color: var(--accent);
+  background: var(--surface2);
+}
+@media (max-width: 700px) {
+  .relay-months {
+    padding-left: 3.4rem;
+    font-size: 0.66rem;
+  }
+  .relay-lane-label {
+    width: 3rem;
+  }
+  .relay-sug-item {
+    flex-wrap: wrap;
+  }
+  .relay-add-btn {
+    width: 100%;
+  }
+  .bed-focus-plants {
+    grid-template-columns: 1fr;
+  }
+}
+

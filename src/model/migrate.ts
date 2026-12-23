@@ -1,7 +1,7 @@
 // Brings saved gardens and plants from older versions up to the current shape.
 // Bump SCHEMA_VERSION whenever the saved shape changes, and add a step here.
 
-export const SCHEMA_VERSION = 29;
+export const SCHEMA_VERSION = 30;
 
 type Raw = Record<string, unknown>;
 
@@ -154,6 +154,11 @@ export function migrateGarden(raw: unknown): unknown {
   if (version === 28) {
     g = { ...g, schemaVersion: 29 };
     version = 29;
+  }
+  // v30: bed-local Planting.zone for Bed Focus strip planting and automatic reflow. Optional: nothing to change but the version.
+  if (version === 29) {
+    g = { ...g, schemaVersion: 30 };
+    version = 30;
   }
   return g;
 }

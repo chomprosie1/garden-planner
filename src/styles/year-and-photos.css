@@ -1,0 +1,900 @@
+/* ---------- The garden through the year (Stage 14) ---------- */
+.year-scrubber {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.8rem 0.35rem;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  /* Above the photo round the plan, which is positioned and would otherwise be painted over it, as the dock is. */
+  position: relative;
+  z-index: 1;
+}
+.year-track {
+  flex: 1;
+  min-width: 0;
+}
+.year-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  min-height: 1.3rem;
+  white-space: nowrap;
+}
+.year-today {
+  margin-left: auto;
+  font-size: 0.82rem;
+}
+.year-range {
+  position: relative;
+}
+.year-range input {
+  width: 100%;
+  margin: 0.2rem 0 0;
+  accent-color: var(--accent);
+}
+.year-now {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--accent);
+  border-radius: 1px;
+  pointer-events: none;
+}
+.year-months {
+  position: relative;
+  height: 1rem;
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+.year-months span {
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+  border-left: 1px solid var(--border);
+  padding-left: 2px;
+  line-height: 1rem;
+}
+.year-months .year-new {
+  color: var(--text);
+  font-weight: 700;
+}
+@media (max-width: 700px) {
+  .year-scrubber {
+    border-radius: 0;
+    border-width: 1px 0 0;
+    padding: 0.3rem var(--gutter) 0.2rem;
+  }
+  .year-head {
+    font-size: 0.8rem;
+  }
+}
+
+/* Lenses: rings in the chips and the legend, each with its own colour and dash. */
+.lens-bar {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.lens-ring-flower {
+  color: #b8357a;
+}
+.lens-ring-harvest {
+  color: #b85c10;
+}
+.lens-ring-water {
+  color: #1f64ad;
+}
+:root[data-mode='dark'] .lens-ring-flower {
+  color: #f28cc4;
+}
+:root[data-mode='dark'] .lens-ring-harvest {
+  color: #f5a54a;
+}
+:root[data-mode='dark'] .lens-ring-water {
+  color: #79b4f2;
+}
+.chip[aria-checked='true'] .lens-ring,
+.chip[aria-pressed='true'] .lens-ring {
+  color: currentColor;
+}
+.lens-legend-wrap {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  right: 72px;
+  z-index: 1;
+  pointer-events: none;
+}
+.lens-legend {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  margin: 0;
+  max-width: 30rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  font-size: 0.82rem;
+}
+.lens-legend svg {
+  flex: none;
+  margin-top: 0.15rem;
+}
+
+/* Jobs and gaps on the beds. */
+.plan-chips {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  gap: 0.2rem;
+  width: max-content;
+  transform: translate(-50%, calc(-100% - 4px));
+  pointer-events: none;
+}
+.plan-chip {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: var(--tap);
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+button.plan-chip:hover {
+  border-color: var(--accent);
+}
+/* At whole-garden zoom: one count on the bed's corner, instead of its chips. */
+.plan-chips:not(.plan-chips-small) > .plan-chips-n,
+.plan-chips-small > :not(.plan-chips-n) {
+  display: none;
+}
+.plan-chips-small {
+  transform: translate(-60%, -40%);
+}
+.plan-chips-n {
+  min-height: 22px;
+  min-width: 22px;
+  justify-content: center;
+  padding: 0 0.4rem;
+  font-weight: 700;
+  font-size: 0.78rem;
+  cursor: default;
+}
+.plan-chip-box {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  border: 1.5px solid currentColor;
+  opacity: 0.7;
+}
+.plan-chip-later {
+  cursor: default;
+  opacity: 0.85;
+  border-style: dashed;
+}
+.plan-gap {
+  display: inline-block;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
+  padding: 0.2rem 0.6rem;
+  cursor: default;
+  border-color: var(--accent);
+  border-style: dashed;
+}
+.plan-gap .link-btn {
+  font-weight: 700;
+  padding: 0.2rem 0;
+}
+
+/* Sharing a picture or a timelapse. */
+.share-dialog {
+  width: min(34rem, calc(100% - 2rem));
+}
+.share-preview {
+  display: flex;
+  justify-content: center;
+  padding: 0.6rem;
+  border-radius: var(--radius-card);
+  background: var(--surface2);
+}
+.share-preview canvas,
+.share-preview video {
+  display: block;
+  height: min(46vh, 30rem);
+  width: auto;
+  max-width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: var(--bg);
+}
+.share-preview [hidden] {
+  display: none;
+}
+.share-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+}
+
+/* ---------- What's new ---------- */
+.news-page .card + .card {
+  margin-top: 0.8rem;
+}
+.news-entry h2 {
+  margin: 0.1rem 0 0.4rem;
+}
+.news-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.news-badge {
+  display: inline-flex;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  background: var(--selected-bg);
+  color: var(--selected-text);
+}
+.news-fresh {
+  border-color: var(--selected-bg);
+}
+.news-items {
+  margin: 0 0 0.8rem;
+  padding-left: 1.2rem;
+}
+.news-items li + li {
+  margin-top: 0.35rem;
+}
+.news-card-title {
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+}
+
+/* ---------- Frost and weather ---------- */
+.frost-card {
+  border: 1px solid var(--warn-border);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+.frost-card h2 {
+  margin: 0 0 0.3rem;
+  color: inherit;
+}
+.frost-card p {
+  margin: 0.3rem 0;
+}
+.frost-card .muted {
+  color: inherit;
+  opacity: 0.85;
+}
+.weather-switch {
+  margin-top: 0.6rem;
+}
+.weather-switch p {
+  margin: 0.3rem 0;
+}
+
+/* ---------- Sowing in batches ---------- */
+.batch-list li {
+  padding: 0.15rem 0;
+}
+.batch-list button[disabled] {
+  font-weight: 700;
+  text-decoration: none;
+  cursor: default;
+  color: var(--text);
+}
+
+/* ---------- The garden's name, which opens Your garden ---------- */
+.garden-name-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  gap: 0.25rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.garden-name-btn svg {
+  opacity: 0.7;
+  flex: none;
+}
+.garden-name-btn:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.advanced summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin: 0.4rem 0;
+}
+
+/* ---------- The plan's toolbar: a "⋯" menu, the Show picker, and plant checks ---------- */
+.more-menu {
+  position: relative;
+}
+.more-menu-list {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 30;
+  min-width: 15rem;
+  padding: 0.3rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+}
+.more-menu-list [role='menuitem'] {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.55rem 0.6rem;
+  border: 0;
+  border-radius: calc(var(--radius) - 2px);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.more-menu-list [role='menuitem']:hover:not([disabled]),
+.more-menu-list [role='menuitem']:focus-visible {
+  background: var(--surface2);
+}
+.more-menu-list [role='menuitem'][disabled] {
+  opacity: 0.45;
+  cursor: default;
+}
+.more-menu-list span {
+  flex: 1;
+}
+.more-menu-list kbd {
+  font: inherit;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+.lens-picker select {
+  max-width: 11.5rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+}
+.checks-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-color: var(--warn-border);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+
+/* Settings: the looks as one row you scroll sideways, so the page stays short. */
+.settings .look-picker {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 140px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.4rem;
+  scrollbar-width: thin;
+}
+.settings .look-card {
+  scroll-snap-align: start;
+}
+.card.advanced > summary {
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 0;
+}
+.card.advanced[open] > summary {
+  margin-bottom: 0.6rem;
+}
+
+/* ---------- Starter kits, favourites and place search ---------- */
+.kit-picker {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem;
+}
+.kit-option {
+  position: relative;
+  display: flex;
+}
+.kit-option input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.kit-card {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  pointer-events: none;
+}
+.kit-option input:checked + .kit-card {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.kit-option input:focus-visible + .kit-card {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+.kit-preview {
+  flex: none;
+  border-radius: 6px;
+}
+.kit-none {
+  min-height: 3.5rem;
+}
+.kit-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.kit-title {
+  font-weight: 700;
+}
+.kit-blurb {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.onboarding-sub {
+  font-size: 1.05rem;
+  margin: 1rem 0 0.2rem;
+}
+.favourites {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0 1rem;
+}
+.favourite {
+  min-height: var(--tap);
+}
+.place-search-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+.place-search-form .field {
+  flex: 1;
+  margin: 0;
+}
+.place-results {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+.place-result {
+  width: 100%;
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.place-result:hover,
+.place-result:focus-visible {
+  border-color: var(--accent);
+}
+.place-now {
+  font-weight: 700;
+}
+.compass-live {
+  margin: 0.5rem 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface2);
+}
+.compass-reading {
+  font-weight: 700;
+}
+
+/* ---------- Want to grow: the heart ---------- */
+.plant-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+.plant-list li .plant-row {
+  flex: 1;
+  min-width: 0;
+}
+.heart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--muted);
+}
+.heart.heart-on,
+.want-chip[aria-pressed='true'] {
+  color: #c2410c;
+}
+.heart.btn.heart-on {
+  border-color: #c2410c;
+}
+.want-chip[aria-pressed='true'] {
+  background: var(--surface);
+  border-color: #c2410c;
+}
+:root[data-mode='dark'] .heart.heart-on,
+:root[data-mode='dark'] .want-chip[aria-pressed='true'] {
+  color: #fb923c;
+}
+
+/* ---------- Today: this week ---------- */
+.week-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.3rem 0;
+}
+.week-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.week-list li > span {
+  flex: 1;
+}
+.week-todo > span {
+  font-weight: 600;
+}
+.week-next summary {
+  cursor: pointer;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+/* ---------- Planting panel: what's happened, and tabs ---------- */
+.happened {
+  margin: 0.6rem 0 0.8rem;
+}
+.happened-btn {
+  width: 100%;
+  min-height: 48px;
+}
+.happened-open {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface2);
+}
+.happened-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+.happened-likely {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: var(--selected-bg);
+  color: var(--selected-text);
+}
+.happened textarea {
+  width: 100%;
+}
+.panel-tabs {
+  margin-top: 0.4rem;
+}
+.panel-tab-row {
+  display: flex;
+  gap: 0.2rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0.6rem;
+}
+.panel-tab-row [role='tab'] {
+  flex: 1;
+  padding: 0.55rem 0.4rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.panel-tab-row [role='tab'][aria-selected='true'] {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+.stage-ahead-title {
+  margin: 0.6rem 0 0.2rem;
+  font-size: 0.9rem;
+}
+.stage-ahead li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.2rem 0;
+}
+.panel-foot {
+  margin-top: 0.8rem;
+}
+
+/* ---------- First-visit tips on the plan ---------- */
+/* In the corner, clear of the middle of the plan. Over it, not in the page: a tip that moved the plan would move it under the finger. */
+.plan-tips {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 25;
+  width: min(20rem, calc(100% - 24px));
+  max-height: calc(100% - 24px);
+  overflow-y: auto;
+  padding: 0.8rem 0.9rem;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--accent);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.2);
+}
+.plan-tips p {
+  margin: 0.2rem 0;
+}
+.plan-tips-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.tip-target {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  animation: tip-pulse 1.6s ease-in-out infinite;
+}
+.plan-stage .sheet.tip-target {
+  outline-offset: -3px;
+}
+@keyframes tip-pulse {
+  50% {
+    outline-color: transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tip-target {
+    animation: none;
+  }
+}
+
+/* ---------- Photos ---------- */
+.photo {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: var(--surface2);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo-loading {
+  min-height: 120px;
+}
+.photo-missing {
+  padding: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  cursor: default;
+}
+.note-photo {
+  width: 100%;
+  max-height: 260px;
+  margin: 0.3rem 0;
+}
+.photo-thumb {
+  width: 96px;
+  height: 96px;
+}
+.photo-chosen {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6rem;
+}
+.photo-input {
+  margin: 0.4rem 0;
+}
+.photo-input .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.photo-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.photo-strip {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.3rem;
+}
+.photo-strip figure,
+.photo-grid figure {
+  margin: 0;
+}
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+.photo-tile {
+  width: 100%;
+  aspect-ratio: 1;
+}
+.photo-grid figcaption {
+  margin-top: 0.25rem;
+}
+.photo-big {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: 96vw;
+  max-height: 92vh;
+}
+.photo-big::backdrop {
+  background: rgb(0 0 0 / 0.8);
+}
+.photo-big img {
+  display: block;
+  max-width: 96vw;
+  max-height: 92vh;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+.journal-view {
+  margin: 0.8rem 0 0.2rem;
+}
+.pick-amount {
+  border: 0;
+  padding: 0;
+  margin: 0.4rem 0;
+}
+.pick-amount legend {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+.pick-grams input {
+  width: 7rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+/* ---------- Your season, wrapped ---------- */
+.wrapped-card {
+  display: block;
+  width: min(100%, 300px);
+  height: auto;
+  aspect-ratio: 9 / 16;
+  margin: 0.4rem auto;
+  border-radius: var(--radius-card);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+}
+.wrapped-nav {
+  justify-content: center;
+  align-items: center;
+}
+.season-top {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.2rem 0 0.7rem;
+}
+.season-top li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.season-top li span:nth-child(2) {
+  flex: 1;
+}
+
+/* Running behind: on Today, and in a planting's details. */
+.behind-card > .plain-list {
+  padding-left: 0;
+  list-style: none;
+}
+.behind-row + .behind-row {
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--border);
+}
+.behind-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.behind-causes {
+  margin: 0.4rem 0 0;
+}
+.behind-causes summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.behind-causes ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+.behind-causes li + li {
+  margin-top: 0.25rem;
+}
+.behind-actions {
+  margin-top: 0.5rem;
+}
+.behind-line {
+  margin: 0.5rem 0;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--warn, #b5651d);
+  background: var(--surface2);
+}
+.behind-line p {
+  margin: 0;
+}
+

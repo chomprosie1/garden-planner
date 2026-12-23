@@ -17,6 +17,30 @@ export interface NewsEntry {
 
 export const WHATS_NEW: NewsEntry[] = [
   {
+    id: '2026-12-23-bed-focus-relay',
+    date: '2026-12-23',
+    title: 'Bed focus and one-tap follow-on planting',
+    items: [
+      'Select any bed, pot or planter and tap Focus bed to zoom right in on it with strip lanes highlighted on the soil.',
+      'The Year plan shows a 12-month timeline for each strip. Tap any open gap for follow-on crop ideas matched to your frost dates, season warmth, sun, soil and crop rotation.',
+      'One tap adds the follow-on crop to the strip, schedules its sowing lead-time in the Shed and adds the seeds to your shopping list.',
+      'Resizing or turning a bed now reflows its strip plantings to fit automatically.',
+    ],
+    tryIt: { label: 'Open your garden', view: 'plan' },
+  },
+  {
+    id: '2026-12-23-plot-studio',
+    date: '2026-12-23',
+    title: 'A new 3D garden planner',
+    items: [
+      'Your Garden tab now opens directly into a warm architectural model, with hollow timber, brick and stone raised beds, corner posts, turned terracotta pots, framed greenhouses and softly sculpted 3D plants and trees.',
+      'Switch instantly between Isometric, north-up Top-down and eye-level Walk views from the top bar, with a Fit button to frame your garden cleanly.',
+      'Select any bed, pot, path, wall, fence or boundary, then drag to move it with snapping guides, pull corner handles to resize, turn it with the top handle, or click any edge size to type an exact length in metres, centimetres or feet.',
+      'Set a rectangle or L-shaped boundary from the menu, drop beds, pots, plants and trees straight in from the dock below, and drag the sun or year slider to watch real soft shadows and seasonal changes sweep across the plot.',
+    ],
+    tryIt: { label: 'Open your garden', view: 'plan' },
+  },
+  {
     id: '2026-12-22-checked-plants',
     date: '2026-12-22',
     title: 'Top plants checked against RHS advice',

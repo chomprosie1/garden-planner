@@ -51,7 +51,7 @@ import { SeasonPhoto } from '../SeasonPhoto';
 import { BedSoil } from '../SoilFields';
 import { usePlants } from '../usePlants';
 import { useWeatherNow } from '../useWeather';
-import type { PlanIntent } from './Plan';
+import type { PlanIntent } from '../planTypes';
 import { InGround } from '../InGround';
 
 interface Props {

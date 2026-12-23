@@ -1,6 +1,6 @@
 // Walking through the garden at eye height: what you can't walk through, and
 // moving with that in mind. Pure functions over a scene from scene.ts, in
-// garden millimetres, so they're tested without WebGL. src/three/view.ts moves
+// garden millimetres, so they're tested without WebGL. src/planner/engine.ts moves
 // the camera with them.
 
 import { centroid, distanceToSegment, pointInPolygon } from '../geometry/polygon';

@@ -13,7 +13,7 @@ import type { Command } from './search';
 import { useAppState } from './useStore';
 import { useWeatherFeed, WeatherContext } from './useWeather';
 import { Home } from './views/Home';
-import type { PlanIntent } from './views/Plan';
+import type { PlanIntent } from './planTypes';
 import { welcomeDue, welcomesAt } from './launch';
 import { Welcome } from './Welcome';
 import { ReminderKeeper } from './ReminderKeeper';
@@ -23,7 +23,7 @@ import { askToKeep, asksOutLoud, shouldAskToKeep } from '../storage/persist';
 import { todayIso } from '../model/ids';
 import { lazyView } from './lazyView';
 
-const Plan = lazyView(() => import('./views/Plan').then((m) => m.Plan));
+const Plan = lazyView(() => import('../planner/PlotStudio').then((m) => m.PlotStudio));
 const Beds = lazyView(() => import('./views/Beds').then((m) => m.Beds));
 const Shed = lazyView(() => import('./views/Shed').then((m) => m.Shed));
 const Plants = lazyView(() => import('./views/Plants').then((m) => m.Plants));

@@ -28,8 +28,8 @@ describe('schema 29: migration, validation, and backup', () => {
   it('migrates schema 28 to 29 without changing existing fields', () => {
     const old = { ...newAppState().garden, schemaVersion: 28, name: 'Allotment' };
     const migrated = migrateGarden(old) as { schemaVersion: number; name: string };
-    expect(SCHEMA_VERSION).toBe(29);
-    expect(migrated.schemaVersion).toBe(29);
+    expect(SCHEMA_VERSION).toBeGreaterThanOrEqual(29);
+    expect(migrated.schemaVersion).toBe(SCHEMA_VERSION);
     expect(migrated.name).toBe('Allotment');
   });
 

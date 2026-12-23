@@ -1,0 +1,855 @@
+/* ---------- Release 30: a garden kept as a list ---------- */
+.beds-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.beds-head .title {
+  margin-bottom: 0.1rem;
+}
+.beds-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.bed-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.bed-card-head {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.8rem;
+  align-items: center;
+}
+.bed-picture {
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--plan-paper, var(--bg));
+  cursor: pointer;
+  line-height: 0;
+  overflow: hidden;
+}
+.bed-mini {
+  display: block;
+}
+.bed-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  overflow-wrap: anywhere;
+}
+.bed-card-title p {
+  margin: 0.1rem 0 0;
+}
+.bed-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.bed-tags span {
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: var(--selected-bg);
+  color: var(--selected-text);
+}
+.bed-tags .bed-over {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  border: 1px solid var(--warn-border);
+}
+.bed-jobs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+/* A long job ("Sow outside, or under cover in a cold frame: …") wraps inside the card rather than running off it. */
+.bed-jobs .chip {
+  max-width: 100%;
+  white-space: normal;
+  border-radius: 1rem;
+  line-height: 1.3;
+}
+.plan-ask {
+  position: absolute;
+  left: 50%;
+  top: 1rem;
+  transform: translateX(-50%);
+  z-index: 12;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+.plan-ask p {
+  margin: 0 0 0.5rem;
+}
+.beds-checks summary {
+  cursor: pointer;
+}
+.beds-checks ul {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.beds-checks .link-btn {
+  text-align: left;
+}
+.bed-warn {
+  margin: 0;
+  color: var(--warn-text);
+  display: flex;
+  gap: 0.35rem;
+  align-items: flex-start;
+}
+.bed-plants {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.bed-plants li + li {
+  border-top: 1px solid var(--border);
+}
+.planting-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  width: 100%;
+  padding: 0.45rem 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.planting-row.is-planned canvas {
+  opacity: 0.6;
+}
+.planting-row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+.planting-row-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+}
+/* Each stretch says what it is: colour helps, but isn't the only way to tell them apart. */
+.season-bar {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 1.2rem;
+  border-radius: 3px;
+  background: var(--surface2);
+  overflow: hidden;
+}
+.season-part {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  border-right: 1px solid var(--surface);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #1b1b1b;
+}
+.season-seed {
+  background: #d3b98c;
+}
+.season-leaf {
+  background: #a8c98f;
+}
+.season-flower {
+  background: #eab3cf;
+}
+.season-crop {
+  background: #eec06a;
+}
+/* What's expected, not yet seen: striped, as a paler colour alone is easily missed. */
+.season-guess {
+  background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.55) 0 4px, transparent 4px 8px);
+}
+.season-today {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  margin-left: -1px;
+  background: var(--text);
+  box-shadow: 0 0 0 1px var(--surface);
+}
+/* The key to the bars, above the beds. The swatches are spans, so they take background, not fill. */
+.season-key-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.3rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+}
+.season-key-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.season-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 6px;
+  border-radius: 2px;
+}
+.season-swatch.season-seed {
+  background: #b89a6a;
+}
+.season-swatch.season-leaf {
+  background: var(--accent);
+}
+.season-swatch.season-flower {
+  background: #d98cb3;
+}
+.season-swatch.season-crop {
+  background: #e0a33a;
+}
+.bed-room {
+  margin: 0;
+}
+.bed-actions {
+  margin-top: 0.1rem;
+}
+.beds-foot {
+  text-align: center;
+  margin: 1rem 0 0.5rem;
+}
+.list-sheet {
+  width: min(32rem, calc(100% - 1rem));
+  position: relative;
+}
+.list-sheet-close {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  z-index: 1;
+}
+.list-sheet .inspector-body {
+  padding: 1rem 1.1rem 1.2rem;
+}
+.kind-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+.kind-option {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.kind-option:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--selected-bg);
+}
+.size-row {
+  display: flex;
+  gap: 0.75rem;
+}
+.size-row .field {
+  flex: 1;
+}
+.add-plant-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.add-plant-head p {
+  margin: 0;
+}
+.count-field {
+  max-width: 8rem;
+}
+.bed-pick {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.bed-pick-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  text-align: left;
+}
+.bed-pick-btn canvas {
+  width: 48px !important;
+  height: 48px !important;
+}
+.plant-chooser {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.chooser-grid {
+  max-height: 50vh;
+  overflow-y: auto;
+}
+.track-picture {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.1rem;
+  width: 96px;
+  min-height: 56px;
+  flex: none;
+  color: var(--accent);
+}
+.plant-chooser .dock-search {
+  flex: none;
+}
+
+/* Settings: the look you have, with the rest folded under More looks (release 44). */
+.look-choice {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.more-looks {
+  margin-top: 0.5rem;
+}
+/* The list's colour-bar key, folded to a ? (release 44). */
+.season-key-q {
+  cursor: pointer;
+  font-weight: 700;
+}
+/* A switch in Settings: the box beside its words, both growing with the text size (release 40). */
+.switch-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  min-height: var(--tick);
+  cursor: pointer;
+  line-height: 1.35;
+}
+.switch-row input[type='checkbox'] {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+/* ---------- Your garden is safe (release 57) ---------- */
+.print-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  overflow: auto;
+  padding: var(--gutter);
+  background: var(--bg);
+  color: var(--text);
+}
+.print-actions {
+  margin-bottom: 1rem;
+}
+.print-plan {
+  max-width: 100%;
+  height: auto !important;
+  margin: 0.75rem 0;
+  border: 1px solid var(--border);
+}
+.print-bed {
+  margin-top: 1rem;
+}
+.safety-line .link-btn {
+  margin-left: 0.25rem;
+}
+/* Only when the print page is open: any other screen prints as it always has. */
+@media print {
+  html:has(.print-sheet),
+  html:has(.print-sheet) body,
+  html:has(.print-sheet) #app,
+  .app:has(.print-sheet) {
+    display: block;
+    height: auto;
+    background: #fff;
+  }
+  .app:has(.print-sheet) > :not(.print-sheet),
+  .print-actions {
+    display: none !important;
+  }
+  /* Dark on white, whatever the look on screen. */
+  .print-sheet {
+    --text: #000;
+    --muted: #333;
+    --border: #999;
+    position: static;
+    overflow: visible;
+    padding: 0;
+    background: #fff;
+    color: #000;
+  }
+  .print-bed {
+    break-inside: avoid;
+  }
+}
+/* ---------- Only what you have (release 55) ---------- */
+.jobs-done > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--muted);
+}
+/* ---------- Balconies and pots (release 54) ---------- */
+.balcony-fields {
+  display: grid;
+  gap: 0.6rem;
+}
+.bed-ideas {
+  margin: 0.2rem 0 0.4rem;
+}
+/* ---------- Easy to see and touch (release 53) ---------- */
+.field-heading {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.easy-read {
+  display: grid;
+  gap: 0.4rem;
+}
+/* On the welcome, words on a card of their own: over a photo they'd come and go with the picture. */
+.welcome-read {
+  margin-top: 0.5rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  color: var(--text);
+  text-shadow: none;
+  font-size: 1rem;
+}
+.welcome-plain {
+  background: var(--bg);
+}
+.welcome-plain::after {
+  display: none;
+}
+.onboarding-read {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+/* What's on is said by a tick as well as by its colour. */
+.choice-option input:checked + span::before,
+.chip[aria-checked='true']::before,
+.chip[aria-pressed='true']::before {
+  content: '✓';
+  margin-right: 0.3em;
+}
+/* Example words in an empty box, not values already filled in. */
+::placeholder {
+  color: var(--muted);
+  font-style: italic;
+  opacity: 0.8;
+}
+.more-menu > .icon-btn {
+  color: var(--text);
+  border-color: var(--muted);
+}
+/* The three dots are drawn by the line's width: thicker, so they don't fade away. */
+.more-menu > .icon-btn svg {
+  stroke-width: 3.4;
+}
+.more-menu-list {
+  max-height: calc(100dvh - 16px);
+  overflow-y: auto;
+}
+/* The word as well as the sliders, on a phone, where the rail with Settings on it isn't there. */
+.settings-btn {
+  flex-direction: column;
+  width: auto;
+  min-width: var(--tap);
+  height: auto;
+  min-height: var(--tap);
+  padding: 0.1rem 0.3rem;
+}
+.settings-word {
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.job-link {
+  min-width: var(--tap);
+}
+.btn.btn-small {
+  min-height: var(--tap);
+}
+.on-photo .more-menu > .icon-btn {
+  background: rgba(0, 0, 0, 0.3);
+  border-color: transparent;
+  color: #fff;
+}
+.icon-btn.help-quiet,
+.credit summary,
+.season-key-q,
+.advanced summary,
+.shed-place-menu summary,
+.credit-full a {
+  min-height: var(--tap);
+  min-width: var(--tap);
+}
+.credit summary,
+.season-key-q,
+.advanced summary,
+.shed-place-menu summary {
+  display: flex;
+  align-items: center;
+}
+.credit-full a {
+  display: inline-flex;
+  align-items: center;
+}
+/* A list of what's on the plan: there for whoever needs it, and out of the way until then. */
+.plan-list-skip {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  z-index: 6;
+}
+.plan-list-skip:not(:focus) {
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.plan-list-beds {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+.plan-list-beds ul {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0 0 0 1rem;
+}
+.plan-list-beds .btn {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+/* Whether a bed's crops go round, and whether it's a fruit cage (release 46). */
+.rotation-switch {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+}
+.rotation-switch p {
+  margin: 0 0 0.4rem;
+}
+
+/* A phone on its side: not much height, so the plan keeps what there is. One row of tools, the dock's tabs on one line,
+   and the year slider waits for the phone to be turned back. */
+@media (max-height: 500px) {
+  .rail {
+    gap: 0;
+    padding: 0.2rem 0;
+    overflow-y: auto;
+  }
+  .nav-item {
+    flex: none;
+    min-height: var(--tap);
+    padding: 0.1rem 0;
+    font-size: 0.68rem;
+    gap: 0;
+  }
+  .nav-settings {
+    margin-top: 0;
+  }
+  .plan .toolbar {
+    flex-wrap: nowrap;
+    padding-block: 0.2rem;
+    overflow-x: auto;
+  }
+  .plan .toolbar-title {
+    flex: 0 1 7rem;
+    font-size: 1rem;
+  }
+  .plan .lens-bar,
+  .plan .toolbar-actions {
+    flex: none;
+    flex-wrap: nowrap;
+  }
+  .plan .year-scrubber {
+    display: none;
+  }
+  .plan-stage {
+    padding: 0.25rem;
+    gap: 0.25rem;
+  }
+  .dock-tabs {
+    padding: 0;
+  }
+  .dock-tab {
+    flex-direction: row;
+    gap: 0.35rem;
+    min-height: var(--tap);
+    padding-block: 0;
+  }
+}
+
+/* ---------- Every screen, every size ---------- */
+/* A greyed button is still readable: faded words on a faded button aren't, and it sits beside a box people are about to use. */
+.btn:disabled {
+  opacity: 1;
+  border-color: var(--border);
+  background: transparent;
+  color: var(--muted);
+}
+/* What's tapped reaches 44 px. */
+.mode-tab,
+.filters select,
+.inspector-section li > button,
+.inspector-section .bed-tree-bed,
+.inspector-section > summary,
+.shed-place-menu summary,
+.form-more summary,
+summary {
+  min-height: var(--tap);
+}
+summary {
+  align-content: center;
+}
+/* A link in a line of text keeps its size, and takes a tap across a full 44 px. */
+.app a:not([class]),
+.gloss {
+  position: relative;
+}
+.app a:not([class])::after,
+.gloss::after {
+  content: '';
+  position: absolute;
+  inset: calc((100% - var(--tap)) / 2) 0;
+}
+/* Not in a job's words: the row around them is the target. */
+.job .gloss::after {
+  content: none;
+}
+/* On a touch screen, a tap on a job's words ticks it: a dotted word is too small a target inside a big one. */
+@media (pointer: coarse) {
+  label.job .gloss {
+    pointer-events: none;
+    text-decoration: none;
+  }
+}
+/* A small phone: the tools fit, or slide. */
+@media (max-width: 360px) {
+  .plan .settings-word {
+    display: none;
+  }
+  .plan .toolbar-actions {
+    gap: 0.2rem;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+}
+/* A small phone upright: not much height, so the plan keeps what there is. The menus lose their icons, and the dock's tabs slide. */
+@media (max-height: 640px) and (max-width: 420px) {
+  .plan .toolbar {
+    gap: 0.2rem 0.5rem;
+    padding-block: 0.25rem;
+  }
+  .plan .toolbar-title {
+    flex-basis: 100%;
+  }
+  .app[data-view='plan'] .nav-icon {
+    display: none;
+  }
+  .app[data-view='plan'] .nav-item {
+    justify-content: center;
+    min-height: var(--tap);
+    padding-block: 0;
+  }
+  .app[data-view='plan'] .nav-item[aria-current='page'] .nav-label {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .dock-phone .dock-tabs {
+    justify-content: flex-start;
+    padding: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .dock-phone .dock-tab {
+    flex: none;
+    justify-content: center;
+    min-height: var(--tap);
+    padding-block: 0;
+    white-space: nowrap;
+  }
+  .dock-phone .dock-tab svg {
+    display: none;
+  }
+}
+/* 200% zoom on a phone: under 260 px, the dock's tabs make two rows. */
+@media (max-width: 260px) {
+  .dock-tabs,
+  .dock-phone .dock-tabs {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+  .dock-tab,
+  .dock-phone .dock-tab {
+    flex: 1 1 40%;
+    min-width: 0;
+    white-space: normal;
+  }
+}
+/* Around a screen with nothing else on it: the landmark without a box of its own. */
+.main-only {
+  display: contents;
+}
+
+/* 57k: quick links to the month view and garden journal, plus a compact phone plan bar. */
+.card-head-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+}
+.home-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.65rem;
+}
+.home-shortcut {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 48px;
+  padding: 0.65rem 0.85rem;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.home-shortcut:hover {
+  border-color: var(--link);
+}
+.home-shortcut > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+.home-shortcut strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+/* Release 58: Harvests page and variety field. */
+.variety-field {
+  margin-bottom: 0.6rem;
+}
+.harvest-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+}
+.harvest-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+.harvest-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.harvest-stat strong {
+  font-size: 1.2rem;
+}
+.harvest-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.harvest-crops,
+.harvest-log {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.harvest-crop-row,
+.harvest-log-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-block: 0.35rem;
+  border-bottom: 1px solid var(--border);
+}
+.harvest-crop-row:last-child,
+.harvest-log-row:last-child {
+  border-bottom: 0;
+}
+.harvest-crop-main,
+.harvest-log-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.harvest-amount {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.harvest-unit-toggle {
+  margin-left: auto;
+}
+.lazy-loading {
+  padding: 2rem var(--gutter);
+  text-align: center;
+}
+@media (max-width: 700px) {
+  .toolbar {
+    padding: 0.35rem 0.5rem;
+    gap: 0.25rem 0.4rem;
+  }
+  .toolbar-title {
+    flex: 1 1 5rem;
+    font-size: 1rem;
+  }
+  .toolbar-actions {
+    gap: 0.15rem;
+    flex: none;
+  }
+}

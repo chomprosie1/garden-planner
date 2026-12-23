@@ -153,7 +153,7 @@ describe('checking plants (U5)', () => {
 
 describe('deleting with undo (U1)', () => {
   it('says what else goes with a bed', async () => {
-    const { deletedMessage } = await import('../src/ui/PlanCanvas');
+    const { deletedMessage } = await import('../src/ui/planTypes');
     const { g: g0, bed } = withBed();
     const pl = makePlanting(plantOf('carrot'), bed, 'row', [100, 100], [2900, 100]);
     let g = addPlanting(g0, pl);

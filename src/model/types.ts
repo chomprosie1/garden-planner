@@ -301,6 +301,22 @@ export interface Planting {
   draft?: number;
   /** The variety you're growing, e.g. "Sungold" or "Charlotte". */
   variety?: string;
+  /** Bed-local coordinates (0–1) so moving or resizing a bed automatically reflows its plants. */
+  zone?: PlantingZone;
+}
+
+/** Bed-local shape kinds used by Bed Focus and automatic reflow. */
+export const ZONE_KINDS = ['strip', 'row', 'block', 'spot'] as const;
+export type ZoneKind = (typeof ZONE_KINDS)[number];
+
+/** Normalized (0–1) rectangle inside a bed's usable soil area, plus optional relay strip lane index. */
+export interface PlantingZone {
+  kind: ZoneKind;
+  u0: number;
+  v0: number;
+  u1: number;
+  v1: number;
+  strip?: number;
 }
 
 export const PLANT_SIZES = ['small', 'medium', 'large'] as const;

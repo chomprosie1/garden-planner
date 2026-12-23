@@ -5,7 +5,7 @@ import { beginnerOrder, splitCore } from '../library/order';
 import { MorePlants } from './MorePlants';
 import type { Plant } from '../model/types';
 import { rowSpacingOf, spreadOf, type InGroundAt, type Layout } from '../planting/place';
-import { PLANT_DRAG_TYPE } from './PlanCanvas';
+import { PLANT_DRAG_TYPE } from './planTypes';
 import { PlantIcon } from './PlantIcon';
 import { InGround } from './InGround';
 
