@@ -862,7 +862,8 @@
     "cropping": {
       "harvestMonths": [
         6,
-        7
+        7,
+        8
       ],
       "notes": "Lift the clumps when the leaves turn yellow."
     },
@@ -916,8 +917,9 @@
         "colour": "#b07850"
       }
     },
-    "source": "Check against: RHS Grow Your Own – shallots",
-    "verified": false,
+    "source": "RHS Grow Your Own – shallots (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1772,8 +1774,9 @@
         "colour": "#9a5aa0"
       }
     },
-    "source": "Check against: RHS Grow Your Own – turnips; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – turnips (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2757,8 +2760,9 @@
         "colour": "#f2ecd8"
       }
     },
-    "source": "Check against: RHS Grow Your Own – cauliflowers; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – cauliflowers (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2881,8 +2885,9 @@
         "colour": "#86b05a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – Brussels sprouts; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – Brussels sprouts (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3901,8 +3906,9 @@
         "colour": "#e8f0d8"
       }
     },
-    "source": "Check against: RHS – pak choi; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – pak choi (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4001,8 +4007,9 @@
         "colour": "#b8d49a"
       }
     },
-    "source": "Check against: RHS – kohlrabi; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – kohlrabi (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4100,8 +4107,9 @@
         "colour": "#c9a05a"
       }
     },
-    "source": "Check against: RHS – swedes; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – swedes (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4127,6 +4135,7 @@
       {
         "method": "indoors",
         "months": [
+          2,
           3,
           4
         ],
@@ -4205,8 +4214,9 @@
         "colour": "#e2d6b6"
       }
     },
-    "source": "Check against: RHS – celeriac; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – celeriac (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4232,6 +4242,7 @@
       {
         "method": "indoors",
         "months": [
+          2,
           3,
           4
         ],
@@ -4311,8 +4322,9 @@
         "colour": "#b8d890"
       }
     },
-    "source": "Check against: RHS – celery; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – celery (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4564,8 +4576,9 @@
         "colour": "#4a2a5a"
       }
     },
-    "source": "Check against: RHS – aubergines; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – aubergines (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4669,8 +4682,9 @@
         "colour": "#7a9a4a"
       }
     },
-    "source": "Check against: RHS – asparagus; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – asparagus (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4764,8 +4778,9 @@
         "colour": "#6a8a6a"
       }
     },
-    "source": "Check against: RHS – globe artichokes; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – globe artichokes (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4854,8 +4869,9 @@
       "leaf": "round",
       "foliage": "#5a8a3a"
     },
-    "source": "Check against: RHS – corn salad; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – corn salad (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4984,7 +5000,8 @@
         11,
         12,
         1,
-        2
+        2,
+        3
       ],
       "notes": "Dig as needed through winter."
     },
@@ -5037,8 +5054,9 @@
         "colour": "#c8a070"
       }
     },
-    "source": "Check against: RHS Grow Your Own – jerusalem artichoke; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – Jerusalem artichoke (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5216,8 +5234,9 @@
         "colour": "#e8ecd0"
       }
     },
-    "source": "Check against: RHS Grow Your Own – florence fennel; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – Florence fennel (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5461,7 +5480,8 @@
       "harvestMonths": [
         7,
         8,
-        9
+        9,
+        10
       ],
       "notes": "Cut at about 30 cm long; store ripe ones somewhere cool and dry."
     },
@@ -5534,8 +5554,9 @@
         "colour": "#5f8a3a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – marrow; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – marrows (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6010,7 +6031,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "notes": "Pick while the pods are flat, before the peas swell."
     },
@@ -6087,8 +6109,9 @@
         "colour": "#8cc060"
       }
     },
-    "source": "Check against: RHS Grow Your Own – mangetout; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – mangetout (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6931,8 +6954,9 @@
       "leaf": "broad",
       "foliage": "#3f7a35"
     },
-    "source": "Check against: RHS Grow Your Own – leaf beet; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – leaf beet (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7723,8 +7747,9 @@
         "colour": "#e8d070"
       }
     },
-    "source": "Check against: RHS Grow Your Own – summer squash and patty pans; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – summer squash and patty pans (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8346,8 +8371,9 @@
       "leaf": "strap",
       "foliage": "#2f4a3a"
     },
-    "source": "Check against: RHS Grow Your Own – kale; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – kale (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8469,8 +8495,9 @@
         "colour": "#6a9a4a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – cabbages; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – cabbages (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9615,8 +9642,9 @@
         "colour": "#7a3a6a"
       }
     },
-    "source": "Check against: RHS – red cabbage; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – red cabbage (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {

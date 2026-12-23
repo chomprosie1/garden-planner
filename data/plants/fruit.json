@@ -317,8 +317,9 @@
         "colour": "#2a1a2a"
       }
     },
-    "source": "Check against: RHS – blackberries; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – blackberries (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false,
     "flowerMonths": [
       5,
@@ -512,8 +513,9 @@
         "colour": "#d0202a"
       }
     },
-    "source": "Check against: RHS – redcurrants; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – redcurrants (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false,
     "flowerMonths": [
       4,
@@ -1015,8 +1017,9 @@
         "colour": "#b8b040"
       }
     },
-    "source": "Check against: RHS – pears; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – pears (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1110,8 +1113,9 @@
         "colour": "#5a2a5a"
       }
     },
-    "source": "Check against: RHS – plums; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – plums (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1204,8 +1208,9 @@
         "colour": "#a01a2a"
       }
     },
-    "source": "Check against: RHS – cherries; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – cherries (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1274,8 +1279,9 @@
         "colour": "#5a3a4a"
       }
     },
-    "source": "Check against: RHS – figs; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – figs (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false,
     "flowerMonths": [
       5,
@@ -1368,8 +1374,9 @@
         "colour": "#4a2a5a"
       }
     },
-    "source": "Check against: RHS – grapes; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – grapes (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false,
     "flowerMonths": [
       6
@@ -1400,7 +1407,8 @@
     ],
     "cropping": {
       "harvestMonths": [
-        10
+        10,
+        11
       ],
       "notes": "Pick in October when golden and scented; ripen indoors."
     },
@@ -1459,8 +1467,9 @@
         "colour": "#e8c040"
       }
     },
-    "source": "Check against: RHS Grow Your Own – quince; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – quince (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1635,8 +1644,9 @@
         "colour": "#3a2a4a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – damson; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – damsons (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1728,8 +1738,9 @@
         "colour": "#a8c060"
       }
     },
-    "source": "Check against: RHS Grow Your Own – greengage; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – greengages (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2294,7 +2305,8 @@
     ],
     "cropping": {
       "harvestMonths": [
-        7
+        7,
+        8
       ],
       "notes": "Pick whole strings once all the berries are translucent."
     },
@@ -2353,8 +2365,9 @@
         "colour": "#f0ecd0"
       }
     },
-    "source": "Check against: RHS Grow Your Own – redcurrants and whitecurrants; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – redcurrants and whitecurrants (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false,
     "flowerMonths": [
       4,

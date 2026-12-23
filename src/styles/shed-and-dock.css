@@ -364,9 +364,6 @@
   flex-direction: column;
   gap: 0.6rem;
 }
-.plan-focus .plan-stage {
-  gap: 0;
-}
 .chip {
   display: inline-flex;
   align-items: center;
@@ -403,11 +400,6 @@
   color: var(--warn-text);
   border: 1px solid var(--warn-border);
 }
-.lens-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem;
-}
 .plan-locked .toolbar .icon-btn[aria-pressed='true'] {
   color: var(--accent);
 }
@@ -424,10 +416,6 @@
   overflow: hidden;
   position: relative;
   z-index: 2;
-}
-.plan-focus .dock {
-  border-radius: 0;
-  border-width: 1px 0 0;
 }
 .dock-tabs {
   display: flex;
@@ -618,83 +606,8 @@
 }
 
 /* Typing a length: a small box over the length tap on the plan. */
-.length-edit {
-  position: absolute;
-  z-index: 4;
-  transform: translate(-50%, -50%);
-}
-.length-edit input {
-  width: 6.5rem;
-  padding: 0.3rem 0.5rem;
-  border-radius: 999px;
-  border: 2px solid var(--accent);
-  background: var(--surface);
-  color: var(--text);
-  font: inherit;
-  font-weight: 600;
-  text-align: center;
-}
 
 /* The tape measure's bar: across the top of the plan, with the distance and Done. */
-.measure-bar {
-  position: absolute;
-  top: 0.6rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 3;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.25rem 0.75rem;
-  max-width: calc(100% - 16px);
-  padding: 0.35rem 0.4rem 0.35rem 0.9rem;
-  border-radius: 21px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
-}
-.measure-bar strong {
-  font-size: 1.1rem;
-}
-
-.action-pill {
-  position: absolute;
-  left: 0;
-  top: 0;
-  z-index: 3;
-  display: flex;
-  align-items: center;
-  gap: 0.15rem;
-  max-width: calc(100% - 16px);
-  padding: 0.2rem;
-  /* Half a row's height: a pill on one row, a rounded card if it ever wraps to two. */
-  border-radius: 21px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
-  color: var(--text);
-  flex-wrap: wrap;
-}
-@media (max-width: 480px) {
-  .pill-name-text {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-}
-.pill-name {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0 0.55rem 0 0.4rem;
-  font-weight: 700;
-  font-size: 0.85rem;
-  white-space: nowrap;
-}
 .pill-btn,
 .pill-icon {
   display: inline-flex;
@@ -716,9 +629,6 @@
   padding: 0 0.7rem;
   background: var(--surface2);
 }
-.pill-icon {
-  width: var(--tap);
-}
 .pill-btn:hover,
 .pill-icon:hover {
   background: var(--selected-bg);
@@ -729,45 +639,6 @@
 .pill-icon[aria-pressed='true'] {
   background: var(--accent);
   color: var(--accent-text);
-}
-.pill-icon:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-.pill-stepper {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.15rem;
-  padding: 0 0.15rem;
-  font-weight: 700;
-  font-size: 0.85rem;
-}
-.pill-select select {
-  min-height: 34px;
-  padding: 0 0.4rem;
-  border: 0;
-  border-radius: 999px;
-  background: var(--surface2);
-  color: var(--text);
-  font: inherit;
-  font-size: 0.82rem;
-  font-weight: 600;
-}
-.pill-size {
-  display: flex;
-  align-items: center;
-  gap: 0.3rem;
-  padding: 0.1rem 0.3rem;
-}
-.pill-size input {
-  width: 5.2rem;
-  min-height: 32px;
-  padding: 0 0.4rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--text);
-  font: inherit;
 }
 .fill-popover {
   position: absolute;
@@ -792,10 +663,6 @@
   .fill-popover {
     animation: none;
   }
-}
-.planting-bar .plant-bar-head {
-  flex-wrap: wrap;
-  gap: 0.4rem 0.8rem;
 }
 .inspector-more {
   min-height: 0;

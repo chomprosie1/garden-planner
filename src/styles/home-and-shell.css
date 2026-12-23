@@ -281,9 +281,6 @@
   border-color: var(--accent);
   color: var(--accent-text);
 }
-.tool-more {
-  padding-right: 0.4rem;
-}
 .toolbar-actions {
   display: flex;
   gap: 0.4rem;
@@ -330,18 +327,6 @@
   padding: 1.25rem;
   background: var(--bg);
 }
-.plan-focus .plan-stage {
-  padding: 0;
-}
-.plan-margin-photo {
-  position: absolute;
-  inset: -40px;
-  pointer-events: none;
-  opacity: var(--photo-margin-opacity);
-}
-.plan-margin-photo img {
-  filter: var(--photo-filter) blur(var(--photo-margin-blur));
-}
 .sheet {
   position: relative;
   flex: 1;
@@ -352,33 +337,12 @@
   box-shadow: var(--shadow);
   border: 1px solid var(--border);
 }
-.plan-focus .sheet {
-  border-radius: 0;
-  border: 0;
-  box-shadow: none;
-}
-.plan-canvas-wrap {
-  position: absolute;
-  inset: 0;
-}
 .plan-canvas {
   display: block;
   width: 100%;
   height: 100%;
   touch-action: none;
   outline: none;
-}
-.plan-hint {
-  position: absolute;
-  right: 12px;
-  bottom: 12px;
-  max-width: min(34rem, calc(100% - 220px));
-  padding: 0.35rem 0.65rem;
-  border-radius: var(--radius);
-  background: color-mix(in srgb, var(--plan-paper) 88%, transparent);
-  color: var(--plan-label);
-  font-size: 0.82rem;
-  pointer-events: none;
 }
 .plan-empty {
   position: absolute;
@@ -547,11 +511,6 @@
 @media (max-width: 700px) {
   .plan-stage {
     padding: 0.5rem;
-  }
-  .plan-hint {
-    top: auto;
-    bottom: 56px;
-    max-width: calc(100% - 24px);
   }
 }
 

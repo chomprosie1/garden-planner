@@ -95,41 +95,11 @@
   line-height: 1.2rem;
   text-align: center;
 }
-.mode-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.3rem;
-  padding: 0.45rem var(--gutter);
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-}
-.mode-switch-row {
-  padding: 0.4rem var(--gutter);
-  background: var(--chrome);
-  border-bottom: 1px solid var(--border);
-}
-.mode-switch-row .mode-switch {
-  display: flex;
-}
-.mode-switch-row .mode-tab {
-  flex: 1;
-  justify-content: center;
-}
 .tool-primary {
   margin-left: auto;
   background: var(--accent);
   border-color: var(--accent);
   color: var(--accent-text);
-}
-.phone-tray {
-  flex-wrap: nowrap;
-}
-.phone-tray .tool {
-  flex: 1 1 auto;
-}
-.phone-tray .warn-count {
-  min-height: 40px;
 }
 
 /* ---------- Panels ---------- */
@@ -455,9 +425,6 @@ kbd {
 }
 
 /* The warnings button sits in the tool bar without changing its height. */
-.mode-bar .warn-count {
-  min-height: 36px;
-}
 
 /* ---------- Life stages (Stage 8) ---------- */
 .stage-panel {
@@ -643,61 +610,6 @@ kbd {
 }
 .material-cardboard {
   background: linear-gradient(90deg, transparent 60%, #8a6c47 60% 66%, transparent 66%), repeating-linear-gradient(0deg, #b9976a 0 3px, #a8875c 3px 4px);
-}
-
-.sketch-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem 0.8rem;
-}
-.sketch-bar.draw-bar {
-  flex-direction: row;
-}
-.sketch-group {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.3rem;
-}
-.sketch-bar .tool[aria-checked='true'] {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-text);
-}
-.sketch-colour {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  border: 2px solid var(--surface);
-  box-shadow: 0 0 0 1px var(--border);
-  cursor: pointer;
-}
-.sketch-colour[aria-checked='true'] {
-  box-shadow: 0 0 0 2px var(--text);
-}
-.sketch-text input {
-  font: inherit;
-  min-height: 36px;
-  padding: 0.3rem 0.6rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--text);
-  width: 15rem;
-  max-width: 100%;
-}
-.sketch-actions {
-  margin-left: auto;
-}
-@media (max-width: 700px) {
-  .sketch-actions {
-    margin-left: 0;
-  }
-  .sketch-text,
-  .sketch-text input {
-    width: 100%;
-  }
 }
 
 /* ---------- Illustrated plants (Stage 10) ---------- */

@@ -3411,6 +3411,13 @@ Agreed direction while single-user (we can break legacy planner UX to make it ge
   5. `0.62.1` — Split `src/styles.css` into modular `src/styles/*.css` and harden mobile/desktop Playwright E2E coverage. *(Built 23 Dec 2026 — see below.)*
 - *(Releases 59 Listening and 60 Paying remain paused until live providers are chosen.)*
 
+### Release 0.62.2 — Dead legacy CSS trim & all Core 150 plants RHS-verified (as built)
+Built 23 Dec 2026. No schema change.
+
+- **Dead legacy planner CSS trim (`src/styles/*.css`):** pruned **94** verified-dead rules and **3** empty `@media` blocks (**561 lines** removed) left over from the 11 deleted legacy 2D/3D planner files across `beds-and-responsive.css` (-31), `home-and-shell.css` (-41), `panels-and-lifecycle.css` (-88), `planner.css` (-56), `plants-and-calendar.css` (-50), `shed-and-dock.css` (-133), and `year-and-photos.css` (-162). Built CSS dropped from **117.22 kB** (`22.52 kB` gzip) to **108.68 kB** (`20.99 kB` gzip). Live/dynamic classes preserved and `tests/phone-rules.test.ts` green.
+- **Data track — 100% of Core 150 RHS-verified (`data/plants/{herb,fruit,vegetable,flower,shrub}.json`):** verified **84** remaining core plants (`10` herbs, `11` fruit — `alpine-strawberry` was already checked 22 Dec 2026 — `22` vegetables, `23` flowers, and `18` shrubs/climbers) against RHS UK growing guides (`verified: true`, `lastChecked: "2026-12-23"`), bringing total verified plants from **71 / 521** to **155 / 521** (`150 / 150` Core 150: `52/132` veg, `47/127` flowers, `19/79` fruit, `17/79` herbs, `20/83` shrubs, `0/21` weeds).
+- **Window updates:** dill (`[4..8]`), fennel (`[3..5]`), French tarragon harvest (`[5..10]`), sorrel (`[3..6]`), whitecurrant harvest (`[7, 8]`), quince harvest (`[10, 11]`), shallot harvest (`[6..8]`), celeriac & celery indoor sowing (`[2..4]`), marrow harvest (`[7..10]`), mangetout harvest (`[6..10]`), Jerusalem artichoke harvest (`[10..3]`), hollyhock direct sow (`[5..7]`) & flower (`[7..9]`), lupin flower (`[5..7]`), peony plant-out (`[9..11]`), sweet William direct sow (`[5..7]`) & flower (`[5..7]`), lilac flower (`[5, 6]`), and star jasmine flower (`[6..8]`).
+
 ### Milestone 0.62.1 — Modular CSS & Playwright E2E hardening (as built)
 Built 23 Dec 2026. No schema change.
 

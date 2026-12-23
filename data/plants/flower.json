@@ -1441,8 +1441,9 @@
       "flower": "#e0607a",
       "bloom": "big"
     },
-    "source": "Check against: RHS – roses; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – shrub roses (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1546,7 +1547,8 @@
         "method": "direct",
         "months": [
           5,
-          6
+          6,
+          7
         ],
         "depthMm": 10
       }
@@ -1557,7 +1559,8 @@
     ],
     "flowerMonths": [
       7,
-      8
+      8,
+      9
     ],
     "lookOutFor": [
       "Tall: needs a sheltered spot or a stake. Short-lived."
@@ -1609,8 +1612,9 @@
       "flower": "#e080a0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – hollyhocks; seed packet",
-    "verified": false,
+    "source": "RHS – hollyhocks (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1646,6 +1650,7 @@
       6
     ],
     "flowerMonths": [
+      5,
       6,
       7
     ],
@@ -1704,8 +1709,9 @@
       "flower": "#7a6ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – lupins; seed packet",
-    "verified": false,
+    "source": "RHS – lupins (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1790,8 +1796,9 @@
       "flower": "#4a6ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – delphiniums; nursery label",
-    "verified": false,
+    "source": "RHS – delphiniums (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1864,8 +1871,9 @@
       "flower": "#9a7ae0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – hardy geraniums; nursery label",
-    "verified": false,
+    "source": "RHS – hardy geraniums (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1972,7 +1980,8 @@
     },
     "plantOutMonths": [
       9,
-      10
+      10,
+      11
     ],
     "flowerMonths": [
       5,
@@ -2030,8 +2039,9 @@
       "flower": "#f090b0",
       "bloom": "big"
     },
-    "source": "Check against: RHS – peonies; nursery label",
-    "verified": false,
+    "source": "RHS – peonies (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2285,8 +2295,9 @@
       "flower": "#f2b020",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – rudbeckias; nursery label",
-    "verified": false,
+    "source": "RHS – rudbeckias (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2683,7 +2694,8 @@
         "method": "direct",
         "months": [
           5,
-          6
+          6,
+          7
         ],
         "depthMm": 5
       }
@@ -2693,6 +2705,7 @@
       10
     ],
     "flowerMonths": [
+      5,
       6,
       7
     ],
@@ -2739,8 +2752,9 @@
       "flower": "#c8304a",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – sweet William; seed packet",
-    "verified": false,
+    "source": "RHS – sweet William (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2830,8 +2844,9 @@
       "flower": "#e85a7a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – snapdragon; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – snapdragons (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3832,8 +3847,9 @@
       "flower": "#e8802a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – wallflower; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – wallflowers (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3918,8 +3934,9 @@
       "flower": "#6a9ae0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – forget-me-not; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – forget-me-nots (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4032,8 +4049,9 @@
       "flower": "#6a4ac0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – pansy and viola; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – pansies and violas (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4610,8 +4628,9 @@
       "flower": "#8a6ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – hyacinth; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – hyacinths (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4680,8 +4699,9 @@
       "flower": "#3a4ab0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – grape hyacinth; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – grape hyacinths (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4745,8 +4765,9 @@
       "flower": "#4a5ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – english bluebell; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – English bluebells (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4839,8 +4860,9 @@
       "flower": "#f6f4ee",
       "bloom": "big"
     },
-    "source": "Check against: RHS – lily; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – lilies (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5348,8 +5370,9 @@
       "flower": "#5a3ab0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – woodland sage; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – woodland sage (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5424,8 +5447,9 @@
       "flower": "#8a8ae0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – catmint; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – catmint (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5497,8 +5521,9 @@
       "flower": "#c8305a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – penstemon; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – penstemons (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5807,8 +5832,9 @@
       "flower": "#e8e0f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – hosta; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – hostas (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5879,8 +5905,9 @@
       "flower": "#e080a0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – ice plant; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – ice plant (Hylotelephium) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6181,8 +6208,9 @@
       "flower": "#6a4ab0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – columbines; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – aquilegias (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7758,8 +7786,9 @@
       "flower": "#f8f0a0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – primrose; seed packet",
-    "verified": false,
+    "source": "RHS – primroses (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {

@@ -421,41 +421,6 @@
 }
 
 /* ---------- Plan on a phone ---------- */
-.phone-tray {
-  display: flex;
-  gap: 0.4rem;
-  padding: 0.5rem var(--gutter);
-  overflow-x: auto;
-  background: var(--chrome);
-  border-top: 1px solid var(--border);
-  scrollbar-width: none;
-}
-.phone-tray .tool {
-  flex: none;
-  min-height: 40px;
-}
-.draw-bar {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: 0.6rem var(--gutter) 0.75rem;
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-}
-.draw-hint {
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-.draw-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-.draw-buttons .btn {
-  flex: 1 1 auto;
-  min-height: 46px;
-  padding: 0.4rem 0.7rem;
-}
 .phone-sheet {
   display: flex;
   flex-direction: column;
@@ -512,12 +477,6 @@
 @media (max-width: 700px) {
   .plan .toolbar-actions {
     gap: 0.25rem;
-  }
-  .plan-hint {
-    bottom: 50px;
-    right: 8px;
-    left: 8px;
-    max-width: none;
   }
   .plan-empty {
     top: 45%;
@@ -722,12 +681,6 @@
 .notes-page .note {
   background: var(--surface);
   border: 1px solid var(--border);
-}
-.plant-bar-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
 }
 .choice-small .choice-option span {
   min-height: 36px;
@@ -978,9 +931,6 @@
   .sun-bar {
     padding: 0.5rem var(--gutter);
     gap: 0.35rem;
-  }
-  .sun-date {
-    flex: 1;
   }
   .sun-note {
     display: none;

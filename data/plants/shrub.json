@@ -71,8 +71,9 @@
       "flower": "#8a5ac0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – butterfly bush; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – butterfly bush (Buddleja) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -139,8 +140,9 @@
       "flower": "#8aa0e0",
       "bloom": "big"
     },
-    "source": "Check against: RHS – hydrangea; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – hydrangeas (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -223,8 +225,9 @@
       "flower": "#c8204a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – hardy fuchsia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – hardy fuchsias (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -302,8 +305,9 @@
       "flower": "#a080e0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – hebe; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – hebes (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -386,8 +390,9 @@
       "flower": "#e84a6a",
       "bloom": "big"
     },
-    "source": "Check against: RHS – camellia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – camellias (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -550,8 +555,9 @@
       "flower": "#f2c81c",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – forsythia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – forsythia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -623,8 +629,9 @@
       "flower": "#f8f6f0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – mock orange; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – mock orange (Philadelphus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -651,7 +658,8 @@
       11
     ],
     "flowerMonths": [
-      5
+      5,
+      6
     ],
     "lookOutFor": [
       "Scented. Deadhead, and take out a few old stems after flowering."
@@ -695,8 +703,9 @@
       "flower": "#a080d0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – lilac; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – lilacs (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -992,8 +1001,9 @@
       "flower": "#f8f6f0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – mexican orange blossom; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – Mexican orange blossom (Choisya) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1376,8 +1386,9 @@
       "flower": "#4a5ad8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – californian lilac; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – Californian lilac (Ceanothus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1451,8 +1462,9 @@
       "leaf": "round",
       "foliage": "#3f6a3a"
     },
-    "source": "Check against: RHS – box; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – box (Buxus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1531,8 +1543,9 @@
         "colour": "#e05a1a"
       }
     },
-    "source": "Check against: RHS – firethorn; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – firethorn (Pyracantha) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1990,8 +2003,9 @@
       "flower": "#8a4ab0",
       "bloom": "big"
     },
-    "source": "Check against: RHS – clematis; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – clematis (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2080,8 +2094,9 @@
       "flower": "#f2d0a0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – honeysuckle; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – honeysuckle (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2152,8 +2167,9 @@
       "flower": "#a080d8",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – wisteria; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – wisteria (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2180,6 +2196,7 @@
       11
     ],
     "flowerMonths": [
+      6,
       7,
       8
     ],
@@ -2229,8 +2246,9 @@
       "flower": "#f8f6f0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – star jasmine; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – star jasmine (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2472,8 +2490,9 @@
       "flower": "#e85a7a",
       "bloom": "big"
     },
-    "source": "Check against: RHS – climbing roses; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – climbing roses (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3987,8 +4006,9 @@
       "leaf": "lobed",
       "foliage": "#a03a2a"
     },
-    "source": "Check against: RHS – japanese maple; nursery label",
-    "verified": false,
+    "source": "RHS – Japanese maples (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {

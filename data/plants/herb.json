@@ -816,8 +816,9 @@
       "flower": "#8a7ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – sage; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – sage (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -846,7 +847,8 @@
           4,
           5,
           6,
-          7
+          7,
+          8
         ],
         "depthMm": 10,
         "notes": "Sow where it is to grow: it dislikes being moved."
@@ -915,8 +917,9 @@
       "flower": "#e8d040",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – dill; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – dill (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1010,8 +1013,9 @@
       "flower": "#d8a0d0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – oregano and marjoram; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – oregano and marjoram (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1036,6 +1040,7 @@
       {
         "method": "direct",
         "months": [
+          3,
           4,
           5
         ],
@@ -1103,8 +1108,9 @@
       "flower": "#e8d040",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – herb fennel; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – herb fennel (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1190,8 +1196,9 @@
       "flower": "#f4f1e6",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – lemon balm; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – lemon balm (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1281,8 +1288,9 @@
       "leaf": "broad",
       "foliage": "#3f6a3a"
     },
-    "source": "Check against: RHS – bay; nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – bay (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1308,10 +1316,12 @@
     ],
     "cropping": {
       "harvestMonths": [
+        5,
         6,
         7,
         8,
-        9
+        9,
+        10
       ]
     },
     "lookOutFor": [
@@ -1344,8 +1354,9 @@
       "leaf": "needle",
       "foliage": "#6a9a5a"
     },
-    "source": "Check against: RHS – tarragon; herb nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – French tarragon (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1370,7 +1381,8 @@
         "months": [
           3,
           4,
-          5
+          5,
+          6
         ],
         "depthMm": 10
       }
@@ -1431,8 +1443,9 @@
       "leaf": "strap",
       "foliage": "#5f8a3a"
     },
-    "source": "Check against: RHS – sorrel; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – sorrel (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1944,8 +1957,9 @@
       "flower": "#4a6ad8",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – borage; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – borage (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2022,8 +2036,9 @@
       "flower": "#f6f4ee",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – German chamomile; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – German chamomile (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {

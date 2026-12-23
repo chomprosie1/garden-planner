@@ -77,136 +77,9 @@
 }
 
 /* Lenses: rings in the chips and the legend, each with its own colour and dash. */
-.lens-bar {
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  scrollbar-width: none;
-  min-width: 0;
-}
-.lens-ring-flower {
-  color: #b8357a;
-}
-.lens-ring-harvest {
-  color: #b85c10;
-}
-.lens-ring-water {
-  color: #1f64ad;
-}
-:root[data-mode='dark'] .lens-ring-flower {
-  color: #f28cc4;
-}
-:root[data-mode='dark'] .lens-ring-harvest {
-  color: #f5a54a;
-}
-:root[data-mode='dark'] .lens-ring-water {
-  color: #79b4f2;
-}
-.chip[aria-checked='true'] .lens-ring,
-.chip[aria-pressed='true'] .lens-ring {
-  color: currentColor;
-}
-.lens-legend-wrap {
-  position: absolute;
-  left: 12px;
-  top: 12px;
-  right: 72px;
-  z-index: 1;
-  pointer-events: none;
-}
-.lens-legend {
-  display: inline-flex;
-  align-items: flex-start;
-  gap: 0.45rem;
-  margin: 0;
-  max-width: 30rem;
-  padding: 0.4rem 0.7rem;
-  border-radius: var(--radius);
-  background: color-mix(in srgb, var(--surface) 92%, transparent);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
-  font-size: 0.82rem;
-}
-.lens-legend svg {
-  flex: none;
-  margin-top: 0.15rem;
-}
 
 /* Jobs and gaps on the beds. */
-.plan-chips {
-  position: absolute;
-  z-index: 1;
-  display: flex;
-  flex-wrap: wrap-reverse;
-  justify-content: center;
-  gap: 0.2rem;
-  width: max-content;
-  transform: translate(-50%, calc(-100% - 4px));
-  pointer-events: none;
-}
-.plan-chip {
-  pointer-events: auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  min-height: var(--tap);
-  padding: 0.1rem 0.6rem;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--text);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
-  font: inherit;
-  font-size: 0.75rem;
-  font-weight: 600;
-  white-space: nowrap;
-  cursor: pointer;
-}
-button.plan-chip:hover {
-  border-color: var(--accent);
-}
 /* At whole-garden zoom: one count on the bed's corner, instead of its chips. */
-.plan-chips:not(.plan-chips-small) > .plan-chips-n,
-.plan-chips-small > :not(.plan-chips-n) {
-  display: none;
-}
-.plan-chips-small {
-  transform: translate(-60%, -40%);
-}
-.plan-chips-n {
-  min-height: 22px;
-  min-width: 22px;
-  justify-content: center;
-  padding: 0 0.4rem;
-  font-weight: 700;
-  font-size: 0.78rem;
-  cursor: default;
-}
-.plan-chip-box {
-  width: 11px;
-  height: 11px;
-  border-radius: 3px;
-  border: 1.5px solid currentColor;
-  opacity: 0.7;
-}
-.plan-chip-later {
-  cursor: default;
-  opacity: 0.85;
-  border-style: dashed;
-}
-.plan-gap {
-  display: inline-block;
-  white-space: normal;
-  text-align: center;
-  line-height: 1.35;
-  padding: 0.2rem 0.6rem;
-  cursor: default;
-  border-color: var(--accent);
-  border-style: dashed;
-}
-.plan-gap .link-btn {
-  font-weight: 700;
-  padding: 0.2rem 0;
-}
 
 /* Sharing a picture or a timelapse. */
 .share-dialog {
@@ -669,44 +542,9 @@ button.plan-chip:hover {
 
 /* ---------- First-visit tips on the plan ---------- */
 /* In the corner, clear of the middle of the plan. Over it, not in the page: a tip that moved the plan would move it under the finger. */
-.plan-tips {
-  position: absolute;
-  bottom: 12px;
-  left: 12px;
-  z-index: 25;
-  width: min(20rem, calc(100% - 24px));
-  max-height: calc(100% - 24px);
-  overflow-y: auto;
-  padding: 0.8rem 0.9rem;
-  border-radius: var(--radius-card);
-  border: 1px solid var(--accent);
-  background: var(--surface);
-  color: var(--text);
-  box-shadow: 0 10px 30px rgb(0 0 0 / 0.2);
-}
-.plan-tips p {
-  margin: 0.2rem 0;
-}
-.plan-tips-title {
-  font-weight: 700;
-  font-size: 1.05rem;
-}
-.tip-target {
-  outline: 3px solid var(--accent);
-  outline-offset: 2px;
-  animation: tip-pulse 1.6s ease-in-out infinite;
-}
-.plan-stage .sheet.tip-target {
-  outline-offset: -3px;
-}
 @keyframes tip-pulse {
   50% {
     outline-color: transparent;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .tip-target {
-    animation: none;
   }
 }
 

@@ -77,22 +77,6 @@
   border-radius: 1rem;
   line-height: 1.3;
 }
-.plan-ask {
-  position: absolute;
-  left: 50%;
-  top: 1rem;
-  transform: translateX(-50%);
-  z-index: 12;
-  width: max-content;
-  max-width: calc(100% - 2rem);
-  padding: 0.75rem 1rem;
-  border-radius: var(--radius);
-  background: var(--bg);
-  box-shadow: var(--shadow);
-}
-.plan-ask p {
-  margin: 0 0 0.5rem;
-}
 .beds-checks summary {
   cursor: pointer;
 }
@@ -532,21 +516,6 @@
   align-items: center;
 }
 /* A list of what's on the plan: there for whoever needs it, and out of the way until then. */
-.plan-list-skip {
-  position: absolute;
-  left: 8px;
-  top: 8px;
-  z-index: 6;
-}
-.plan-list-skip:not(:focus) {
-  clip-path: inset(50%);
-  width: 1px;
-  height: 1px;
-  min-height: 0;
-  padding: 0;
-  overflow: hidden;
-  white-space: nowrap;
-}
 .plan-list-beds {
   list-style: none;
   margin: 0;

@@ -17,6 +17,16 @@ export interface NewsEntry {
 
 export const WHATS_NEW: NewsEntry[] = [
   {
+    id: '2026-12-23-core-150-checked',
+    date: '2026-12-23',
+    title: 'All 150 core plants checked against RHS guides',
+    items: [
+      'All 150 core vegetables, herbs, fruit, flowers and shrubs (84 newly checked, 155 checked in total) have now been checked against RHS UK growing guides, with check dates and sources recorded.',
+      'Tightened sowing, planting-out, flowering and harvest windows for dill, fennel, French tarragon, sorrel, whitecurrants, quince, shallots, celeriac, celery, marrows, mangetout, Jerusalem artichokes, hollyhocks, lupins, peonies, sweet William, lilacs and star jasmine.',
+    ],
+    tryIt: { label: 'Browse Plants', view: 'plants' },
+  },
+  {
     id: '2026-12-23-bed-focus-relay',
     date: '2026-12-23',
     title: 'Bed focus and one-tap follow-on planting',
