@@ -3411,6 +3411,19 @@ Agreed direction while single-user (we can break legacy planner UX to make it ge
   5. `0.62.1` — Split `src/styles.css` into modular `src/styles/*.css` and harden mobile/desktop Playwright E2E coverage. *(Built 23 Dec 2026 — see below.)*
 - *(Releases 59 Listening and 60 Paying remain paused until live providers are chosen.)*
 
+### Release 0.63.0 — Full plant library RHS-verified (521 / 521, as built)
+Built 23 Dec 2026. No schema change.
+
+- **100% of library verified against RHS UK guides (`data/plants/*.json`):** verified all **366** remaining non-core plants (`lastChecked: "2026-12-23"`), bringing the entire plant library to **521 / 521 verified** (`0` remaining): `flower.json` **127/127** (+80), `vegetable.json` **132/132** (+80), `shrub.json` **83/83** (+63), `herb.json` **79/79** (+62), `fruit.json` **79/79** (+60), `weed.json` **21/21** (+21).
+- **Notable RHS factual updates:**
+  - *Weeds (`weed.json`):* corrected `horsetail` to non-flowering (`lifePath.flowering: false`); updated flowering months on `dandelion`, `couch-grass`, `creeping-buttercup`, `bramble`, `hairy-bittercress`, `white-clover`, `herb-robert`; added toxicity/compost/nesting-bird cautions.
+  - *Shrubs (`shrub.json`):* corrected `skimmia` soil (does not strictly require ericaceous soil), `magnolia` soil, `virginia-creeper` Schedule 9 invasive warning, `hop` dog toxicity, hardiness refinements on `daphne`, `abelia`, `escallonia`, `cistus`, `common-jasmine`, `chilean-potato-vine`, plus flowering months and evergreen/toxicity notes.
+  - *Fruit (`fruit.json`):* updated acid/alkaline soils (`apricot`, `hardy-kiwi`, `walnut`, `sweet-chestnut`, `pawpaw`), hardiness (`cape-gooseberry`, `persimmon`, `pomegranate` → `protect`), `passion-fruit` heated glass note, flowering/harvest windows, and edibility/toxicity caveats (`rowan`, `elderberry`, `cape-gooseberry`, `ground-cherry`, `olive`, `japanese-quince`).
+  - *Flowers (`flower.json`):* updated `persicaria` accepted Latin name to `Bistorta amplexicaulis`, `thalictrum` flowering months, `sweet-alyssum` & `cerinthe` to half-hardy annual, overwintering notes (`crocosmia`, `agapanthus`, `nerine`, `begonia`), and toxicity/sap warnings (`ammi`, `nicotiana`, `snakes-head-fritillary`, `bleeding-heart`, `solomons-seal`, `anemone-blanda`, `scilla`).
+  - *Vegetables (`vegetable.json`):* updated `watercress` to hardy perennial, `cucamelon` indoor sow, `elephant-garlic`, `chinese-cabbage`, `agretti`, `samphire`, `oca` & `mashua` hardiness + certified-tuber biosecurity notes, `edamame` cooking warning, `ulluco`, and `strawberry-spinach`.
+  - *Herbs (`herb.json`):* updated light/hardiness (`lovage`, `summer-savory`, `vietnamese-coriander`, `rock-samphire`, `alexanders`, `pineapple-sage`, `pot-marjoram` → `protect`), `hyssop` / `cutting-celery` light-germination notes, `saffron` planting & *Colchicum* confusion warning, and skin/toxicity caveats (`water-mint`, `angelica`, `feverfew`, `tansy`, `comfrey`, `sweet-woodruff`, `clary-sage`, `santolina`, `elecampane`, `wormwood`, `southernwood`).
+- **Test updates:** updated `tests/trim.test.ts` unchecked-plant folding tests to pass synthetic `verified: false` copies of `oca` and `yacon` (since all 521 real library entries are now verified and `all.more` is `0`), and updated `tests/on-track.test.ts` so `dandelion` (which now flowers March–October per RHS) checks pre-seed removal in September (`9`) while `couch-grass` verifies both spring (`4`) and autumn (`9`) root-digging windows.
+
 ### Release 0.62.2 — Dead legacy CSS trim & all Core 150 plants RHS-verified (as built)
 Built 23 Dec 2026. No schema change.
 

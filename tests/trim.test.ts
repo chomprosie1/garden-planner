@@ -41,30 +41,31 @@ describe('the core 150', () => {
     const variety = library.find((p) => p.varietyOf === 'tomato')!;
     expect(isCore(plantOf('tomato'))).toBe(true);
     expect(isCore(variety)).toBe(true);
-    expect(isCore(plantOf('oca'))).toBe(false);
+    expect(isCore({ ...plantOf('oca'), verified: false })).toBe(false);
     expect(isCore({ ...plantOf('oca'), verified: true })).toBe(true);
     expect(isCore({ ...plantOf('oca'), id: 'user-1', userAdded: true })).toBe(true);
     expect(isCore(library.find((p) => p.category === 'weed')!)).toBe(true);
   });
 
-  it('splits a list in two, each in its order, with most plants waiting under More plants', () => {
-    const list = [plantOf('oca'), plantOf('tomato'), plantOf('yacon'), plantOf('carrot')];
+  it('splits a list in two, each in its order, with unchecked non-core plants waiting under More plants', () => {
+    const list = [{ ...plantOf('oca'), verified: false }, plantOf('tomato'), { ...plantOf('yacon'), verified: false }, plantOf('carrot')];
     const { core, more } = splitCore(list);
     expect(core.map((p) => p.id)).toEqual(['tomato', 'carrot']);
     expect(more.map((p) => p.id)).toEqual(['oca', 'yacon']);
     const all = splitCore(species.filter((p) => p.category !== 'weed'));
-    expect(all.core.length).toBeGreaterThanOrEqual(150);
-    expect(all.more.length).toBeGreaterThan(300);
+    expect(all.core.length).toBe(species.filter((p) => p.category !== 'weed').length);
+    expect(all.more.length).toBe(0);
   });
 
   it('puts the sowing list’s plants still being checked in a group of their own, unless you search', () => {
+    const withDraft = library.map((p) => (p.id === 'oca' ? { ...p, verified: false } : p));
     const o = { month: 3, kind: 'all' as const, query: '', weeds: false, tin: new Set<string>() };
-    const list = sowList(library, o);
+    const list = sowList(withDraft, o);
     const grouped = [...list.now, ...list.later, ...list.other];
     expect(grouped.every(isCore)).toBe(true);
-    expect(list.more.length).toBeGreaterThan(0);
+    expect(list.more.map((p) => p.id)).toContain('oca');
     expect(list.more.some(isCore)).toBe(false);
-    const searched = sowList(library, { ...o, query: 'oca' });
+    const searched = sowList(withDraft, { ...o, query: 'oca' });
     expect(searched.more).toEqual([]);
     expect([...searched.now, ...searched.later, ...searched.other].map((p) => p.id)).toContain('oca');
   });

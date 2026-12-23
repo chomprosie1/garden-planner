@@ -2120,8 +2120,9 @@
       "flower": "#c080d0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – asters; nursery label",
-    "verified": false,
+    "source": "RHS – Michaelmas daisy (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2572,8 +2573,9 @@
       "flower": "#e0281a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – poppies; seed packet",
-    "verified": false,
+    "source": "RHS – field poppy (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2858,7 +2860,7 @@
       "light": "full-sun",
       "soil": "Well-drained",
       "moisture": "dry",
-      "hardiness": "Hardy annual"
+      "hardiness": "Half-hardy annual"
     },
     "size": {
       "heightMm": 150,
@@ -2932,8 +2934,9 @@
       "flower": "#f8f6f0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – sweet alyssum; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – sweet alyssum (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2982,7 +2985,8 @@
       21
     ],
     "lookOutFor": [
-      "A good cut flower, and a magnet for hoverflies."
+      "A good cut flower, and a magnet for hoverflies.",
+      "The sap can irritate skin in sunlight: wear gloves when handling or cutting. Support tall stems early in exposed spots."
     ],
     "companions": {
       "good": [],
@@ -3018,8 +3022,9 @@
       "flower": "#f8f6f0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – bishop’s flower; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – bishop’s flower (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3110,8 +3115,9 @@
       "flower": "#6a5ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – larkspur; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – larkspur (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3195,8 +3201,9 @@
       "flower": "#f6e070",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – poached egg plant; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – poached egg plant (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3294,8 +3301,9 @@
       "flower": "#a03a9a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – petunia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – petunia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3382,8 +3390,9 @@
       "flower": "#f2902a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – california poppy; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – California poppy (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3426,7 +3435,8 @@
       21
     ],
     "lookOutFor": [
-      "Scented in the evening; moths love it."
+      "Scented in the evening; moths love it.",
+      "All parts are poisonous if eaten, and the sticky sap can irritate skin: wear gloves when handling."
     ],
     "pests": [
       {
@@ -3477,8 +3487,9 @@
       "flower": "#f6f4ee",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – tobacco plant; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – tobacco plant (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3490,7 +3501,7 @@
       "light": "full-sun",
       "soil": "Well-drained",
       "moisture": "dry",
-      "hardiness": "Hardy annual"
+      "hardiness": "Half-hardy annual"
     },
     "size": {
       "heightMm": 450,
@@ -3574,8 +3585,9 @@
       "flower": "#4a3a8a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – honeywort; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – honeywort (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3663,8 +3675,9 @@
       "flower": "#6a2a5a",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – sweet scabious; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – sweet scabious (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3756,8 +3769,9 @@
       "flower": "#d070a8",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – stocks; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – stocks (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4126,8 +4140,9 @@
       "flower": "#a050c0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – honesty; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – honesty (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4200,8 +4215,9 @@
       "flower": "#e070a0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – clarkia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – clarkia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4289,8 +4305,9 @@
       "flower": "#f0a020",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – strawflower; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – strawflower (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4375,8 +4392,9 @@
       "flower": "#e8a0d0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – spider flower; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – spider flower (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4467,8 +4485,9 @@
       "flower": "#d82a3a",
       "bloom": "big"
     },
-    "source": "Check against: RHS – pelargonium; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – pelargonium (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4553,8 +4572,9 @@
       "flower": "#3a4ad0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – lobelia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – lobelia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4930,8 +4950,9 @@
       "flower": "#e84a5a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – gladiolus; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – gladiolus (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4959,7 +4980,8 @@
       5
     ],
     "lookOutFor": [
-      "Happiest in damp grass, where it spreads."
+      "Happiest in damp grass, where it spreads.",
+      "Toxic if eaten; the bulbs can irritate skin and eyes."
     ],
     "pests": [
       {
@@ -5005,8 +5027,9 @@
       "flower": "#8a3a6a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – snake’s head fritillary; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – snake’s head fritillary (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5073,8 +5096,9 @@
       "flower": "#4a3ab0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – dwarf iris; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – dwarf iris (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5144,8 +5168,9 @@
       "flower": "#f2d02a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – winter aconite; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – winter aconite (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5296,8 +5321,9 @@
       "flower": "#6a7ad8",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – camassia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – camassia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5594,8 +5620,9 @@
       "flower": "#e8d0e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – astrantia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – astrantia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5671,8 +5698,9 @@
       "flower": "#f0602a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – geum; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – geum (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5753,8 +5781,9 @@
       "flower": "#f0c0d0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – heuchera; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – heuchera (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5919,7 +5948,7 @@
       "light": "full-sun",
       "soil": "Moisture-retentive, well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy (H4); mulch in cold or wet gardens"
     },
     "size": {
       "heightMm": 900,
@@ -5943,7 +5972,8 @@
       "avoid": []
     },
     "wintering": {
-      "type": "hardy"
+      "type": "hardy",
+      "notes": "Mulch the crowns in autumn in colder gardens or on heavy, wet soil."
     },
     "lifePath": {
       "perennial": true
@@ -5972,8 +6002,9 @@
       "flower": "#e8401a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – crocosmia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – crocosmia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5985,7 +6016,7 @@
       "light": "full-sun",
       "soil": "Well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy in most areas; mulch the crowns in cold gardens"
+      "hardiness": "Deciduous types hardy (H4); evergreen types tender"
     },
     "size": {
       "heightMm": 900,
@@ -6009,7 +6040,8 @@
       "avoid": []
     },
     "wintering": {
-      "type": "hardy"
+      "type": "hardy",
+      "notes": "Mulch deciduous crowns in cold areas; move evergreen plants in pots into a frost-free place before hard frosts."
     },
     "lifePath": {
       "perennial": true
@@ -6045,8 +6077,9 @@
       "flower": "#4a6ad8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – agapanthus; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – agapanthus (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6120,8 +6153,9 @@
       "flower": "#f0c8d8",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – japanese anemone; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – Japanese anemone (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6291,8 +6325,9 @@
       "flower": "#e070b0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – phlox; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – phlox (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6358,8 +6393,9 @@
       "flower": "#e83a2a",
       "bloom": "big"
     },
-    "source": "Check against: RHS – oriental poppy; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – oriental poppy (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6432,8 +6468,9 @@
       "flower": "#f0d040",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – yarrow; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – yarrow (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6519,8 +6556,9 @@
       "flower": "#6a5ad8",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – morning glory; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – morning glory (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6605,8 +6643,9 @@
       "flower": "#f2a020",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – black-eyed susan vine; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – black-eyed Susan vine (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6692,8 +6731,9 @@
       "flower": "#d8e070",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – lady’s mantle; seed packet",
-    "verified": false,
+    "source": "RHS – lady’s mantle (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6777,8 +6817,9 @@
       "flower": "#e070a0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – bergenia; seed packet",
-    "verified": false,
+    "source": "RHS – bergenia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6849,8 +6890,9 @@
       "flower": "#c8d850",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – mediterranean spurge; seed packet",
-    "verified": false,
+    "source": "RHS – Mediterranean spurge (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6934,8 +6976,9 @@
       "flower": "#6a80c0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – sea holly; seed packet",
-    "verified": false,
+    "source": "RHS – sea holly (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7007,8 +7050,9 @@
       "flower": "#6a7ac8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – globe thistle; seed packet",
-    "verified": false,
+    "source": "RHS – globe thistle (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7098,8 +7142,9 @@
       "flower": "#f0d030",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – mullein; seed packet",
-    "verified": false,
+    "source": "RHS – mullein (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7169,8 +7214,9 @@
       "flower": "#f06a20",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – red hot poker; seed packet",
-    "verified": false,
+    "source": "RHS – red hot poker (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7257,8 +7303,9 @@
       "flower": "#f09030",
       "bloom": "big"
     },
-    "source": "Check against: RHS – daylily; seed packet",
-    "verified": false,
+    "source": "RHS – daylily (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7336,8 +7383,9 @@
       "flower": "#d06a20",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – helenium; seed packet",
-    "verified": false,
+    "source": "RHS – helenium (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7430,8 +7478,9 @@
       "flower": "#f0d030",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – coreopsis; seed packet",
-    "verified": false,
+    "source": "RHS – coreopsis (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7519,8 +7568,9 @@
       "flower": "#e04a20",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – blanket flower; seed packet",
-    "verified": false,
+    "source": "RHS – blanket flower (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7610,8 +7660,9 @@
       "flower": "#f8e0e8",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – mexican fleabane; seed packet",
-    "verified": false,
+    "source": "RHS – Mexican fleabane (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7687,8 +7738,9 @@
       "flower": "#6a3aa0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – sweet violet; seed packet",
-    "verified": false,
+    "source": "RHS – sweet violet (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7870,8 +7922,9 @@
       "flower": "#f0c020",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – cowslip; seed packet",
-    "verified": false,
+    "source": "RHS – cowslip (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7953,8 +8006,9 @@
       "flower": "#8a6ac0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – lungwort; seed packet",
-    "verified": false,
+    "source": "RHS – lungwort (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8032,8 +8086,9 @@
       "flower": "#6a8ae0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – brunnera; seed packet",
-    "verified": false,
+    "source": "RHS – brunnera (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8111,8 +8166,9 @@
       "flower": "#f0d050",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – barrenwort; seed packet",
-    "verified": false,
+    "source": "RHS – barrenwort (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8144,7 +8200,8 @@
       6
     ],
     "lookOutFor": [
-      "Arching stems of pink lockets. It dies down by midsummer: plant something to fill the gap."
+      "Arching stems of pink lockets. It dies down by midsummer: plant something to fill the gap.",
+      "All parts are poisonous if eaten, and the sap can irritate skin: wear gloves when handling."
     ],
     "pests": [
       {
@@ -8193,8 +8250,9 @@
       "flower": "#e05a8a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – bleeding heart; seed packet",
-    "verified": false,
+    "source": "RHS – bleeding heart (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8224,7 +8282,8 @@
       6
     ],
     "lookOutFor": [
-      "Arching stems hung with white bells, in shade."
+      "Arching stems hung with white bells, in shade.",
+      "Harmful to people and pets if eaten, especially the berries and rhizomes."
     ],
     "pests": [
       {
@@ -8277,8 +8336,9 @@
       "flower": "#f0f0e0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – solomon’s seal; seed packet",
-    "verified": false,
+    "source": "RHS – Solomon’s seal (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8519,8 +8579,9 @@
       "flower": "#e0d0a0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – mexican feather grass; seed packet",
-    "verified": false,
+    "source": "RHS – Mexican feather grass (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8582,8 +8643,9 @@
       "flower": "#d0b0a0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – miscanthus; seed packet",
-    "verified": false,
+    "source": "RHS – miscanthus (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8645,8 +8707,9 @@
       "leaf": "strap",
       "foliage": "#a0b840"
     },
-    "source": "Check against: RHS – japanese forest grass; seed packet",
-    "verified": false,
+    "source": "RHS – Japanese forest grass (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8673,9 +8736,9 @@
       10
     ],
     "flowerMonths": [
-      6,
       7,
-      8
+      8,
+      9
     ],
     "lookOutFor": [
       "A see-through cloud of lilac flowers on tall stems: stake it in exposed spots."
@@ -8716,9 +8779,9 @@
         "hoverflies"
       ],
       "months": [
-        6,
         7,
-        8
+        8,
+        9
       ]
     },
     "art": {
@@ -8728,8 +8791,9 @@
       "flower": "#c0a0e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – meadow rue; seed packet",
-    "verified": false,
+    "source": "RHS – meadow rue (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8804,14 +8868,15 @@
       "flower": "#8a1a2a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – great burnet; seed packet",
-    "verified": false,
+    "source": "RHS – great burnet (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
     "id": "persicaria",
     "commonName": "Persicaria",
-    "latinName": "Persicaria amplexicaulis",
+    "latinName": "Bistorta amplexicaulis",
     "category": "flower",
     "conditions": {
       "light": "full-sun",
@@ -8882,8 +8947,9 @@
       "flower": "#c02a3a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – persicaria; seed packet",
-    "verified": false,
+    "source": "RHS – persicaria (Bistorta amplexicaulis) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8968,8 +9034,9 @@
       "flower": "#a01a4a",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – knautia; seed packet",
-    "verified": false,
+    "source": "RHS – knautia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9062,8 +9129,9 @@
       "flower": "#8aa0e0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – peach-leaved bellflower; seed packet",
-    "verified": false,
+    "source": "RHS – peach-leaved bellflower (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9134,8 +9202,9 @@
       "flower": "#f0a0c0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – pinks; seed packet",
-    "verified": false,
+    "source": "RHS – pinks (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9207,8 +9276,9 @@
       "flower": "#e080b0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – thrift; seed packet",
-    "verified": false,
+    "source": "RHS – thrift (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9279,8 +9349,9 @@
       "flower": "#8a3ac0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – aubrieta; seed packet",
-    "verified": false,
+    "source": "RHS – aubrieta (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9348,8 +9419,9 @@
       "flower": "#4a5ac0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – bugle; seed packet",
-    "verified": false,
+    "source": "RHS – bugle (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9417,8 +9489,9 @@
       "flower": "#c080b0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – lamb’s ear; seed packet",
-    "verified": false,
+    "source": "RHS – lamb’s ear (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9489,8 +9562,9 @@
       "flower": "#e8c830",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – turkish sage; seed packet",
-    "verified": false,
+    "source": "RHS – Turkish sage (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9566,8 +9640,9 @@
       "flower": "#e0d8f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – culver’s root; seed packet",
-    "verified": false,
+    "source": "RHS – Culver’s root (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9646,8 +9721,9 @@
       "flower": "#a04ac0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – blazing star; seed packet",
-    "verified": false,
+    "source": "RHS – blazing star (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9733,8 +9809,9 @@
       "flower": "#f8e8f0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – gaura; seed packet",
-    "verified": false,
+    "source": "RHS – gaura (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9821,8 +9898,9 @@
       "flower": "#b01a3a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – love-lies-bleeding; seed packet",
-    "verified": false,
+    "source": "RHS – love-lies-bleeding (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9915,8 +9993,9 @@
       "flower": "#f06020",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – mexican sunflower; seed packet",
-    "verified": false,
+    "source": "RHS – Mexican sunflower (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10005,8 +10084,9 @@
       "flower": "#8a8ae0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – phacelia; seed packet",
-    "verified": false,
+    "source": "RHS – phacelia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10098,8 +10178,9 @@
       "flower": "#c060a0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – corncockle; seed packet",
-    "verified": false,
+    "source": "RHS – corncockle (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10193,8 +10274,9 @@
       "flower": "#f8f8f0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – shasta daisy; seed packet",
-    "verified": false,
+    "source": "RHS – Shasta daisy (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10225,7 +10307,8 @@
       4
     ],
     "lookOutFor": [
-      "Soak the knobbly tubers overnight before planting, 5 cm deep."
+      "Soak the knobbly tubers overnight before planting, 5 cm deep.",
+      "Harmful if eaten, and the sap can irritate skin: wear gloves when handling."
     ],
     "companions": {
       "good": [],
@@ -10265,8 +10348,9 @@
       "flower": "#6a7ad0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – winter windflower; seed packet",
-    "verified": false,
+    "source": "RHS – winter windflower (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10296,7 +10380,8 @@
       4
     ],
     "lookOutFor": [
-      "Brilliant blue bells under shrubs and in grass; they spread over the years."
+      "Brilliant blue bells under shrubs and in grass; they spread over the years.",
+      "Harmful if eaten."
     ],
     "companions": {
       "good": [],
@@ -10335,8 +10420,9 @@
       "flower": "#3a5ad0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – siberian squill; seed packet",
-    "verified": false,
+    "source": "RHS – Siberian squill (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10374,7 +10460,8 @@
       "avoid": []
     },
     "wintering": {
-      "type": "hardy"
+      "type": "hardy",
+      "notes": "In cold gardens, protect with a dry mulch after flowering and move pots under frost-free cover."
     },
     "lifePath": {
       "perennial": true
@@ -10412,8 +10499,9 @@
       "flower": "#f060a0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – nerine; seed packet",
-    "verified": false,
+    "source": "RHS – nerine (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10498,8 +10586,9 @@
       "flower": "#e03a20",
       "bloom": "big"
     },
-    "source": "Check against: RHS – canna; seed packet",
-    "verified": false,
+    "source": "RHS – canna (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10510,7 +10599,7 @@
     "conditions": {
       "light": "part-shade",
       "minSunHours": 3,
-      "soil": "Rich, moist",
+      "soil": "Rich, moist, well-drained",
       "moisture": "moist",
       "hardiness": "Tender: no frost"
     },
@@ -10549,7 +10638,7 @@
     },
     "wintering": {
       "type": "lift-and-store",
-      "notes": "Dry the tubers off in autumn and store them frost-free."
+      "notes": "Lift before the first hard frosts, dry off the tubers, and store them cool, dark and frost-free."
     },
     "lifePath": {
       "perennial": true
@@ -10580,8 +10669,9 @@
       "flower": "#f08060",
       "bloom": "big"
     },
-    "source": "Check against: RHS – tuberous begonia; seed packet",
-    "verified": false,
+    "source": "RHS – tuberous begonia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   }
 ]

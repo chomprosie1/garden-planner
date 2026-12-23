@@ -482,8 +482,9 @@
       "flower": "#c070c0",
       "bloom": "big"
     },
-    "source": "Check against: RHS – rhododendron and azalea; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – rhododendron and azalea (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -787,8 +788,9 @@
       "flower": "#f6f0f0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – laurustinus; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – laurustinus (Viburnum tinus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -816,10 +818,11 @@
     ],
     "flowerMonths": [
       5,
-      6
+      6,
+      7
     ],
     "lookOutFor": [
-      "Grown for its red winter stems: cut a third of them to the base each March."
+      "Grown for its red winter stems: cut stems back hard in early spring (March) for the brightest colour, though hard pruning stops it flowering that year."
     ],
     "companions": {
       "good": [],
@@ -851,7 +854,8 @@
       ],
       "months": [
         5,
-        6
+        6,
+        7
       ]
     },
     "art": {
@@ -861,8 +865,9 @@
       "flower": "#f6f4ee",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – red-barked dogwood; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – red-barked dogwood (Cornus alba 'Sibirica') (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1013,7 +1018,7 @@
     "category": "shrub",
     "conditions": {
       "light": "shade",
-      "soil": "Acid, humus-rich",
+      "soil": "Acid to neutral, humus-rich",
       "moisture": "moist",
       "hardiness": "Hardy"
     },
@@ -1030,8 +1035,8 @@
       11
     ],
     "flowerMonths": [
-      3,
-      4
+      4,
+      5
     ],
     "lookOutFor": [
       "Plant a male near the females for red berries."
@@ -1062,7 +1067,7 @@
         }
       ],
       "avoid": [
-        "Lime, mushroom compost, wood ash and hard tap water: it needs acid soil. Water with rainwater."
+        "Very dry or shallow chalky soils, which can turn the leaves yellow."
       ]
     },
     "family": "Rutaceae",
@@ -1072,8 +1077,8 @@
         "bees"
       ],
       "months": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "art": {
@@ -1083,8 +1088,9 @@
       "flower": "#f0d0d8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – skimmia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – skimmia (Skimmia japonica) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1114,7 +1120,8 @@
       11,
       12,
       1,
-      2
+      2,
+      3
     ],
     "lookOutFor": [
       "Scented yellow winter flowers for early bees; prickly leaves."
@@ -1153,7 +1160,8 @@
         11,
         12,
         1,
-        2
+        2,
+        3
       ]
     },
     "art": {
@@ -1163,8 +1171,9 @@
       "flower": "#f2d02a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – mahonia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – mahonia (Mahonia × media) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1191,9 +1200,10 @@
       11
     ],
     "flowerMonths": [
-      6,
       7,
-      8
+      8,
+      9,
+      10
     ],
     "lookOutFor": [
       "Cut back hard in spring for the best leaf colour."
@@ -1227,9 +1237,10 @@
         "hoverflies"
       ],
       "months": [
-        6,
         7,
-        8
+        8,
+        9,
+        10
       ]
     },
     "art": {
@@ -1239,8 +1250,9 @@
       "flower": "#e080a8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – spiraea; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – spiraea (Spiraea japonica) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1312,8 +1324,9 @@
       "flower": "#e070a0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – weigela; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – weigela (Weigela florida) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1571,8 +1584,14 @@
       10,
       11
     ],
+    "flowerMonths": [
+      4,
+      5,
+      6
+    ],
     "lookOutFor": [
-      "Bright red new leaves; trim in spring and summer for more of them."
+      "Bright red new leaves; trim in spring and summer for more of them, though frequent trimming reduces the white spring flowers.",
+      "Evergreen; young shoots can be scorched by late spring frosts."
     ],
     "companions": {
       "good": [],
@@ -1600,15 +1619,24 @@
     },
     "family": "Rosaceae",
     "pollinators": {
-      "rating": "none"
+      "rating": "some",
+      "visitors": [
+        "bees"
+      ],
+      "months": [
+        4,
+        5,
+        6
+      ]
     },
     "art": {
       "form": "shrub",
       "leaf": "broad",
       "foliage": "#a82a2a"
     },
-    "source": "Check against: RHS – photinia; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – photinia (Photinia × fraseri 'Red Robin') (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1637,10 +1665,11 @@
     "flowerMonths": [
       12,
       1,
-      2
+      2,
+      3
     ],
     "lookOutFor": [
-      "Tiny white flowers with a big winter scent: plant it by a path or door."
+      "Evergreen; tiny white flowers with a big winter scent: plant it by a path or door."
     ],
     "companions": {
       "good": [],
@@ -1675,7 +1704,8 @@
       "months": [
         12,
         1,
-        2
+        2,
+        3
       ]
     },
     "art": {
@@ -1685,8 +1715,9 @@
       "flower": "#f6f4ee",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – christmas box; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – Christmas box (Sarcococca confusa) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1698,7 +1729,7 @@
       "light": "part-shade",
       "soil": "Humus-rich, well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy in milder areas"
     },
     "size": {
       "heightMm": 1200,
@@ -1713,12 +1744,14 @@
       11
     ],
     "flowerMonths": [
+      1,
       2,
       3,
       4
     ],
     "lookOutFor": [
-      "Strongly scented in late winter. Hates being moved. All parts are poisonous."
+      "Evergreen and strongly scented in late winter. Hates being moved; give it shelter from cold winds.",
+      "All parts are poisonous if eaten, and the sap can irritate skin and eyes."
     ],
     "companions": {
       "good": [],
@@ -1748,6 +1781,7 @@
         "bees"
       ],
       "months": [
+        1,
         2,
         3,
         4
@@ -1760,8 +1794,9 @@
       "flower": "#e8a0c0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – daphne; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – daphne (Daphne odora) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1789,7 +1824,8 @@
     ],
     "flowerMonths": [
       3,
-      4
+      4,
+      5
     ],
     "lookOutFor": [
       "Early food for bees. Prune after flowering."
@@ -1823,7 +1859,8 @@
       ],
       "months": [
         3,
-        4
+        4,
+        5
       ]
     },
     "art": {
@@ -1833,8 +1870,9 @@
       "flower": "#d84a6a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – flowering currant; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – flowering currant (Ribes sanguineum) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -1863,7 +1901,8 @@
     "flowerMonths": [
       7,
       8,
-      9
+      9,
+      10
     ],
     "lookOutFor": [
       "Trim in spring; tough, and flowers for weeks."
@@ -1901,7 +1940,8 @@
       "months": [
         7,
         8,
-        9
+        9,
+        10
       ]
     },
     "art": {
@@ -1911,8 +1951,9 @@
       "flower": "#f2c81c",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – st john’s wort; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – St John's wort (Hypericum 'Hidcote') (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2275,7 +2316,8 @@
       11
     ],
     "flowerMonths": [
-      6
+      6,
+      7
     ],
     "lookOutFor": [
       "Self-clinging and happy on a north wall; slow to start."
@@ -2309,7 +2351,8 @@
         "hoverflies"
       ],
       "months": [
-        6
+        6,
+        7
       ]
     },
     "art": {
@@ -2319,8 +2362,9 @@
       "flower": "#f6f4ee",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – climbing hydrangea; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – climbing hydrangea (Hydrangea anomala subsp. petiolaris) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2352,7 +2396,8 @@
       9
     ],
     "lookOutFor": [
-      "Vigorous; the orange fruit is edible but bland."
+      "Vigorous; the orange fruit is edible when ripe but bland.",
+      "Leaves and unripe fruit can cause stomach upset if eaten."
     ],
     "companions": {
       "good": [],
@@ -2387,8 +2432,9 @@
       "flower": "#8ac0e0",
       "bloom": "big"
     },
-    "source": "Check against: RHS – passion flower; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – passion flower (Passiflora caerulea) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2525,7 +2571,8 @@
     ],
     "lookOutFor": [
       "Late flowers feed insects in autumn, the berries feed birds in winter, and it shelters nesting birds.",
-      "Self-clinging: it doesn’t harm sound walls, but keep it out of gutters and roofs."
+      "Self-clinging: it doesn’t harm sound walls, but keep it out of gutters and roofs.",
+      "Evergreen. Harmful if eaten, and the sap can irritate skin: wear gloves to prune."
     ],
     "companions": {
       "good": [],
@@ -2562,8 +2609,9 @@
       "flower": "#c8d070",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – ivy; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – ivy (Hedera helix) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2576,7 +2624,7 @@
       "minSunHours": 5,
       "soil": "Well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy in milder areas"
     },
     "size": {
       "heightMm": 1500,
@@ -2599,7 +2647,8 @@
       10
     ],
     "lookOutFor": [
-      "Scented pale pink flowers from midsummer to autumn, when bees need them."
+      "Semi-evergreen, with scented pale pink flowers from midsummer to autumn, when bees need them.",
+      "Give it a warm, sheltered spot out of cold drying winds."
     ],
     "companions": {
       "good": [],
@@ -2646,8 +2695,9 @@
       "flower": "#f0d8e0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – abelia; nursery label",
-    "verified": false,
+    "source": "RHS – abelia (Abelia × grandiflora) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2660,7 +2710,7 @@
       "minSunHours": 5,
       "soil": "Well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy in milder areas"
     },
     "size": {
       "heightMm": 2000,
@@ -2683,7 +2733,8 @@
       9
     ],
     "lookOutFor": [
-      "A glossy hedge that shrugs off sea wind. Trim after flowering."
+      "A glossy evergreen hedge that shrugs off sea wind. Trim after flowering.",
+      "Can be damaged by cold inland winds: give it a sheltered spot away from hard frost."
     ],
     "companions": {
       "good": [],
@@ -2730,8 +2781,9 @@
       "flower": "#e05a7a",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – escallonia; nursery label",
-    "verified": false,
+    "source": "RHS – escallonia (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2808,8 +2860,9 @@
         "colour": "#d02a2a"
       }
     },
-    "source": "Check against: RHS – cotoneaster; nursery label",
-    "verified": false,
+    "source": "RHS – cotoneaster (Cotoneaster horizontalis) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2888,8 +2941,9 @@
         "colour": "#c02a2a"
       }
     },
-    "source": "Check against: RHS – barberry; nursery label",
-    "verified": false,
+    "source": "RHS – barberry (Berberis thunbergii) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -2923,7 +2977,8 @@
       6
     ],
     "lookOutFor": [
-      "Berries only on female plants, with a male somewhere near."
+      "Evergreen. Berries only on female plants, with a male somewhere near.",
+      "The berries are harmful if eaten by people and pets."
     ],
     "pests": [
       {
@@ -2978,8 +3033,9 @@
         "colour": "#d01a1a"
       }
     },
-    "source": "Check against: RHS – holly; nursery label",
-    "verified": false,
+    "source": "RHS – holly (Ilex aquifolium) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3009,8 +3065,8 @@
       4
     ],
     "lookOutFor": [
-      "The best formal hedge: slow at first, then clips crisply for centuries.",
-      "Every part but the red flesh is poisonous."
+      "The best formal evergreen hedge: slow at first, then clips crisply for centuries. Avoid waterlogged soil.",
+      "Every part except the red flesh around the seed is poisonous to people and animals; wear gloves to clip and clear up trimmings."
     ],
     "pests": [
       {
@@ -3052,8 +3108,9 @@
       "leaf": "needle",
       "foliage": "#1f3a25"
     },
-    "source": "Check against: RHS – yew; nursery label",
-    "verified": false,
+    "source": "RHS – yew (Taxus baccata) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3113,8 +3170,9 @@
       "leaf": "broad",
       "foliage": "#5a7a3a"
     },
-    "source": "Check against: RHS – beech hedge; nursery label",
-    "verified": false,
+    "source": "RHS – beech hedge (Fagus sylvatica) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3174,8 +3232,9 @@
       "leaf": "broad",
       "foliage": "#4a7a3a"
     },
-    "source": "Check against: RHS – hornbeam hedge; nursery label",
-    "verified": false,
+    "source": "RHS – hornbeam hedge (Carpinus betulus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3209,7 +3268,8 @@
       8
     ],
     "lookOutFor": [
-      "A quick, tough hedge. Clip twice a year; leave some to flower for the bees."
+      "A quick, tough hedge. Clip twice a year; leave some to flower for the bees.",
+      "Semi-evergreen to evergreen: it can drop leaves in hard winters. All parts are harmful if eaten."
     ],
     "companions": {
       "good": [],
@@ -3254,8 +3314,9 @@
       "flower": "#f8f8f0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – privet; nursery label",
-    "verified": false,
+    "source": "RHS – privet (Ligustrum ovalifolium) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3285,11 +3346,12 @@
       4
     ],
     "flowerMonths": [
-      4,
-      5
+      5,
+      6
     ],
     "lookOutFor": [
-      "A big, fast screen. Prune with secateurs rather than shears to avoid half-cut leaves."
+      "A big, fast evergreen screen. Prune with secateurs rather than shears to avoid half-cut leaves.",
+      "Foliage and seed kernels are harmful if eaten: wear gloves to prune."
     ],
     "companions": {
       "good": [],
@@ -3322,8 +3384,8 @@
         "bees"
       ],
       "months": [
-        4,
-        5
+        5,
+        6
       ]
     },
     "art": {
@@ -3333,8 +3395,9 @@
       "flower": "#f8f8f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – cherry laurel; nursery label",
-    "verified": false,
+    "source": "RHS – cherry laurel (Prunus laurocerasus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3367,7 +3430,8 @@
       6
     ],
     "lookOutFor": [
-      "Neater than cherry laurel, with red stems and scented flowers."
+      "Evergreen and neater than cherry laurel, with red stems and scented flowers.",
+      "Foliage and berries are harmful if eaten."
     ],
     "companions": {
       "good": [],
@@ -3410,8 +3474,9 @@
       "flower": "#f8f8f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – portuguese laurel; nursery label",
-    "verified": false,
+    "source": "RHS – Portuguese laurel (Prunus lusitanica) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3445,7 +3510,7 @@
       11
     ],
     "lookOutFor": [
-      "Silver-backed leaves and tiny, very scented autumn flowers. Good by the sea."
+      "Evergreen, with silver-backed leaves and tiny, very scented autumn flowers. Good by the sea."
     ],
     "companions": {
       "good": [],
@@ -3487,8 +3552,9 @@
       "flower": "#f0f0e0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – elaeagnus; nursery label",
-    "verified": false,
+    "source": "RHS – elaeagnus (Elaeagnus × ebbingei) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3566,7 +3632,7 @@
       "minSunHours": 7,
       "soil": "Free-draining, poor",
       "moisture": "dry",
-      "hardiness": "Hardy to about −10 °C"
+      "hardiness": "Hardy in milder areas"
     },
     "size": {
       "heightMm": 1000,
@@ -3579,12 +3645,11 @@
       9
     ],
     "flowerMonths": [
-      5,
       6,
       7
     ],
     "lookOutFor": [
-      "Papery flowers, each lasting a day, in hot dry spots. Don’t cut into old wood."
+      "Evergreen, with papery flowers lasting a day each in hot, dry, sheltered spots. Don’t cut into old wood."
     ],
     "companions": {
       "good": [],
@@ -3615,7 +3680,6 @@
         "bees"
       ],
       "months": [
-        5,
         6,
         7
       ]
@@ -3627,8 +3691,9 @@
       "flower": "#e070a0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – rock rose; nursery label",
-    "verified": false,
+    "source": "RHS – rock rose (Cistus × purpureus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3710,8 +3775,9 @@
       "flower": "#f0d030",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – shrubby cinquefoil; nursery label",
-    "verified": false,
+    "source": "RHS – shrubby cinquefoil (Dasiphora fruticosa) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3741,11 +3807,12 @@
       4
     ],
     "flowerMonths": [
+      5,
       6,
       7
     ],
     "lookOutFor": [
-      "Starry pink and white flowers in June. Prune the flowered stems after flowering."
+      "Starry pink and white flowers in late spring and early summer. Prune the flowered stems after flowering."
     ],
     "companions": {
       "good": [],
@@ -3775,6 +3842,7 @@
         "bees"
       ],
       "months": [
+        5,
         6,
         7
       ]
@@ -3786,8 +3854,9 @@
       "flower": "#f0d0e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – deutzia; nursery label",
-    "verified": false,
+    "source": "RHS – deutzia (Deutzia × hybrida) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3862,8 +3931,9 @@
       "flower": "#f0b0c8",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – beauty bush; nursery label",
-    "verified": false,
+    "source": "RHS – beauty bush (Kolkwitzia amabilis) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -3893,11 +3963,11 @@
       4
     ],
     "flowerMonths": [
-      6,
-      7
+      7,
+      8
     ],
     "lookOutFor": [
-      "Purple leaves and smoky plumes of flowers; cut it hard in spring for bigger leaves."
+      "Green or purple leaves depending on variety, and smoky plumes of flowers; cut it hard in spring for bigger leaves."
     ],
     "pests": [
       {
@@ -3932,8 +4002,8 @@
         "bees"
       ],
       "months": [
-        6,
-        7
+        7,
+        8
       ]
     },
     "art": {
@@ -3943,8 +4013,9 @@
       "flower": "#d0a0b0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – smoke bush; nursery label",
-    "verified": false,
+    "source": "RHS – smoke bush (Cotinus coggygria) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4019,7 +4090,7 @@
     "conditions": {
       "light": "full-sun",
       "minSunHours": 5,
-      "soil": "Moist, humus-rich",
+      "soil": "Neutral to acid, humus-rich",
       "moisture": "moist",
       "hardiness": "Hardy"
     },
@@ -4090,8 +4161,9 @@
       "flower": "#f8f8f8",
       "bloom": "big"
     },
-    "source": "Check against: RHS – star magnolia; nursery label",
-    "verified": false,
+    "source": "RHS – star magnolia (Magnolia stellata) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4122,7 +4194,8 @@
     ],
     "flowerMonths": [
       1,
-      2
+      2,
+      3
     ],
     "lookOutFor": [
       "Spidery, scented flowers on bare winter branches. Plant it by a path to catch the scent."
@@ -4156,7 +4229,8 @@
       ],
       "months": [
         1,
-        2
+        2,
+        3
       ]
     },
     "art": {
@@ -4166,8 +4240,9 @@
       "flower": "#f0b030",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – witch hazel; nursery label",
-    "verified": false,
+    "source": "RHS – witch hazel (Hamamelis × intermedia) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4204,7 +4279,7 @@
       3
     ],
     "lookOutFor": [
-      "Yellow stars all winter on green stems. Tie it to a wall, and prune after flowering."
+      "Unscented yellow stars all winter on green stems. Tie it to a wall, and prune after flowering."
     ],
     "companions": {
       "good": [],
@@ -4248,8 +4323,9 @@
       "flower": "#f0d020",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – winter jasmine; nursery label",
-    "verified": false,
+    "source": "RHS – winter jasmine (Jasminum nudiflorum) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4262,7 +4338,7 @@
       "minSunHours": 6,
       "soil": "Fertile, well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy in milder areas"
     },
     "size": {
       "heightMm": 6000,
@@ -4282,7 +4358,7 @@
       9
     ],
     "lookOutFor": [
-      "Heavily scented white flowers on summer evenings. Give it a sunny wall and room to ramble."
+      "Heavily scented white flowers on summer evenings. Give it a warm, sheltered sunny wall and room to ramble."
     ],
     "companions": {
       "good": [],
@@ -4326,8 +4402,9 @@
       "flower": "#f8f8f0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – common jasmine; nursery label",
-    "verified": false,
+    "source": "RHS – common jasmine (Jasminum officinale) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4358,10 +4435,12 @@
     ],
     "flowerMonths": [
       3,
-      4
+      4,
+      5
     ],
     "lookOutFor": [
-      "Bright red new leaves in spring and strings of white bells. Acid soil or a pot of ericaceous compost."
+      "Evergreen, with bright red new leaves in spring and strings of white bells. Acid soil or a pot of ericaceous compost.",
+      "All parts are harmful if eaten."
     ],
     "pests": [
       {
@@ -4407,7 +4486,8 @@
       ],
       "months": [
         3,
-        4
+        4,
+        5
       ]
     },
     "art": {
@@ -4417,8 +4497,9 @@
       "flower": "#f8f8f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – pieris; nursery label",
-    "verified": false,
+    "source": "RHS – pieris (Pieris japonica) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4445,9 +4526,11 @@
       10
     ],
     "flowerMonths": [
+      7,
       8,
       9,
-      10
+      10,
+      11
     ],
     "lookOutFor": [
       "Needs acid soil. Clip off the old flowers in spring to keep it compact."
@@ -4476,9 +4559,11 @@
         "bees"
       ],
       "months": [
+        7,
         8,
         9,
-        10
+        10,
+        11
       ]
     },
     "art": {
@@ -4488,8 +4573,9 @@
       "flower": "#b05ab0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – heather; nursery label",
-    "verified": false,
+    "source": "RHS – heather (Calluna vulgaris) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4523,7 +4609,7 @@
       4
     ],
     "lookOutFor": [
-      "Unlike most heathers it copes with lime. Flowers through winter, feeding early bees."
+      "Evergreen, and unlike most heathers it copes with lime. Flowers through winter, feeding early bees."
     ],
     "companions": {
       "good": [],
@@ -4560,8 +4646,9 @@
       "flower": "#e070b0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – winter heath; nursery label",
-    "verified": false,
+    "source": "RHS – winter heath (Erica carnea) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4635,8 +4722,9 @@
       "flower": "#f0a0c0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – tree mallow; nursery label",
-    "verified": false,
+    "source": "RHS – tree mallow (Malva × clementii) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4666,6 +4754,7 @@
       4
     ],
     "flowerMonths": [
+      7,
       8,
       9,
       10
@@ -4701,6 +4790,7 @@
         "bees"
       ],
       "months": [
+        7,
         8,
         9,
         10
@@ -4713,8 +4803,9 @@
       "flower": "#8a6ad0",
       "bloom": "big"
     },
-    "source": "Check against: RHS – hardy hibiscus; nursery label",
-    "verified": false,
+    "source": "RHS – hardy hibiscus (Hibiscus syriacus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4799,8 +4890,9 @@
         "colour": "#e02a2a"
       }
     },
-    "source": "Check against: RHS – guelder rose; nursery label",
-    "verified": false,
+    "source": "RHS – guelder rose (Viburnum opulus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4881,8 +4973,9 @@
       "flower": "#f0b0c8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – winter viburnum; nursery label",
-    "verified": false,
+    "source": "RHS – winter viburnum (Viburnum × bodnantense) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4961,8 +5054,9 @@
         "colour": "#8a3ac0"
       }
     },
-    "source": "Check against: RHS – beautyberry; nursery label",
-    "verified": false,
+    "source": "RHS – beautyberry (Callicarpa bodinieri) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -4992,6 +5086,7 @@
       4
     ],
     "flowerMonths": [
+      6,
       7,
       8,
       9
@@ -5025,6 +5120,7 @@
         "bees"
       ],
       "months": [
+        6,
         7,
         8,
         9
@@ -5041,8 +5137,9 @@
         "colour": "#3a1a3a"
       }
     },
-    "source": "Check against: RHS – himalayan honeysuckle; nursery label",
-    "verified": false,
+    "source": "RHS – Himalayan honeysuckle (Leycesteria formosa) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5115,8 +5212,9 @@
       "flower": "#f0d8e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – ninebark; nursery label",
-    "verified": false,
+    "source": "RHS – ninebark (Physocarpus opulifolius) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5145,7 +5243,8 @@
       7
     ],
     "lookOutFor": [
-      "Not a bamboo at all: airy leaves that turn red in winter."
+      "Evergreen and not a bamboo at all: airy leaves that turn red in winter.",
+      "All parts are toxic to pets and animals if eaten, and the berries can harm birds. Wear gloves to prune."
     ],
     "companions": {
       "good": [],
@@ -5192,8 +5291,9 @@
         "colour": "#d02a2a"
       }
     },
-    "source": "Check against: RHS – sacred bamboo; nursery label",
-    "verified": false,
+    "source": "RHS – sacred bamboo (Nandina domestica) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5222,7 +5322,8 @@
       11
     ],
     "lookOutFor": [
-      "Huge glossy hands of leaves for a shady corner; late flowers for the last bees."
+      "Evergreen, with huge glossy hands of leaves for a shady corner; late flowers for the last bees.",
+      "The black berries are ornamental and not to be eaten; wear gloves when pruning."
     ],
     "companions": {
       "good": [],
@@ -5267,8 +5368,9 @@
       "flower": "#f8f8e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – fatsia; nursery label",
-    "verified": false,
+    "source": "RHS – fatsia (Fatsia japonica) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5297,7 +5399,7 @@
       8
     ],
     "lookOutFor": [
-      "Bold sword-shaped leaves; pull out dead ones from the base in spring."
+      "Evergreen, with bold sword-shaped leaves; pull out dead ones from the base in spring."
     ],
     "companions": {
       "good": [],
@@ -5339,8 +5441,9 @@
       "flower": "#a03a2a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – new zealand flax; nursery label",
-    "verified": false,
+    "source": "RHS – New Zealand flax (Phormium tenax) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5366,10 +5469,11 @@
     ],
     "flowerMonths": [
       6,
-      7
+      7,
+      8
     ],
     "lookOutFor": [
-      "A palm-like tree for mild, coastal gardens. Tie the leaves up in hard frost."
+      "An evergreen palm-like tree for mild, coastal gardens. Tie the leaves up in hard frost."
     ],
     "companions": {
       "good": [],
@@ -5402,7 +5506,8 @@
       ],
       "months": [
         6,
-        7
+        7,
+        8
       ]
     },
     "art": {
@@ -5412,8 +5517,9 @@
       "flower": "#f8f8e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – cabbage palm; nursery label",
-    "verified": false,
+    "source": "RHS – cabbage palm (Cordyline australis) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5439,7 +5545,7 @@
       9
     ],
     "lookOutFor": [
-      "A clumping bamboo that doesn’t run, for a rustling screen.",
+      "An evergreen clumping bamboo that doesn’t run, for a rustling screen.",
       "Keep it watered in its first summers."
     ],
     "companions": {
@@ -5471,8 +5577,9 @@
       "leaf": "strap",
       "foliage": "#6a9a50"
     },
-    "source": "Check against: RHS – clump-forming bamboo; nursery label",
-    "verified": false,
+    "source": "RHS – clump-forming bamboo (Fargesia murielae) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5546,8 +5653,9 @@
       "flower": "#8a80d0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – russian sage; nursery label",
-    "verified": false,
+    "source": "RHS – Russian sage (Salvia yangii) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5619,8 +5727,9 @@
       "flower": "#5a6ad0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – bluebeard; nursery label",
-    "verified": false,
+    "source": "RHS – bluebeard (Caryopteris × clandonensis) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5699,8 +5808,9 @@
       "flower": "#f8f0e0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – panicle hydrangea; nursery label",
-    "verified": false,
+    "source": "RHS – panicle hydrangea (Hydrangea paniculata) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5728,7 +5838,8 @@
       3
     ],
     "flowerMonths": [
-      5
+      5,
+      6
     ],
     "lookOutFor": [
       "The classic wildlife hedge: May blossom for insects, haws for birds, thorns for nests."
@@ -5762,7 +5873,8 @@
         "hoverflies"
       ],
       "months": [
-        5
+        5,
+        6
       ]
     },
     "art": {
@@ -5776,8 +5888,9 @@
         "colour": "#a01a1a"
       }
     },
-    "source": "Check against: RHS – hawthorn; nursery label",
-    "verified": false,
+    "source": "RHS – hawthorn (Crataegus monogyna) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5852,8 +5965,9 @@
         "colour": "#d03a1a"
       }
     },
-    "source": "Check against: RHS – dog rose; nursery label",
-    "verified": false,
+    "source": "RHS – dog rose (Rosa canina) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5887,7 +6001,8 @@
       8
     ],
     "lookOutFor": [
-      "Fiery red in autumn. It clings by itself: keep it out of gutters and roof tiles."
+      "Fiery red in autumn. It clings by itself: keep it out of gutters and roof tiles.",
+      "Listed as an invasive non-native species in the UK (Schedule 9): stop it spreading into the wild. Berries and leaves are harmful if eaten."
     ],
     "companions": {
       "good": [],
@@ -5928,8 +6043,9 @@
       "flower": "#d0d8a0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – virginia creeper; nursery label",
-    "verified": false,
+    "source": "RHS – Virginia creeper (Parthenocissus quinquefolia) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5959,11 +6075,12 @@
       4
     ],
     "flowerMonths": [
-      7,
-      8
+      6,
+      7
     ],
     "lookOutFor": [
-      "Self-clinging, with glossy leaves that turn crimson in autumn."
+      "Self-clinging, with glossy leaves that turn crimson in autumn.",
+      "Harmful if eaten, and the sap can irritate skin: wear gloves to prune."
     ],
     "companions": {
       "good": [],
@@ -5993,8 +6110,8 @@
         "bees"
       ],
       "months": [
-        7,
-        8
+        6,
+        7
       ]
     },
     "art": {
@@ -6004,8 +6121,9 @@
       "flower": "#d0d8a0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – boston ivy; nursery label",
-    "verified": false,
+    "source": "RHS – Boston ivy (Parthenocissus tricuspidata) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6031,7 +6149,8 @@
     ],
     "flowerMonths": [
       8,
-      9
+      9,
+      10
     ],
     "lookOutFor": [
       "Orange trumpets late in summer on a hot wall. Prune side shoots back hard in winter."
@@ -6065,7 +6184,8 @@
       ],
       "months": [
         8,
-        9
+        9,
+        10
       ]
     },
     "art": {
@@ -6075,8 +6195,9 @@
       "flower": "#f06a20",
       "bloom": "big"
     },
-    "source": "Check against: RHS – trumpet vine; nursery label",
-    "verified": false,
+    "source": "RHS – trumpet vine (Campsis radicans) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6102,11 +6223,13 @@
       10
     ],
     "flowerMonths": [
+      7,
       8,
       9
     ],
     "lookOutFor": [
-      "A fast twiner that dies to the ground each winter. Young spring shoots can be cooked like asparagus."
+      "A fast twiner that dies to the ground each winter. Young spring shoots can be cooked like asparagus.",
+      "Wear gloves when handling as it can irritate skin. Toxic to dogs if eaten."
     ],
     "pests": [
       {
@@ -6151,8 +6274,9 @@
       "flower": "#c8d890",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – hop; nursery label",
-    "verified": false,
+    "source": "RHS – hop (Humulus lupulus) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6165,7 +6289,7 @@
       "minSunHours": 6,
       "soil": "Any, well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy in milder areas"
     },
     "size": {
       "heightMm": 5000,
@@ -6180,10 +6304,12 @@
       6,
       7,
       8,
-      9
+      9,
+      10
     ],
     "lookOutFor": [
-      "A scrambler with clusters of lilac flowers all summer; tie it to wires."
+      "A semi-evergreen scrambler with clusters of lilac flowers all summer; tie it to wires on a warm, sheltered wall.",
+      "All parts, including berries, are harmful if eaten."
     ],
     "companions": {
       "good": [],
@@ -6219,7 +6345,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ]
     },
     "art": {
@@ -6229,8 +6356,9 @@
       "flower": "#9a80d8",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – chilean potato vine; nursery label",
-    "verified": false,
+    "source": "RHS – Chilean potato vine (Solanum crispum) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6299,8 +6427,9 @@
       "leaf": "round",
       "foliage": "#4a7a3a"
     },
-    "source": "Check against: RHS – crimson glory vine; nursery label",
-    "verified": false,
+    "source": "RHS – crimson glory vine (Vitis coignetiae) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6334,7 +6463,7 @@
       5
     ],
     "lookOutFor": [
-      "A quick small-leaved hedge or topiary. Clip it three times a summer."
+      "A quick evergreen small-leaved hedge or topiary. Clip it three times a summer."
     ],
     "companions": {
       "good": [],
@@ -6378,8 +6507,9 @@
       "flower": "#f0f0d8",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – box-leaved honeysuckle; nursery label",
-    "verified": false,
+    "source": "RHS – box-leaved honeysuckle (Lonicera nitida) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   }
 ]

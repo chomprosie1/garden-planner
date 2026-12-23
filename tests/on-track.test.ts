@@ -112,13 +112,14 @@ describe('weeds', () => {
   });
 
   it('one you want gone gets a job before it seeds; one with spreading roots, in spring and autumn; one you keep, none', () => {
-    const dandelion = plantOf('dandelion'); // both, flowers March to June
+    const dandelion = plantOf('dandelion'); // both, flowers March to October (RHS)
     const d = makePlanting(dandelion, lawn.id, 'single', [1000, 3000]);
     expect(weedJob(dandelion, [d], 2)).toMatch(/^Get it out before it seeds\./);
-    expect(weedJob(dandelion, [d], 9)).toMatch(/^Dig out the roots\./);
+    expect(weedJob(dandelion, [d], 9)).toMatch(/^Get it out before it seeds\./);
     expect(weedJob(dandelion, [d], 12)).toBeNull();
     expect(weedJob(plantOf('couch-grass'), [d], 7)).toBeNull();
-    expect(weedJob(plantOf('couch-grass'), [d], 4)).toMatch(/roots/);
+    expect(weedJob(plantOf('couch-grass'), [d], 4)).toMatch(/^Dig out the roots\./);
+    expect(weedJob(plantOf('couch-grass'), [d], 9)).toMatch(/^Dig out the roots\./);
     const g = addPlanting(base(), d);
     expect(jobsFor(g, plantOf, 4, 2027).find((j) => j.kind === 'weed' && j.plantId === 'dandelion')?.where).toBe('in the lawn');
     const kept = addPlanting(base(), { ...d, keep: true });

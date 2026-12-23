@@ -1454,7 +1454,7 @@
     "latinName": "Levisticum officinale",
     "category": "herb",
     "conditions": {
-      "light": "part-shade",
+      "light": "full-sun",
       "soil": "Rich, moisture-retentive",
       "moisture": "moist",
       "hardiness": "Hardy"
@@ -1535,9 +1535,10 @@
       "flower": "#e8e090",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – lovage; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – lovage (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "horseradish",
@@ -1607,9 +1608,10 @@
         "colour": "#e8e0c8"
       }
     },
-    "source": "Check against: RHS – horseradish; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – horseradish (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "salad-burnet",
@@ -1687,9 +1689,10 @@
       "leaf": "feathery",
       "foliage": "#6a9a5a"
     },
-    "source": "Check against: RHS – salad burnet; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – salad burnet (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "chervil",
@@ -1778,9 +1781,10 @@
       "flower": "#f6f4ee",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – chervil; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – chervil (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "garlic-chives",
@@ -1881,9 +1885,10 @@
       "flower": "#f6f4ee",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – garlic chives; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – garlic chives (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "borage",
@@ -2122,9 +2127,10 @@
       "flower": "#f6f0f0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – sweet marjoram; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – sweet marjoram (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "summer-savory",
@@ -2135,7 +2141,7 @@
       "light": "full-sun",
       "soil": "Light, well-drained",
       "moisture": "dry",
-      "hardiness": "Hardy"
+      "hardiness": "Half-hardy"
     },
     "size": {
       "heightMm": 300,
@@ -2209,9 +2215,10 @@
       "flower": "#e8d0e0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – summer savory; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – summer savory (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "winter-savory",
@@ -2256,7 +2263,8 @@
     },
     "flowerMonths": [
       7,
-      8
+      8,
+      9
     ],
     "germinationDays": [
       10,
@@ -2299,9 +2307,10 @@
       "flower": "#f6f0f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – winter savory; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – winter savory (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "hyssop",
@@ -2326,7 +2335,8 @@
           3,
           4
         ],
-        "depthMm": 5
+        "depthMm": 1,
+        "notes": "Sow on the surface: it needs light."
       }
     ],
     "plantOutMonths": [
@@ -2392,9 +2402,10 @@
       "flower": "#4a5ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – hyssop; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – hyssop (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "lemon-verbena",
@@ -2463,9 +2474,10 @@
       "leaf": "strap",
       "foliage": "#8aa050"
     },
-    "source": "Check against: RHS – lemon verbena; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – lemon verbena (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "lemongrass",
@@ -2545,9 +2557,10 @@
       "leaf": "strap",
       "foliage": "#8aa860"
     },
-    "source": "Check against: RHS – lemongrass; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – lemongrass (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "shiso",
@@ -2624,9 +2637,10 @@
       "leaf": "broad",
       "foliage": "#6a2a4a"
     },
-    "source": "Check against: seed packet – perilla; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – shiso (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "holy-basil",
@@ -2730,9 +2744,10 @@
       "flower": "#c8a0d0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – holy basil (tulsi); seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – holy basil (tulsi) (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "lemon-basil",
@@ -2832,9 +2847,10 @@
       "flower": "#f0f0f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – lemon basil; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – lemon basil (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "peppermint",
@@ -2914,7 +2930,8 @@
       "months": [
         7,
         8,
-        9
+        9,
+        10
       ]
     },
     "art": {
@@ -2924,9 +2941,10 @@
       "flower": "#c8a0d0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – peppermint; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – peppermint (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "apple-mint",
@@ -3015,9 +3033,10 @@
       "flower": "#e8d0e8",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – apple mint; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – apple mint (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "water-mint",
@@ -3052,7 +3071,8 @@
       "notes": "Pick the shoot tips."
     },
     "lookOutFor": [
-      "For a pond edge or a boggy corner: it grows in shallow water."
+      "For a pond edge or a boggy corner: it grows in shallow water.",
+      "Wash thoroughly or cook stems picked near open water to avoid waterborne parasites."
     ],
     "companions": {
       "good": [],
@@ -3090,9 +3110,10 @@
       "flower": "#c8a0d0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – water mint; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – water mint (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "lemon-thyme",
@@ -3167,9 +3188,10 @@
       "flower": "#e0b0d0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – lemon thyme; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – lemon thyme (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "creeping-thyme",
@@ -3243,9 +3265,10 @@
       "flower": "#d070b0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – creeping thyme; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – creeping thyme (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "sweet-cicely",
@@ -3336,9 +3359,10 @@
       "flower": "#f4f0e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – sweet cicely; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – sweet cicely (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "angelica",
@@ -3380,7 +3404,8 @@
       "notes": "Cut young stems in late spring to candy."
     },
     "lookOutFor": [
-      "A dramatic plant that dies after it flowers, usually in its second or third year."
+      "A dramatic plant that dies after it flowers, usually in its second or third year.",
+      "Sap can irritate skin in bright sun: wear gloves when cutting stems."
     ],
     "pests": [
       {
@@ -3433,9 +3458,10 @@
       "flower": "#d8e0a0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – angelica; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – angelica (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "caraway",
@@ -3471,7 +3497,8 @@
     "cropping": {
       "harvestMonths": [
         7,
-        8
+        8,
+        9
       ],
       "notes": "In its second summer, cut the heads as the seeds turn brown."
     },
@@ -3516,9 +3543,10 @@
       "flower": "#f4f0e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – caraway; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – caraway (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "fenugreek",
@@ -3603,9 +3631,10 @@
       "flower": "#f4f0e0",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – fenugreek; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – fenugreek (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "vietnamese-coriander",
@@ -3613,8 +3642,8 @@
     "latinName": "Persicaria odorata",
     "category": "herb",
     "conditions": {
-      "light": "part-shade",
-      "minSunHours": 4,
+      "light": "full-sun",
+      "minSunHours": 6,
       "soil": "Moist, rich",
       "moisture": "moist",
       "hardiness": "Tender: no frost"
@@ -3679,9 +3708,10 @@
       "leaf": "strap",
       "foliage": "#4a7a3a"
     },
-    "source": "Check against: RHS – vietnamese coriander; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – vietnamese coriander (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "mitsuba",
@@ -3776,9 +3806,10 @@
       "flower": "#f4f0e0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – mitsuba; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – mitsuba (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "culantro",
@@ -3865,9 +3896,10 @@
       "leaf": "strap",
       "foliage": "#4a7a3a"
     },
-    "source": "Check against: RHS – culantro; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – culantro (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "curry-plant",
@@ -3938,9 +3970,10 @@
       "flower": "#e8c830",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – curry plant; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – curry plant (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "stevia",
@@ -4023,9 +4056,10 @@
       "flower": "#f4f0f0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – stevia; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – stevia (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "roman-chamomile",
@@ -4100,9 +4134,10 @@
       "flower": "#f8f8f0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – roman chamomile; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – roman chamomile (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "feverfew",
@@ -4150,7 +4185,8 @@
     ],
     "lookOutFor": [
       "Grown for the garden and the bees, not for eating.",
-      "Seeds itself about: deadhead to keep it in check."
+      "Seeds itself about: deadhead to keep it in check.",
+      "Handling the leaves can irritate skin; mildly toxic if eaten."
     ],
     "germinationDays": [
       10,
@@ -4191,9 +4227,10 @@
       "flower": "#f8f8f0",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – feverfew; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – feverfew (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "tansy",
@@ -4224,7 +4261,7 @@
       9
     ],
     "lookOutFor": [
-      "Grown for the garden and the bees, not for eating.",
+      "Poisonous if eaten and can irritate skin: grown for the garden and the bees.",
       "Spreads by its roots: give it a wild corner."
     ],
     "companions": {
@@ -4263,9 +4300,10 @@
       "flower": "#e8c020",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – tansy; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – tansy (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "comfrey",
@@ -4298,7 +4336,7 @@
     "lookOutFor": [
       "Grown to make comfrey tea, a free potash feed: cut it three or four times a summer.",
       "Plant a non-seeding kind, and choose its spot for good: any bit of root left regrows.",
-      "Grown for the garden and the bees, not for eating."
+      "Harmful if eaten repeatedly; wear gloves when handling."
     ],
     "companions": {
       "good": [],
@@ -4340,9 +4378,10 @@
       "flower": "#a070c0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – comfrey; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – comfrey (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "sweet-woodruff",
@@ -4378,7 +4417,8 @@
       5
     ],
     "lookOutFor": [
-      "A ground cover for dry shade under trees, with starry white flowers."
+      "A ground cover for dry shade under trees, with starry white flowers.",
+      "Contains coumarin: use sparingly for flavouring drinks."
     ],
     "companions": {
       "good": [],
@@ -4414,9 +4454,10 @@
       "flower": "#f8f8f8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – sweet woodruff; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – sweet woodruff (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "wild-garlic",
@@ -4488,9 +4529,10 @@
       "flower": "#f8f8f8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – wild garlic; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – wild garlic (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "catnip",
@@ -4579,9 +4621,10 @@
       "flower": "#f0e8f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – catnip; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – catnip (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "bergamot",
@@ -4670,9 +4713,10 @@
       "flower": "#d03040",
       "bloom": "big"
     },
-    "source": "Check against: RHS – bergamot; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – bergamot (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "anise-hyssop",
@@ -4764,9 +4808,10 @@
       "flower": "#8a6ac0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – anise hyssop; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – anise hyssop (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "valerian",
@@ -4836,9 +4881,10 @@
       "flower": "#f4e0e8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – valerian; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – valerian (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "marshmallow",
@@ -4906,9 +4952,10 @@
       "flower": "#f0d0d8",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – marshmallow; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – marshmallow (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "cutting-celery",
@@ -4936,7 +4983,8 @@
           3,
           4
         ],
-        "depthMm": 2
+        "depthMm": 2,
+        "notes": "Sow lightly: it needs light."
       },
       {
         "method": "direct",
@@ -5008,9 +5056,10 @@
       "leaf": "lobed",
       "foliage": "#3a7a3a"
     },
-    "source": "Check against: RHS – cutting celery; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – cutting celery (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "rock-samphire",
@@ -5022,7 +5071,7 @@
       "minSunHours": 6,
       "soil": "Gritty, very well-drained",
       "moisture": "dry",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy to about −10 °C"
     },
     "size": {
       "heightMm": 300,
@@ -5043,8 +5092,10 @@
       "notes": "Pick the fleshy young leaves before it flowers."
     },
     "flowerMonths": [
+      6,
       7,
-      8
+      8,
+      9
     ],
     "lookOutFor": [
       "A seaside plant: grit, a sunny wall or a pot."
@@ -5071,8 +5122,10 @@
         "hoverflies"
       ],
       "months": [
+        6,
         7,
-        8
+        8,
+        9
       ]
     },
     "art": {
@@ -5082,9 +5135,10 @@
       "flower": "#e0e0a0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – rock samphire; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – rock samphire (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "red-veined-sorrel",
@@ -5181,9 +5235,10 @@
       "leaf": "broad",
       "foliage": "#5a7a4a"
     },
-    "source": "Check against: RHS – red-veined sorrel; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – red-veined sorrel (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "french-sorrel",
@@ -5259,9 +5314,10 @@
       "leaf": "round",
       "foliage": "#7aa070"
     },
-    "source": "Check against: RHS – buckler-leaf sorrel; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – buckler-leaf sorrel (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "alexanders",
@@ -5269,8 +5325,8 @@
     "latinName": "Smyrnium olusatrum",
     "category": "herb",
     "conditions": {
-      "light": "part-shade",
-      "minSunHours": 3,
+      "light": "full-sun",
+      "minSunHours": 6,
       "soil": "Any",
       "moisture": "moderate",
       "hardiness": "Hardy"
@@ -5343,9 +5399,10 @@
       "flower": "#d8e070",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – alexanders; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – alexanders (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "pineapple-sage",
@@ -5357,7 +5414,7 @@
       "minSunHours": 6,
       "soil": "Well-drained",
       "moisture": "moderate",
-      "hardiness": "Half-hardy"
+      "hardiness": "Tender: no frost"
     },
     "size": {
       "heightMm": 1000,
@@ -5421,9 +5478,10 @@
       "flower": "#d82a2a",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – pineapple sage; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – pineapple sage (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "clary-sage",
@@ -5470,7 +5528,8 @@
     ],
     "lookOutFor": [
       "A biennial: big leaves the first year, tall lilac and pink spires the next.",
-      "Grown for the garden and the bees, not for eating."
+      "Grown for the garden and the bees, not for eating.",
+      "Sticky leaves can irritate skin in sensitive people."
     ],
     "germinationDays": [
       7,
@@ -5513,9 +5572,10 @@
       "flower": "#d8b0d8",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – clary sage; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – clary sage (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "santolina",
@@ -5546,7 +5606,8 @@
     ],
     "lookOutFor": [
       "Silver, scented and tidy if clipped in spring: a low hedge for a herb garden.",
-      "Grown for the garden and the bees, not for eating."
+      "Grown for the garden and the bees, not for eating.",
+      "Strong essential oils can irritate skin."
     ],
     "companions": {
       "good": [],
@@ -5586,9 +5647,10 @@
       "flower": "#e8d030",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – cotton lavender; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – cotton lavender (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "saffron",
@@ -5608,8 +5670,8 @@
       "spacingMm": 100
     },
     "plantOutMonths": [
-      7,
-      8
+      8,
+      9
     ],
     "flowerMonths": [
       10,
@@ -5617,7 +5679,8 @@
     ],
     "lookOutFor": [
       "Plant the corms in late summer, 10 cm deep. Pick the three red threads from each flower and dry them.",
-      "You need a lot of flowers for a little saffron: think of it as a treat."
+      "You need a lot of flowers for a little saffron: think of it as a treat.",
+      "Do not confuse it with autumn crocus (Colchicum), which is very poisonous."
     ],
     "pests": [
       {
@@ -5664,9 +5727,10 @@
       "flower": "#9a6ac8",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – saffron crocus; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – saffron crocus (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "horehound",
@@ -5737,9 +5801,10 @@
       "flower": "#f8f8f0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – white horehound; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – white horehound (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "meadowsweet",
@@ -5815,9 +5880,10 @@
       "flower": "#f8f0d8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – meadowsweet; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – meadowsweet (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "myrtle",
@@ -5900,9 +5966,10 @@
         "colour": "#3a2a4a"
       }
     },
-    "source": "Check against: RHS – myrtle; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – myrtle (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "elecampane",
@@ -5933,7 +6000,8 @@
     ],
     "lookOutFor": [
       "A tall, bold plant with shaggy yellow daisies at the back of a border.",
-      "Grown for the garden and the bees, not for eating."
+      "Grown for the garden and the bees, not for eating.",
+      "Sap and leaves can cause skin irritation in sensitive people."
     ],
     "companions": {
       "good": [],
@@ -5976,9 +6044,10 @@
       "flower": "#f0c820",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – elecampane; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – elecampane (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "mexican-tarragon",
@@ -6067,9 +6136,10 @@
       "flower": "#f0c020",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS – mexican tarragon; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – mexican tarragon (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "ginger-mint",
@@ -6158,9 +6228,10 @@
       "flower": "#e0c0e0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – ginger mint; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – ginger mint (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "corsican-mint",
@@ -6229,9 +6300,10 @@
       "flower": "#d8c0e8",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – corsican mint; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – corsican mint (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "garlic-mustard",
@@ -6315,9 +6387,10 @@
       "flower": "#f8f8f8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – garlic mustard; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – garlic mustard (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "liquorice",
@@ -6391,9 +6464,10 @@
         "colour": "#8a6a40"
       }
     },
-    "source": "Check against: RHS – liquorice; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – liquorice (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "wormwood",
@@ -6423,7 +6497,7 @@
     ],
     "lookOutFor": [
       "Silver, finely cut leaves: lovely with lavender and roses.",
-      "Grown for the garden and the bees, not for eating."
+      "Contains thujone and is toxic if eaten in quantity; can inhibit nearby plants."
     ],
     "companions": {
       "good": [],
@@ -6454,9 +6528,10 @@
       "flower": "#e0d890",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – wormwood; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – wormwood (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "southernwood",
@@ -6486,7 +6561,7 @@
     ],
     "lookOutFor": [
       "Feathery grey-green, smelling of lemon and cola. Cut it back hard in spring.",
-      "Grown for the garden and the bees, not for eating."
+      "Contains strong volatile oils: mildly toxic if eaten in quantity and can irritate skin."
     ],
     "companions": {
       "good": [],
@@ -6515,9 +6590,10 @@
       "leaf": "feathery",
       "foliage": "#8a9a80"
     },
-    "source": "Check against: RHS – southernwood; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – southernwood (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "betony",
@@ -6585,9 +6661,10 @@
       "flower": "#c040a0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – betony; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – betony (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "self-heal",
@@ -6657,9 +6734,10 @@
       "flower": "#8a5ac0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – self-heal; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – self-heal (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "pot-marjoram",
@@ -6671,7 +6749,7 @@
       "minSunHours": 6,
       "soil": "Free-draining",
       "moisture": "dry",
-      "hardiness": "Hardy"
+      "hardiness": "Hardy in mild areas (about −5 °C)"
     },
     "size": {
       "heightMm": 450,
@@ -6698,14 +6776,15 @@
       8
     ],
     "lookOutFor": [
-      "Hardier than sweet marjoram, with a stronger, thyme-like taste."
+      "Hardier than sweet marjoram, with a stronger, thyme-like taste. Protect from wet and hard frost in winter."
     ],
     "companions": {
       "good": [],
       "avoid": []
     },
     "wintering": {
-      "type": "hardy"
+      "type": "protect",
+      "notes": "Keep dry in winter and shelter from hard frost, or grow in a pot."
     },
     "lifePath": {
       "perennial": true,
@@ -6737,8 +6816,9 @@
       "flower": "#f0e0f0",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – pot marjoram; seed packet",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – pot marjoram (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   }
 ]

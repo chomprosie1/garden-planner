@@ -17,7 +17,11 @@
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8,
+      9,
+      10
     ],
     "lookOutFor": [
       "The young leaves are edible, a little bitter."
@@ -31,7 +35,7 @@
       "perennial": true
     },
     "family": "Asteraceae",
-    "pollinators": { "rating": "good", "visitors": ["bees", "hoverflies"], "months": [3, 4, 5, 6] },
+    "pollinators": { "rating": "good", "visitors": ["bees", "hoverflies"], "months": [3, 4, 5, 6, 7, 8, 9, 10] },
     "art": {
       "form": "rosette",
       "leaf": "lobed",
@@ -41,11 +45,12 @@
     },
     "weed": {
       "spreads": "both",
-      "wildlife": "One of the first big meals for bees in spring.",
+      "wildlife": "One of the first big meals for bees in spring, and its seeds feed birds such as goldfinches and sparrows.",
       "removal": "Dig out the whole taproot with a daisy grubber or an old knife before it seeds: any root left behind regrows."
     },
-    "source": "Check against: RHS – dandelion; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Dandelion (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -87,11 +92,12 @@
     },
     "weed": {
       "spreads": "roots",
-      "wildlife": "Its flowers feed hoverflies and moths.",
+      "wildlife": "Its trumpet flowers provide nectar for bees and other pollinators.",
       "removal": "Pull or dig out the white roots whenever shoots appear: every scrap regrows. Keep at it through a season or two and it weakens."
     },
-    "source": "Check against: RHS – bindweed; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Hedge bindweed (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -132,11 +138,12 @@
     },
     "weed": {
       "spreads": "roots",
-      "wildlife": "Its flat white flowers feed many small insects.",
-      "removal": "Fork out every bit of the white roots, or smother a patch with cardboard and mulch for a year."
+      "wildlife": "A food plant for over 25 invertebrate species, and its flat white flowers attract pollinators.",
+      "removal": "Fork out every bit of the white roots, or smother a patch with cardboard and mulch for a year. Don’t rotovate, and don’t put the roots in a home compost bin."
     },
-    "source": "Check against: RHS – ground elder; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Ground elder (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -154,9 +161,9 @@
       "spacingMm": 400
     },
     "flowerMonths": [
-      6,
       7,
-      8
+      8,
+      9
     ],
     "companions": {
       "good": [],
@@ -177,8 +184,9 @@
       "spreads": "roots",
       "removal": "Fork out the long white roots, teasing them free. Don’t rotovate: it chops the roots and spreads them."
     },
-    "source": "Check against: RHS – couch grass; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Couch grass (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -199,7 +207,11 @@
       5,
       6,
       7,
-      8
+      8,
+      9
+    ],
+    "lookOutFor": [
+      "Its fresh sap can irritate skin and mouth, and it is harmful to horses and livestock if eaten in quantity."
     ],
     "companions": {
       "good": [],
@@ -210,7 +222,7 @@
       "perennial": true
     },
     "family": "Ranunculaceae",
-    "pollinators": { "rating": "some", "visitors": ["hoverflies", "bees"], "months": [5, 6, 7, 8] },
+    "pollinators": { "rating": "some", "visitors": ["hoverflies", "bees"], "months": [5, 6, 7, 8, 9] },
     "art": {
       "form": "sprawl",
       "leaf": "lobed",
@@ -220,11 +232,12 @@
     },
     "weed": {
       "spreads": "both",
-      "wildlife": "Food for bees and other pollinators.",
+      "wildlife": "Open nectar- and pollen-rich flowers feed short-tongued bees, butterflies and beetles.",
       "removal": "Lift each plant and its runners with a fork. It loves wet ground, so better drainage helps."
     },
-    "source": "Check against: RHS – creeping buttercup; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Creeping buttercup (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -264,11 +277,12 @@
     },
     "weed": {
       "spreads": "roots",
-      "wildlife": "Food for the caterpillars of red admiral, peacock and small tortoiseshell butterflies.",
+      "wildlife": "Food for the caterpillars of red admiral, peacock, comma and small tortoiseshell butterflies.",
       "removal": "Wear gloves and fork out the yellow roots; cutting it down often weakens it. The young tops make a good liquid feed."
     },
-    "source": "Check against: RHS – stinging nettle; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Stinging nettle (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -288,7 +302,8 @@
     "flowerMonths": [
       6,
       7,
-      8
+      8,
+      9
     ],
     "companions": {
       "good": [],
@@ -299,7 +314,7 @@
       "perennial": true
     },
     "family": "Rosaceae",
-    "pollinators": { "rating": "good", "visitors": ["bees", "butterflies"], "months": [6, 7, 8] },
+    "pollinators": { "rating": "good", "visitors": ["bees", "butterflies"], "months": [6, 7, 8, 9] },
     "art": {
       "form": "shrub",
       "leaf": "lobed",
@@ -309,11 +324,12 @@
     },
     "weed": {
       "spreads": "both",
-      "wildlife": "Flowers for bees, and blackberries for birds and you.",
-      "removal": "Cut the stems back, then dig out the crown and roots. Stems root where their tips touch the ground, so lift those too."
+      "wildlife": "Flowers for bees, blackberries for birds and you, and dense stems shelter nesting birds and hedgehogs.",
+      "removal": "Cut the stems back, then dig out the crown and roots. Stems root where their tips touch the ground, so lift those too. Check for nesting birds before clearing thick patches."
     },
-    "source": "Check against: RHS – bramble; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Bramble (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -356,11 +372,12 @@
     },
     "weed": {
       "spreads": "both",
-      "wildlife": "Food for some moth caterpillars.",
+      "wildlife": "Provides food for birds and insects, including moth and butterfly caterpillars.",
       "removal": "Dig out the deep taproot, at least the top 15 cm, before it seeds: one plant sets thousands."
     },
-    "source": "Check against: RHS – docks; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Broad-leaved dock (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -378,6 +395,7 @@
       "spacingMm": 150
     },
     "flowerMonths": [
+      1,
       2,
       3,
       4,
@@ -386,7 +404,9 @@
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "lookOutFor": [
       "The leaves are edible, peppery like cress."
@@ -400,7 +420,7 @@
       "perennial": false
     },
     "family": "Brassicaceae",
-    "pollinators": { "rating": "some", "visitors": ["hoverflies", "bees"], "months": [2, 3, 4, 5, 6, 7, 8, 9, 10] },
+    "pollinators": { "rating": "some", "visitors": ["hoverflies", "bees"], "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] },
     "art": {
       "form": "rosette",
       "leaf": "round",
@@ -410,10 +430,11 @@
     },
     "weed": {
       "spreads": "seed",
-      "removal": "Hoe or pull young plants before they flower: the ripe pods fling seed a metre or more. Check pots from the garden centre."
+      "removal": "Hoe or pull young plants before they flower: the ripe pods fling seed a metre or more. Don’t put seeding plants in a home compost bin, and check pots from the garden centre."
     },
-    "source": "Check against: RHS – hairy bittercress; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Hairy bittercress (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -444,6 +465,9 @@
       11,
       12
     ],
+    "lookOutFor": [
+      "Contains pyrrolizidine alkaloids, which are toxic to livestock and harmful if eaten by humans."
+    ],
     "companions": {
       "good": [],
       "avoid": []
@@ -463,10 +487,11 @@
     },
     "weed": {
       "spreads": "seed",
-      "removal": "Hoe or pull before the fluffy seed heads open. It flowers all year."
+      "removal": "Hoe or pull before the fluffy seed heads open. It flowers all year; keep seeding plants out of cold home compost bins."
     },
-    "source": "Check against: RHS – groundsel; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Groundsel (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -516,11 +541,12 @@
     },
     "weed": {
       "spreads": "seed",
-      "wildlife": "Its seeds feed finches and sparrows.",
+      "wildlife": "Its nectar feeds bees and other pollinators, and its seeds feed small birds such as finches and sparrows.",
       "removal": "Hoe on a dry day, or pull it up in mats: it roots shallowly."
     },
-    "source": "Check against: RHS – chickweed; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Chickweed (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -549,7 +575,7 @@
       "avoid": []
     },
     "lifePath": {
-      "flowering": true,
+      "flowering": false,
       "perennial": true
     },
     "family": "Equisetaceae",
@@ -561,10 +587,11 @@
     },
     "weed": {
       "spreads": "roots",
-      "removal": "Pull the shoots as soon as they show, all season. Its roots go a metre or more down, so it takes years of pulling to weaken it."
+      "removal": "Pull the shoots as soon as they show, all season, including the brown spring spore shoots. Don’t dig or rotovate, and keep it out of home compost bins: its roots go down up to 2 m, so it takes years to weaken."
     },
-    "source": "Check against: RHS – horsetail; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Horsetail (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -582,10 +609,12 @@
       "spacingMm": 500
     },
     "flowerMonths": [
+      5,
       6,
       7,
       8,
-      9
+      9,
+      10
     ],
     "companions": {
       "good": [],
@@ -596,7 +625,7 @@
       "perennial": true
     },
     "family": "Fabaceae",
-    "pollinators": { "rating": "good", "visitors": ["bees"], "months": [6, 7, 8, 9] },
+    "pollinators": { "rating": "good", "visitors": ["bees"], "months": [5, 6, 7, 8, 9, 10] },
     "art": {
       "form": "sprawl",
       "leaf": "round",
@@ -609,8 +638,9 @@
       "wildlife": "Bees love its flowers, and it feeds the soil with nitrogen. Many people keep it in the lawn.",
       "removal": "Rake up the runners and pull them. Feed the lawn: clover thrives in poor, hungry turf."
     },
-    "source": "Check against: RHS – clover in lawns; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – White clover (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -659,8 +689,9 @@
       "wildlife": "Early nectar for bees and hoverflies.",
       "removal": "Lift each rosette with a daisy grubber, or mow a little higher so the grass crowds it out."
     },
-    "source": "Check against: RHS – lawn weeds; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Lawn weeds (daisy) (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -678,11 +709,13 @@
       "spacingMm": 400
     },
     "flowerMonths": [
+      4,
       5,
       6,
       7,
       8,
-      9
+      9,
+      10
     ],
     "companions": {
       "good": [],
@@ -693,7 +726,7 @@
       "perennial": false
     },
     "family": "Geraniaceae",
-    "pollinators": { "rating": "some", "visitors": ["bees"], "months": [5, 6, 7, 8, 9] },
+    "pollinators": { "rating": "some", "visitors": ["bees"], "months": [4, 5, 6, 7, 8, 9, 10] },
     "art": {
       "form": "mound",
       "leaf": "lobed",
@@ -703,11 +736,12 @@
     },
     "weed": {
       "spreads": "seed",
-      "wildlife": "Its small pink flowers feed bees.",
-      "removal": "Pulls up easily by hand: do it before it seeds."
+      "wildlife": "Its small pink flowers feed bumblebees, hoverflies and moths.",
+      "removal": "Pulls up easily by hand: do it before the explosive seed pods ripen."
     },
-    "source": "Check against: RHS – herb robert; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Herb Robert (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -752,8 +786,9 @@
       "wildlife": "Food for elephant hawk-moth caterpillars, and for bees.",
       "removal": "Pull young plants and dig out the roots. Cut off the flower spikes before the fluffy seed blows."
     },
-    "source": "Check against: RHS – willowherbs; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Willowherbs (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -803,10 +838,12 @@
     },
     "weed": {
       "spreads": "seed",
-      "removal": "Hoe or pull before the heart-shaped pods ripen."
+      "wildlife": "Its seeds are eaten by small birds such as chaffinches.",
+      "removal": "Hoe or pull before the heart-shaped pods ripen, and clear pulled plants away so developing pods don’t finish ripening on the soil."
     },
-    "source": "Check against: RHS – shepherd’s purse; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Shepherd’s purse (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -852,11 +889,12 @@
     },
     "weed": {
       "spreads": "seed",
-      "wildlife": "Its seeds feed birds.",
+      "wildlife": "Its autumn seeds feed garden and farmland birds such as sparrows, finches and yellowhammers.",
       "removal": "Pull or hoe before it seeds: one plant can set thousands."
     },
-    "source": "Check against: RHS – fat hen; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Fat hen (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -902,8 +940,9 @@
       "spreads": "both",
       "removal": "Lift it carefully with its roots, and hoe often. Ripe pods fling seed when touched."
     },
-    "source": "Check against: RHS – oxalis; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Creeping wood sorrel (Oxalis) (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -951,10 +990,11 @@
     },
     "weed": {
       "spreads": "seed",
-      "removal": "Hoe often, or pull young tufts: it seeds within weeks of coming up."
+      "removal": "Hoe often, or pull young tufts: it seeds within weeks of coming up. Fill bare spots in lawns with grass seed so it can’t re-colonise."
     },
-    "source": "Check against: RHS – annual meadow grass; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Annual meadow grass (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   },
   {
@@ -977,6 +1017,9 @@
       4,
       5
     ],
+    "lookOutFor": [
+      "Its fresh sap can irritate skin and mouth, and it is harmful to livestock if eaten in quantity."
+    ],
     "companions": {
       "good": [],
       "avoid": []
@@ -997,10 +1040,11 @@
     "weed": {
       "spreads": "both",
       "wildlife": "Some of the first nectar of the year, for queen bumblebees.",
-      "removal": "Dig it out carefully with all its little tubers; it dies back by June. Many keep it under shrubs."
+      "removal": "Dig it out carefully with all its little tubers and don’t put them in a home compost bin; it dies back by late spring. Many keep it under shrubs."
     },
-    "source": "Check against: RHS – lesser celandine; Garden Organic weed guides",
-    "verified": false,
+    "source": "RHS – Lesser celandine (checked 23 Dec 2026)",
+    "lastChecked": "2026-12-23",
+    "verified": true,
     "userAdded": false
   }
 ]

@@ -1503,7 +1503,8 @@
       "notes": "Pick in November and leave to soften (blet) for a few weeks."
     },
     "flowerMonths": [
-      5
+      5,
+      6
     ],
     "lookOutFor": [
       "Self-fertile, with big white flowers."
@@ -1550,9 +1551,10 @@
         "colour": "#8a5a2a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – medlar; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – medlar (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "damson",
@@ -1750,7 +1752,7 @@
     "category": "fruit",
     "conditions": {
       "light": "full-sun",
-      "soil": "Moisture-retentive, well-drained",
+      "soil": "Moisture-retentive, well-drained, slightly alkaline",
       "moisture": "moderate",
       "hardiness": "Hardy"
     },
@@ -1827,9 +1829,10 @@
         "colour": "#f0a040"
       }
     },
-    "source": "Check against: RHS Grow Your Own – apricot; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – apricots (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "peach",
@@ -1856,16 +1859,19 @@
     ],
     "cropping": {
       "harvestMonths": [
+        7,
         8,
         9
       ],
       "notes": "Ripe when the flesh near the stalk gives to gentle pressure."
     },
     "flowerMonths": [
-      3
+      3,
+      4
     ],
     "lookOutFor": [
-      "Best fanned on a warm wall, or in a pot under cover."
+      "Best fanned on a warm wall, or in a pot under cover.",
+      "Protect early blossom with fleece on frosty nights."
     ],
     "pests": [
       {
@@ -1920,9 +1926,10 @@
         "colour": "#f0905a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – peach; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – peaches (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "mulberry",
@@ -1999,13 +2006,14 @@
         "colour": "#3a1a2a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – black mulberry; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – black mulberry (checked 23 Dec 2026)",
+    "verified": true,
     "userAdded": false,
     "flowerMonths": [
       5,
       6
-    ]
+    ],
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "morello-cherry",
@@ -2032,13 +2040,14 @@
     ],
     "cropping": {
       "harvestMonths": [
-        8,
-        9
+        7,
+        8
       ],
       "notes": "Cut the fruit off with scissors, stalks and all."
     },
     "flowerMonths": [
-      4
+      4,
+      5
     ],
     "lookOutFor": [
       "Self-fertile, and crops even on a north-facing wall. Sour: for cooking and jam.",
@@ -2097,9 +2106,10 @@
         "colour": "#6a1a2a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – cherries; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – cherries (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "tayberry",
@@ -2189,9 +2199,10 @@
         "colour": "#8a1a3a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – hybrid berries; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – hybrid berries (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "jostaberry",
@@ -2218,7 +2229,8 @@
     ],
     "cropping": {
       "harvestMonths": [
-        7
+        7,
+        8
       ],
       "notes": "Pick when black and soft."
     },
@@ -2272,13 +2284,14 @@
         "colour": "#2a1a2a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – jostaberry; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – jostaberry (checked 23 Dec 2026)",
+    "verified": true,
     "userAdded": false,
     "flowerMonths": [
       4,
       5
-    ]
+    ],
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "whitecurrant",
@@ -2405,7 +2418,9 @@
       "notes": "Pick when deep blue all the way through."
     },
     "flowerMonths": [
-      3
+      2,
+      3,
+      4
     ],
     "lookOutFor": [
       "Plant two varieties for pollination. Among the first fruits of the year."
@@ -2455,9 +2470,10 @@
         "colour": "#3a3a7a"
       }
     },
-    "source": "Check against: nursery label – haskap; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – honeyberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "hardy-kiwi",
@@ -2466,7 +2482,7 @@
     "category": "fruit",
     "conditions": {
       "light": "full-sun",
-      "soil": "Fertile, moisture-retentive",
+      "soil": "Fertile, moisture-retentive, acid to neutral",
       "moisture": "moderate",
       "hardiness": "Hardy; young shoots can be hurt by spring frost"
     },
@@ -2490,6 +2506,7 @@
       "notes": "Pick when soft; eat skin and all."
     },
     "flowerMonths": [
+      5,
       6
     ],
     "lookOutFor": [
@@ -2538,9 +2555,10 @@
         "colour": "#6a9a3a"
       }
     },
-    "source": "Check against: nursery label – kiwi berry; seed packet or nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – hardy kiwi (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "cape-gooseberry",
@@ -2551,7 +2569,7 @@
       "light": "full-sun",
       "soil": "Any, well-drained",
       "moisture": "moderate",
-      "hardiness": "Tender"
+      "hardiness": "Tender (down to 0 °C)"
     },
     "size": {
       "heightMm": 1000,
@@ -2637,14 +2655,18 @@
         "colour": "#f0b030"
       }
     },
-    "source": "Check against: RHS Grow Your Own – cape gooseberry; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – cape gooseberry (checked 23 Dec 2026)",
+    "verified": true,
     "userAdded": false,
     "flowerMonths": [
       6,
       7,
       8
-    ]
+    ],
+    "lookOutFor": [
+      "Only the ripe orange berries are edible; leaves, stems, husks and unripe green fruit are toxic."
+    ],
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "alpine-strawberry",
@@ -2849,9 +2871,10 @@
         "colour": "#e0402a"
       }
     },
-    "source": "Check against: RHS – japanese wineberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – Japanese wineberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "loganberry",
@@ -2950,9 +2973,10 @@
         "colour": "#a02a3a"
       }
     },
-    "source": "Check against: RHS – loganberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – loganberries (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "boysenberry",
@@ -3051,9 +3075,10 @@
         "colour": "#5a1a3a"
       }
     },
-    "source": "Check against: RHS – boysenberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – boysenberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "cranberry",
@@ -3080,11 +3105,13 @@
     "cropping": {
       "harvestMonths": [
         9,
-        10
+        10,
+        11
       ],
       "notes": "Pick when deep red."
     },
     "flowerMonths": [
+      5,
       6,
       7
     ],
@@ -3141,9 +3168,10 @@
         "colour": "#c01a2a"
       }
     },
-    "source": "Check against: RHS – cranberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – cranberries (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "lingonberry",
@@ -3232,9 +3260,10 @@
         "colour": "#c0202a"
       }
     },
-    "source": "Check against: RHS – lingonberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – lingonberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "bilberry",
@@ -3268,7 +3297,8 @@
     },
     "flowerMonths": [
       4,
-      5
+      5,
+      6
     ],
     "lookOutFor": [
       "The wild blueberry of moor and heath: acid soil only."
@@ -3327,9 +3357,10 @@
         "colour": "#2a2a5a"
       }
     },
-    "source": "Check against: RHS – bilberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – bilberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "elderberry",
@@ -3358,15 +3389,17 @@
     "cropping": {
       "harvestMonths": [
         6,
+        8,
         9
       ],
       "notes": "Flowers in June for cordial; berries in September, when they hang down black."
     },
     "flowerMonths": [
+      5,
       6
     ],
     "lookOutFor": [
-      "Cook the berries: raw, they upset the stomach. Strip them from the stalks with a fork."
+      "Only flowers and ripe cooked berries are edible; leaves, stems, bark and unripe berries are toxic. Strip berries from the stalks with a fork."
     ],
     "pests": [
       {
@@ -3408,9 +3441,10 @@
         "colour": "#2a1a2a"
       }
     },
-    "source": "Check against: RHS – elder; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – elder (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "sea-buckthorn",
@@ -3438,16 +3472,20 @@
     ],
     "cropping": {
       "harvestMonths": [
+        8,
         9,
         10
       ],
       "notes": "Cut whole sprigs and freeze them, then knock the berries off."
     },
     "flowerMonths": [
-      4
+      3,
+      4,
+      5
     ],
     "lookOutFor": [
-      "Male and female plants are separate: you need one male for up to six females."
+      "Male and female plants are separate: you need one male for up to six females.",
+      "Very thorny: wear thick gloves when pruning or picking."
     ],
     "companions": {
       "good": [],
@@ -3473,9 +3511,10 @@
         "colour": "#f08a20"
       }
     },
-    "source": "Check against: RHS – sea buckthorn; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – sea buckthorn (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "goji",
@@ -3557,9 +3596,10 @@
         "colour": "#e0302a"
       }
     },
-    "source": "Check against: RHS – goji berry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – goji berries (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "aronia",
@@ -3593,7 +3633,8 @@
       "notes": "Pick the black berries when fully dark."
     },
     "flowerMonths": [
-      5
+      5,
+      6
     ],
     "lookOutFor": [
       "Easy and pretty: white flowers, black berries and fiery autumn leaves."
@@ -3640,9 +3681,10 @@
         "colour": "#1a1a2a"
       }
     },
-    "source": "Check against: RHS – aronia; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – aronia (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "serviceberry",
@@ -3676,6 +3718,7 @@
       "notes": "Pick the dark berries before the birds do."
     },
     "flowerMonths": [
+      3,
       4
     ],
     "lookOutFor": [
@@ -3730,9 +3773,10 @@
         "colour": "#4a2a4a"
       }
     },
-    "source": "Check against: RHS – serviceberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – serviceberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "chilean-guava",
@@ -3757,6 +3801,7 @@
     ],
     "cropping": {
       "harvestMonths": [
+        9,
         10,
         11
       ],
@@ -3764,7 +3809,8 @@
     },
     "flowerMonths": [
       5,
-      6
+      6,
+      7
     ],
     "lookOutFor": [
       "Tastes of strawberry candyfloss. A sheltered spot or a pot."
@@ -3806,9 +3852,10 @@
         "colour": "#c0303a"
       }
     },
-    "source": "Check against: RHS – chilean guava; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – Chilean guava (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "worcesterberry",
@@ -3896,9 +3943,10 @@
         "colour": "#4a1a3a"
       }
     },
-    "source": "Check against: RHS – worcesterberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – worcesterberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "cornelian-cherry",
@@ -3927,11 +3975,13 @@
     "cropping": {
       "harvestMonths": [
         8,
-        9
+        9,
+        10
       ],
       "notes": "Pick when dark red and soft enough to fall."
     },
     "flowerMonths": [
+      1,
       2,
       3
     ],
@@ -3971,9 +4021,10 @@
         "colour": "#a01a2a"
       }
     },
-    "source": "Check against: RHS – cornelian cherry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – cornelian cherry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "hazelnut",
@@ -4009,10 +4060,12 @@
     },
     "flowerMonths": [
       1,
-      2
+      2,
+      3
     ],
     "lookOutFor": [
-      "Catkins in late winter feed the earliest bees. Grey squirrels take the nuts."
+      "Catkins in late winter feed the earliest bees. Grey squirrels take the nuts.",
+      "Plant two compatible varieties for cross-pollination."
     ],
     "companions": {
       "good": [],
@@ -4057,9 +4110,10 @@
         "colour": "#a07040"
       }
     },
-    "source": "Check against: RHS – hazel (cobnut); nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – cobnuts and hazelnuts (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "walnut",
@@ -4069,7 +4123,7 @@
     "conditions": {
       "light": "full-sun",
       "minSunHours": 6,
-      "soil": "Deep, fertile",
+      "soil": "Deep, fertile, neutral to alkaline",
       "moisture": "moderate",
       "hardiness": "Hardy"
     },
@@ -4094,6 +4148,7 @@
       "notes": "Green in June for pickling; ripe nuts when the husks split in autumn."
     },
     "flowerMonths": [
+      4,
       5
     ],
     "lookOutFor": [
@@ -4141,9 +4196,10 @@
         "colour": "#8a6a40"
       }
     },
-    "source": "Check against: RHS – walnut; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – walnuts (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "sweet-chestnut",
@@ -4153,7 +4209,7 @@
     "conditions": {
       "light": "full-sun",
       "minSunHours": 6,
-      "soil": "Acid, well-drained",
+      "soil": "Acid to neutral, well-drained",
       "moisture": "moderate",
       "hardiness": "Hardy"
     },
@@ -4226,9 +4282,10 @@
         "colour": "#7a4a2a"
       }
     },
-    "source": "Check against: RHS – sweet chestnut; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – sweet chestnut (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "almond",
@@ -4256,13 +4313,15 @@
     ],
     "cropping": {
       "harvestMonths": [
-        9
+        9,
+        10
       ],
       "notes": "Pick when the green husks split."
     },
     "flowerMonths": [
       2,
-      3
+      3,
+      4
     ],
     "lookOutFor": [
       "Flowers very early: a sheltered, sunny spot helps the blossom escape frost."
@@ -4321,9 +4380,10 @@
         "colour": "#a08a60"
       }
     },
-    "source": "Check against: RHS – almond; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – almond (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "cherry-plum",
@@ -4357,6 +4417,7 @@
       "notes": "Shake the branches and gather the small red or yellow plums."
     },
     "flowerMonths": [
+      2,
       3
     ],
     "lookOutFor": [
@@ -4404,9 +4465,10 @@
         "colour": "#d03a3a"
       }
     },
-    "source": "Check against: RHS – cherry plum; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – cherry plum (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "sloe",
@@ -4434,6 +4496,7 @@
     ],
     "cropping": {
       "harvestMonths": [
+        9,
         10,
         11
       ],
@@ -4479,9 +4542,10 @@
         "colour": "#2a2a4a"
       }
     },
-    "source": "Check against: RHS – sloe (blackthorn); nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – blackthorn (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "crab-apple",
@@ -4576,9 +4640,10 @@
         "colour": "#d04a2a"
       }
     },
-    "source": "Check against: RHS – crab apple; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – crab apple (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "asian-pear",
@@ -4670,9 +4735,10 @@
         "colour": "#c8a050"
       }
     },
-    "source": "Check against: RHS – asian pear; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – Asian pear (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "persimmon",
@@ -4684,7 +4750,7 @@
       "minSunHours": 7,
       "soil": "Fertile, well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy to about −15 °C"
+      "hardiness": "Hardy to about −10 °C"
     },
     "size": {
       "heightMm": 4000,
@@ -4753,9 +4819,10 @@
         "colour": "#e87020"
       }
     },
-    "source": "Check against: RHS – persimmon; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – persimmon (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "olive",
@@ -4789,7 +4856,8 @@
       6
     ],
     "lookOutFor": [
-      "A big pot on a sunny patio; move it against the house in hard frost."
+      "A big pot on a sunny patio; move it against the house in hard frost.",
+      "Raw olives are bitter and need curing before eating."
     ],
     "pests": [
       {
@@ -4841,9 +4909,10 @@
         "colour": "#3a4a2a"
       }
     },
-    "source": "Check against: RHS – olive; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – olives (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "lemon",
@@ -4951,9 +5020,10 @@
         "colour": "#f0d020"
       }
     },
-    "source": "Check against: RHS – lemon; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – citrus (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "kumquat",
@@ -5051,9 +5121,10 @@
         "colour": "#f08a20"
       }
     },
-    "source": "Check against: RHS – kumquat; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – kumquat (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "kiwi",
@@ -5078,12 +5149,14 @@
     ],
     "cropping": {
       "harvestMonths": [
+        9,
         10,
         11
       ],
       "notes": "Pick before the frosts and ripen indoors with an apple."
     },
     "flowerMonths": [
+      5,
       6
     ],
     "lookOutFor": [
@@ -5139,9 +5212,10 @@
         "colour": "#8a6a40"
       }
     },
-    "source": "Check against: RHS – kiwi fruit; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS Grow Your Own – kiwi fruit (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "passion-fruit",
@@ -5198,7 +5272,7 @@
     },
     "wintering": {
       "type": "protect",
-      "notes": "Keep frost-free over winter."
+      "notes": "Needs a heated greenhouse or conservatory over winter (minimum about 15 °C). Hand-pollinate under glass."
     },
     "lifePath": {
       "winter": "evergreen"
@@ -5245,9 +5319,10 @@
         "colour": "#5a2a4a"
       }
     },
-    "source": "Check against: RHS – passion fruit; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – passion fruit (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "pomegranate",
@@ -5259,7 +5334,7 @@
       "minSunHours": 8,
       "soil": "Free-draining",
       "moisture": "dry",
-      "hardiness": "Hardy to about −10 °C"
+      "hardiness": "Hardy to about −5 °C"
     },
     "size": {
       "heightMm": 2000,
@@ -5290,8 +5365,8 @@
       "avoid": []
     },
     "wintering": {
-      "type": "hardy",
-      "notes": "Protect in cold areas."
+      "type": "protect",
+      "notes": "Hardy in mild, coastal spots; protect with fleece or bring pots under cover in hard frost."
     },
     "feeding": {
       "need": "moderate",
@@ -5335,9 +5410,10 @@
         "colour": "#c02a2a"
       }
     },
-    "source": "Check against: RHS – pomegranate; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – pomegranate (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "loquat",
@@ -5368,6 +5444,7 @@
       "notes": "Fruit sets only after a mild winter, in sheltered gardens."
     },
     "flowerMonths": [
+      10,
       11,
       12
     ],
@@ -5421,9 +5498,10 @@
         "colour": "#f0a030"
       }
     },
-    "source": "Check against: RHS – loquat; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – loquat (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "feijoa",
@@ -5496,9 +5574,10 @@
         "colour": "#5a8a3a"
       }
     },
-    "source": "Check against: RHS – feijoa; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – feijoa (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "pawpaw",
@@ -5508,7 +5587,7 @@
     "conditions": {
       "light": "full-sun",
       "minSunHours": 6,
-      "soil": "Fertile, moist",
+      "soil": "Fertile, moist, acid to neutral",
       "moisture": "moist",
       "hardiness": "Hardy"
     },
@@ -5578,9 +5657,10 @@
         "colour": "#a0b050"
       }
     },
-    "source": "Check against: RHS – pawpaw; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – pawpaw (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "akebia",
@@ -5613,6 +5693,7 @@
       "notes": "Pick the sausage-shaped pods when they split."
     },
     "flowerMonths": [
+      3,
       4,
       5
     ],
@@ -5665,9 +5746,10 @@
         "colour": "#8a6ab0"
       }
     },
-    "source": "Check against: RHS – chocolate vine; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – chocolate vine (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "schisandra",
@@ -5693,13 +5775,15 @@
     ],
     "cropping": {
       "harvestMonths": [
+        8,
         9,
         10
       ],
       "notes": "Pick the red berry clusters."
     },
     "flowerMonths": [
-      5
+      5,
+      6
     ],
     "lookOutFor": [
       "A climber for a shady wall; you need a male and a female for berries."
@@ -5746,9 +5830,10 @@
         "colour": "#d02a2a"
       }
     },
-    "source": "Check against: RHS – schisandra; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – schisandra (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "salal",
@@ -5835,9 +5920,10 @@
         "colour": "#2a2a4a"
       }
     },
-    "source": "Check against: RHS – salal; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – salal (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "strawberry-tree",
@@ -5914,9 +6000,10 @@
         "colour": "#e0402a"
       }
     },
-    "source": "Check against: RHS – strawberry tree; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – strawberry tree (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "rowan",
@@ -5944,6 +6031,7 @@
     ],
     "cropping": {
       "harvestMonths": [
+        8,
         9,
         10
       ],
@@ -5954,7 +6042,8 @@
       6
     ],
     "lookOutFor": [
-      "A small tree for any garden: blossom, berries and autumn colour."
+      "A small tree for any garden: blossom, berries and autumn colour.",
+      "Raw berries can upset the stomach; cook thoroughly for jelly or leave them for birds."
     ],
     "companions": {
       "good": [],
@@ -5990,9 +6079,10 @@
         "colour": "#e03a1a"
       }
     },
-    "source": "Check against: RHS – rowan; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – rowan (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "mirabelle",
@@ -6026,7 +6116,8 @@
       "notes": "Pick the small golden plums when they’re soft and sweet."
     },
     "flowerMonths": [
-      4
+      4,
+      5
     ],
     "lookOutFor": [
       "Small, honey-sweet plums. Thin heavy crops so the branches don’t break."
@@ -6084,9 +6175,10 @@
         "colour": "#e8c030"
       }
     },
-    "source": "Check against: RHS – mirabelle plum; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – mirabelle plum (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "black-raspberry",
@@ -6179,9 +6271,10 @@
         "colour": "#2a1a2a"
       }
     },
-    "source": "Check against: RHS – black raspberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – black raspberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "white-mulberry",
@@ -6218,7 +6311,8 @@
       5
     ],
     "lookOutFor": [
-      "Quicker to fruit than black mulberry, with sweeter, milder berries."
+      "Quicker to fruit than black mulberry, with sweeter, milder berries.",
+      "Prune only in late autumn or early winter: it bleeds sap in spring."
     ],
     "pests": [
       {
@@ -6261,9 +6355,10 @@
         "colour": "#e8d8c0"
       }
     },
-    "source": "Check against: RHS – white mulberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – white mulberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "service-tree",
@@ -6297,7 +6392,8 @@
       "notes": "Pick and keep until they go soft and brown, like medlars."
     },
     "flowerMonths": [
-      5
+      5,
+      6
     ],
     "lookOutFor": [
       "A rare, long-lived tree, slow to fruit."
@@ -6344,9 +6440,10 @@
         "colour": "#c08a3a"
       }
     },
-    "source": "Check against: RHS – service tree; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – service tree (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "autumn-olive",
@@ -6419,9 +6516,10 @@
         "colour": "#c03a2a"
       }
     },
-    "source": "Check against: RHS – autumn olive; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – autumn olive (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "goumi",
@@ -6494,9 +6592,10 @@
         "colour": "#d03a2a"
       }
     },
-    "source": "Check against: RHS – goumi; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – goumi (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "chinese-dogwood",
@@ -6530,7 +6629,9 @@
       "notes": "Pick the strawberry-like fruits when soft."
     },
     "flowerMonths": [
-      6
+      5,
+      6,
+      7
     ],
     "lookOutFor": [
       "Grown mostly for its starry white flowers in June and red autumn leaves."
@@ -6567,9 +6668,10 @@
         "colour": "#e03a3a"
       }
     },
-    "source": "Check against: RHS – chinese dogwood; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – Chinese dogwood (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "ground-cherry",
@@ -6623,7 +6725,8 @@
       "from": "planting"
     },
     "lookOutFor": [
-      "Low and sprawling, earlier to crop than cape gooseberry."
+      "Low and sprawling, earlier to crop than cape gooseberry.",
+      "Only the ripe golden berries are edible; leaves, stems, husks and unripe green fruit are toxic."
     ],
     "germinationDays": [
       7,
@@ -6672,9 +6775,10 @@
         "colour": "#e8c040"
       }
     },
-    "source": "Check against: RHS – ground cherry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – ground cherry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "musk-strawberry",
@@ -6765,9 +6869,10 @@
         "colour": "#a01a2a"
       }
     },
-    "source": "Check against: RHS – musk strawberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – musk strawberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "evergreen-huckleberry",
@@ -6856,9 +6961,10 @@
         "colour": "#2a2a3a"
       }
     },
-    "source": "Check against: RHS – evergreen huckleberry; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – evergreen huckleberry (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "japanese-quince",
@@ -6896,7 +7002,8 @@
       4
     ],
     "lookOutFor": [
-      "Red or orange flowers on bare stems in early spring, then hard, scented fruit."
+      "Red or orange flowers on bare stems in early spring, then hard, scented fruit.",
+      "Too hard and tart raw; cook for jellies or fruit paste."
     ],
     "companions": {
       "good": [],
@@ -6941,9 +7048,10 @@
         "colour": "#e8d040"
       }
     },
-    "source": "Check against: RHS – japanese quince; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – Japanese quince (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "tamarillo",
@@ -7045,9 +7153,10 @@
         "colour": "#c02a2a"
       }
     },
-    "source": "Check against: RHS – tamarillo; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – tamarillo (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   },
   {
     "id": "filbert",
@@ -7083,7 +7192,8 @@
     },
     "flowerMonths": [
       1,
-      2
+      2,
+      3
     ],
     "lookOutFor": [
       "Like hazel, with the nut wrapped right inside a long husk. Plant two for a good crop."
@@ -7131,8 +7241,9 @@
         "colour": "#a07040"
       }
     },
-    "source": "Check against: RHS – filbert; nursery label",
-    "verified": false,
-    "userAdded": false
+    "source": "RHS – filbert (checked 23 Dec 2026)",
+    "verified": true,
+    "userAdded": false,
+    "lastChecked": "2026-12-23"
   }
 ]

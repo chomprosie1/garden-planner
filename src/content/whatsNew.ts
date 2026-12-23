@@ -17,6 +17,17 @@ export interface NewsEntry {
 
 export const WHATS_NEW: NewsEntry[] = [
   {
+    id: '2026-12-23-all-plants-checked',
+    date: '2026-12-23',
+    title: 'All 521 plants checked against RHS guides',
+    items: [
+      'Every remaining vegetable, herb, fruit, flower, shrub and weed (366 newly checked, 521 of 521 in total) has now been checked against RHS UK growing guides, with check dates and sources recorded.',
+      'All library plants now show directly in the main lists, with no entries left waiting under draft plants.',
+      'Updated flowering, sowing, harvest and hardiness notes across the library, plus clearer safety, skin-irritation and edibility warnings where needed.',
+    ],
+    tryIt: { label: 'Browse Plants', view: 'plants' },
+  },
+  {
     id: '2026-12-23-core-150-checked',
     date: '2026-12-23',
     title: 'All 150 core plants checked against RHS guides',

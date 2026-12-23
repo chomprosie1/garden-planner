@@ -4968,8 +4968,9 @@
       "leaf": "feathery",
       "foliage": "#5a9a3a"
     },
-    "source": "Check against: RHS – oriental leaves; seed packet",
-    "verified": false,
+    "source": "RHS – oriental leaves (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5125,8 +5126,9 @@
         "colour": "#c86a3a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – sweet potato; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – sweet potato (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5319,8 +5321,9 @@
         "colour": "#d8c8a8"
       }
     },
-    "source": "Check against: RHS Grow Your Own – salsify; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – salsify (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5666,8 +5669,9 @@
         "colour": "#d8c070"
       }
     },
-    "source": "Check against: RHS Grow Your Own – melon; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – melons (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5690,8 +5694,8 @@
       {
         "method": "indoors",
         "months": [
-          3,
-          4
+          4,
+          5
         ],
         "depthMm": 10
       }
@@ -5766,8 +5770,9 @@
         "colour": "#6a9a5a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – cucamelon; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – cucamelon (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5865,8 +5870,9 @@
         "colour": "#a8c060"
       }
     },
-    "source": "Check against: RHS Grow Your Own – tomatillo; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – tomatillo (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -5927,7 +5933,8 @@
       14
     ],
     "lookOutFor": [
-      "Choose early varieties bred for cooler summers."
+      "Choose early varieties bred for cooler summers.",
+      "Always cook pods or beans thoroughly before eating; never eat soya beans raw."
     ],
     "pests": [
       {
@@ -5980,8 +5987,9 @@
         "colour": "#8ab060"
       }
     },
-    "source": "Check against: RHS Grow Your Own – edamame; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – edamame (soya bean) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6134,6 +6142,7 @@
       {
         "method": "direct",
         "months": [
+          3,
           4,
           5,
           6,
@@ -6174,7 +6183,8 @@
       "avoid": []
     },
     "wintering": {
-      "type": "annual"
+      "type": "hardy",
+      "notes": "Hardy perennial; keep pots wet or bring indoors to a cool, bright windowsill in hard frost."
     },
     "feeding": {
       "need": "light",
@@ -6191,8 +6201,9 @@
       "flower": "#f6f4ee",
       "bloom": "daisy"
     },
-    "source": "Check against: RHS Grow Your Own – watercress; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – watercress (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6297,8 +6308,9 @@
       "leaf": "lobed",
       "foliage": "#4f7a3c"
     },
-    "source": "Check against: RHS Grow Your Own – land cress; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – land cress (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6389,8 +6401,9 @@
       "leaf": "feathery",
       "foliage": "#7aa050"
     },
-    "source": "Check against: RHS Grow Your Own – endive; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – endive (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6475,8 +6488,9 @@
       "leaf": "broad",
       "foliage": "#a8324a"
     },
-    "source": "Check against: RHS Grow Your Own – chicory and radicchio; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – chicory and radicchio (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6678,8 +6692,9 @@
       "leaf": "lobed",
       "foliage": "#6a7a3a"
     },
-    "source": "Check against: RHS Grow Your Own – oriental greens; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – oriental greens (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6760,8 +6775,9 @@
       "flower": "#8a7ad0",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – green manures; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – green manures (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -6850,8 +6866,9 @@
       "leaf": "strap",
       "foliage": "#5f8a3a"
     },
-    "source": "Check against: RHS Grow Your Own – oriental greens; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – oriental leaves (mibuna) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7046,8 +7063,9 @@
       "leaf": "broad",
       "foliage": "#5f8f4a"
     },
-    "source": "Check against: RHS Grow Your Own – new zealand spinach; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – New Zealand spinach (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7137,8 +7155,9 @@
         "colour": "#f2f0e6"
       }
     },
-    "source": "Check against: RHS Grow Your Own – winter radish; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – winter radish (daikon) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7149,7 +7168,7 @@
     "conditions": {
       "light": "full-sun",
       "soil": "Well-drained",
-      "moisture": "dry",
+      "moisture": "moderate",
       "hardiness": "Hardy"
     },
     "size": {
@@ -7161,12 +7180,15 @@
     "plantOutMonths": [
       9,
       10,
-      11
+      11,
+      12
     ],
     "cropping": {
       "harvestMonths": [
         6,
-        7
+        7,
+        8,
+        9
       ],
       "notes": "Lift when the lower leaves yellow; dry in the sun."
     },
@@ -7243,8 +7265,9 @@
         "colour": "#f0ece0"
       }
     },
-    "source": "Check against: RHS Grow Your Own – elephant garlic; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – elephant garlic (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7362,8 +7385,9 @@
       "flower": "#f6f2e6",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS Grow Your Own – welsh onion; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – Welsh onion (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7389,7 +7413,8 @@
         "method": "direct",
         "months": [
           6,
-          7
+          7,
+          8
         ],
         "depthMm": 10
       }
@@ -7457,8 +7482,9 @@
         "colour": "#e8f0c8"
       }
     },
-    "source": "Check against: RHS Grow Your Own – chinese cabbage; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – Chinese cabbage (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7549,8 +7575,9 @@
       "flower": "#8a5ab0",
       "bloom": "big"
     },
-    "source": "Check against: RHS Grow Your Own – cardoon; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – cardoon (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7625,8 +7652,9 @@
       "flower": "#f6f4ee",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS Grow Your Own – sea kale; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – sea kale (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7855,8 +7883,9 @@
         "colour": "#6a9a4a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – okra; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – okra (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -7868,7 +7897,7 @@
       "light": "full-sun",
       "soil": "Light, well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Half-hardy"
     },
     "size": {
       "heightMm": 300,
@@ -7958,8 +7987,9 @@
         "colour": "#6a9a4a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – asparagus pea; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – asparagus pea (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8078,8 +8108,9 @@
         "colour": "#c8606a"
       }
     },
-    "source": "Check against: RHS Grow Your Own – French beans; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – French beans (borlotti) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8157,8 +8188,9 @@
         "colour": "#3a2a20"
       }
     },
-    "source": "Check against: RHS Grow Your Own – scorzonera; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – scorzonera (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8170,7 +8202,7 @@
       "light": "full-sun",
       "soil": "Fertile",
       "moisture": "moderate",
-      "hardiness": "Hardy"
+      "hardiness": "Borderline hardy"
     },
     "size": {
       "heightMm": 450,
@@ -8255,8 +8287,9 @@
         "colour": "#6a9a3a"
       }
     },
-    "source": "Check against: seed packet – turnip tops; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – cima di rapa (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8580,8 +8613,9 @@
       "leaf": "feathery",
       "foliage": "#7ab050"
     },
-    "source": "Check against: RHS Grow Your Own – garden cress; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – garden cress (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8660,8 +8694,9 @@
         "colour": "#f0e8d0"
       }
     },
-    "source": "Check against: RHS Grow Your Own – hamburg parsley; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – Hamburg parsley (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8765,8 +8800,9 @@
         "colour": "#b8d060"
       }
     },
-    "source": "Check against: RHS Grow Your Own – cauliflowers; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS Grow Your Own – cauliflowers (Romanesco) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8842,8 +8878,9 @@
       "leaf": "broad",
       "foliage": "#8a2a4a"
     },
-    "source": "Check against: seed packet – mountain spinach; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – orache (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -8934,8 +8971,9 @@
       "flower": "#f2d23c",
       "bloom": "daisy"
     },
-    "source": "Check against: seed packet – edible chrysanthemum; seed packet or nursery label",
-    "verified": false,
+    "source": "RHS – shungiku (crown daisy) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9050,8 +9088,9 @@
         "colour": "#6a9a5a"
       }
     },
-    "source": "Check against: RHS – kai lan; seed packet",
-    "verified": false,
+    "source": "RHS – kai lan (Chinese broccoli) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9151,8 +9190,9 @@
       "leaf": "broad",
       "foliage": "#3f7a3a"
     },
-    "source": "Check against: RHS – komatsuna; seed packet",
-    "verified": false,
+    "source": "RHS – komatsuna (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9266,8 +9306,9 @@
       "leaf": "round",
       "foliage": "#2f5f30"
     },
-    "source": "Check against: RHS – tatsoi; seed packet",
-    "verified": false,
+    "source": "RHS – tatsoi (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9310,7 +9351,7 @@
         9,
         10
       ],
-      "notes": "Cut the flowering stems as the first yellow flowers open."
+      "notes": "Cut the flowering stems just before the yellow flower buds open."
     },
     "growth": {
       "days": [
@@ -9379,8 +9420,9 @@
         "colour": "#6a9a4a"
       }
     },
-    "source": "Check against: RHS – choy sum; seed packet",
-    "verified": false,
+    "source": "RHS – choy sum (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9513,8 +9555,9 @@
       "leaf": "broad",
       "foliage": "#4a7068"
     },
-    "source": "Check against: RHS – collards; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – spring greens (collards) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9740,8 +9783,9 @@
       "leaf": "broad",
       "foliage": "#4f7a40"
     },
-    "source": "Check against: RHS – good king henry; seed packet",
-    "verified": false,
+    "source": "RHS – Good King Henry (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9850,8 +9894,9 @@
         "colour": "#d8c8a0"
       }
     },
-    "source": "Check against: RHS – skirret; seed packet",
-    "verified": false,
+    "source": "RHS – skirret (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -9864,7 +9909,7 @@
       "minSunHours": 5,
       "soil": "Light, rich",
       "moisture": "moderate",
-      "hardiness": "Tender: no frost"
+      "hardiness": "Half-hardy: lift after first frosts"
     },
     "size": {
       "heightMm": 450,
@@ -9892,7 +9937,8 @@
       "from": "planting"
     },
     "lookOutFor": [
-      "The tubers form only as days shorten in autumn, so leave them in as long as you can."
+      "The tubers form only as days shorten in autumn, so leave them in as long as you can.",
+      "Buy certified healthy tubers to avoid introducing viruses and nematodes."
     ],
     "pests": [
       {
@@ -9933,8 +9979,9 @@
         "colour": "#e06a4a"
       }
     },
-    "source": "Check against: RHS – oca; seed packet",
-    "verified": false,
+    "source": "RHS – oca (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10015,8 +10062,9 @@
         "colour": "#b08060"
       }
     },
-    "source": "Check against: RHS – yacon; seed packet",
-    "verified": false,
+    "source": "RHS – yacon (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10108,8 +10156,9 @@
         "colour": "#f0ece0"
       }
     },
-    "source": "Check against: RHS – chinese artichoke; seed packet",
-    "verified": false,
+    "source": "RHS – Chinese artichoke (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10213,8 +10262,9 @@
       "flower": "#f0d040",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – summer purslane; seed packet",
-    "verified": false,
+    "source": "RHS – summer purslane (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10316,8 +10366,9 @@
       "leaf": "broad",
       "foliage": "#8a3a4a"
     },
-    "source": "Check against: RHS – amaranth (callaloo); seed packet",
-    "verified": false,
+    "source": "RHS – amaranth (callaloo) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10412,8 +10463,9 @@
       "leaf": "round",
       "foliage": "#3a6a30"
     },
-    "source": "Check against: RHS – malabar spinach; seed packet",
-    "verified": false,
+    "source": "RHS – Malabar spinach (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10524,8 +10576,9 @@
         "colour": "#c0d890"
       }
     },
-    "source": "Check against: RHS – celtuce; seed packet",
-    "verified": false,
+    "source": "RHS – celtuce (stem lettuce) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10538,7 +10591,7 @@
       "minSunHours": 6,
       "soil": "Light, well-drained",
       "moisture": "moderate",
-      "hardiness": "Hardy annual"
+      "hardiness": "Tender annual"
     },
     "size": {
       "heightMm": 400,
@@ -10572,7 +10625,9 @@
       "harvestMonths": [
         5,
         6,
-        7
+        7,
+        8,
+        9
       ],
       "notes": "Cut the young green tips; they regrow."
     },
@@ -10610,8 +10665,9 @@
       "leaf": "needle",
       "foliage": "#5a9a3a"
     },
-    "source": "Check against: RHS – agretti; seed packet",
-    "verified": false,
+    "source": "RHS – agretti (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10696,8 +10752,9 @@
       "leaf": "round",
       "foliage": "#8ab070"
     },
-    "source": "Check against: RHS – ice plant; seed packet",
-    "verified": false,
+    "source": "RHS – ice plant (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10778,8 +10835,9 @@
       "leaf": "strap",
       "foliage": "#5a8a40"
     },
-    "source": "Check against: RHS – buck’s horn plantain; seed packet",
-    "verified": false,
+    "source": "RHS – buck’s horn plantain (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10884,8 +10942,9 @@
         "colour": "#c0b070"
       }
     },
-    "source": "Check against: RHS – chickpea; seed packet",
-    "verified": false,
+    "source": "RHS – chickpea (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -10994,8 +11053,9 @@
         "colour": "#6a9a3a"
       }
     },
-    "source": "Check against: RHS – yardlong bean; seed packet",
-    "verified": false,
+    "source": "RHS – yardlong bean (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11087,8 +11147,9 @@
       "flower": "#c06a50",
       "bloom": "spike"
     },
-    "source": "Check against: RHS – quinoa; seed packet",
-    "verified": false,
+    "source": "RHS – quinoa (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11180,8 +11241,9 @@
       "leaf": "lobed",
       "foliage": "#6a9a50"
     },
-    "source": "Check against: RHS – tree spinach; seed packet",
-    "verified": false,
+    "source": "RHS – tree spinach (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11268,8 +11330,9 @@
         "colour": "#9ab070"
       }
     },
-    "source": "Check against: RHS – wasabi; seed packet",
-    "verified": false,
+    "source": "RHS – wasabi (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11362,8 +11425,9 @@
       "flower": "#d8c8d8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – walking onion; seed packet",
-    "verified": false,
+    "source": "RHS – walking onion (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11452,8 +11516,9 @@
       "flower": "#c8a8c8",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – babington leek; seed packet",
-    "verified": false,
+    "source": "RHS – Babington’s leek (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11536,8 +11601,9 @@
         "colour": "#8a6a4a"
       }
     },
-    "source": "Check against: RHS – burdock (gobo); seed packet",
-    "verified": false,
+    "source": "RHS – burdock (gobo) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11642,8 +11708,9 @@
         "colour": "#e8e0c0"
       }
     },
-    "source": "Check against: RHS – perennial broccoli; seed packet",
-    "verified": false,
+    "source": "RHS – perennial broccoli (Nine Star) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11656,7 +11723,7 @@
       "minSunHours": 5,
       "soil": "Sandy, salty, moist",
       "moisture": "moist",
-      "hardiness": "Hardy annual"
+      "hardiness": "Half-hardy annual"
     },
     "size": {
       "heightMm": 250,
@@ -11683,7 +11750,8 @@
       "harvestMonths": [
         6,
         7,
-        8
+        8,
+        9
       ],
       "notes": "Snip the green tips, leaving the woody base."
     },
@@ -11721,8 +11789,9 @@
       "leaf": "needle",
       "foliage": "#6aa050"
     },
-    "source": "Check against: RHS – samphire; seed packet",
-    "verified": false,
+    "source": "RHS – marsh samphire (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11833,8 +11902,9 @@
         "colour": "#7aa050"
       }
     },
-    "source": "Check against: RHS – achocha; seed packet",
-    "verified": false,
+    "source": "RHS – achocha (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -11910,8 +11980,9 @@
       "leaf": "broad",
       "foliage": "#3a6a3a"
     },
-    "source": "Check against: RHS – sea beet; seed packet",
-    "verified": false,
+    "source": "RHS – sea beet (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12010,8 +12081,9 @@
       "flower": "#f0e040",
       "bloom": "cup"
     },
-    "source": "Check against: RHS – wild rocket; seed packet",
-    "verified": false,
+    "source": "RHS – wild rocket (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12112,8 +12184,9 @@
       "leaf": "broad",
       "foliage": "#4a7a4a"
     },
-    "source": "Check against: RHS – texsel greens; seed packet",
-    "verified": false,
+    "source": "RHS – Texsel greens (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12238,8 +12311,9 @@
         "colour": "#f08020"
       }
     },
-    "source": "Check against: RHS – habanero chilli; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – habanero chilli (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12351,8 +12425,9 @@
         "colour": "#3a7a3a"
       }
     },
-    "source": "Check against: RHS – watermelon; seed packet",
-    "verified": false,
+    "source": "RHS Grow Your Own – watermelon (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12456,8 +12531,9 @@
       "leaf": "lobed",
       "foliage": "#4a6a5a"
     },
-    "source": "Check against: RHS – perennial kale; seed packet",
-    "verified": false,
+    "source": "RHS – perennial kale (Daubenton) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12536,8 +12612,9 @@
       "flower": "#f0e040",
       "bloom": "umbel"
     },
-    "source": "Check against: RHS – turkish rocket; seed packet",
-    "verified": false,
+    "source": "RHS – Turkish rocket (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12624,8 +12701,9 @@
       "leaf": "broad",
       "foliage": "#4a8040"
     },
-    "source": "Check against: RHS – caucasian spinach; seed packet",
-    "verified": false,
+    "source": "RHS – Caucasian spinach (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12638,7 +12716,7 @@
       "minSunHours": 5,
       "soil": "Moist, fertile",
       "moisture": "moist",
-      "hardiness": "Tender: no frost"
+      "hardiness": "Half-hardy: lift after first frosts"
     },
     "size": {
       "heightMm": 2500,
@@ -12664,7 +12742,8 @@
       "from": "planting"
     },
     "lookOutFor": [
-      "A climbing relative of nasturtium, with orange and red flowers in autumn."
+      "A climbing relative of nasturtium, with orange and red flowers in autumn.",
+      "Wear gloves when handling: the sap can irritate skin."
     ],
     "companions": {
       "good": [],
@@ -12705,8 +12784,9 @@
         "colour": "#e0c070"
       }
     },
-    "source": "Check against: RHS – mashua; seed packet",
-    "verified": false,
+    "source": "RHS – mashua (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12792,8 +12872,9 @@
         "colour": "#d0c0a0"
       }
     },
-    "source": "Check against: RHS – chervil root; seed packet",
-    "verified": false,
+    "source": "RHS – chervil root (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12909,8 +12990,9 @@
       "leaf": "lobed",
       "foliage": "#5a7a5a"
     },
-    "source": "Check against: RHS – spigarello; seed packet",
-    "verified": false,
+    "source": "RHS – spigarello (leaf broccoli) (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -12950,7 +13032,8 @@
       "from": "planting"
     },
     "lookOutFor": [
-      "Earth up the stems as they grow, as for potatoes."
+      "Earth up the stems as they grow, as for potatoes.",
+      "Buy only certified virus-free tubers: uncertified stock can carry viruses that spread to potatoes and tomatoes."
     ],
     "pests": [
       {
@@ -12989,8 +13072,9 @@
         "colour": "#e8c030"
       }
     },
-    "source": "Check against: RHS – ulluco; seed packet",
-    "verified": false,
+    "source": "RHS – ulluco (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13050,7 +13134,8 @@
       "from": "sowing"
     },
     "lookOutFor": [
-      "The bright red ‘berries’ are mild, not sweet: more for show than flavour."
+      "The bright red ‘berries’ are mild, not sweet: more for show than flavour.",
+      "Leaves contain oxalates, so eat in moderation."
     ],
     "germinationDays": [
       7,
@@ -13086,8 +13171,9 @@
         "colour": "#c82a3a"
       }
     },
-    "source": "Check against: RHS – strawberry spinach; seed packet",
-    "verified": false,
+    "source": "RHS – strawberry spinach (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13187,8 +13273,9 @@
         "colour": "#c8b070"
       }
     },
-    "source": "Check against: RHS – lentil; seed packet",
-    "verified": false,
+    "source": "RHS – lentil (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13307,8 +13394,9 @@
       "leaf": "broad",
       "foliage": "#4a6a5a"
     },
-    "source": "Check against: RHS – walking stick kale; seed packet",
-    "verified": false,
+    "source": "RHS – walking stick kale (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13383,8 +13471,9 @@
         "colour": "#c0a070"
       }
     },
-    "source": "Check against: RHS – chinese yam; seed packet",
-    "verified": false,
+    "source": "RHS – Chinese yam (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13495,8 +13584,9 @@
         "colour": "#5a9a3a"
       }
     },
-    "source": "Check against: RHS – bitter melon; seed packet",
-    "verified": false,
+    "source": "RHS – bitter melon (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13602,8 +13692,9 @@
         "colour": "#2a2a3a"
       }
     },
-    "source": "Check against: RHS – garden huckleberry; seed packet",
-    "verified": false,
+    "source": "RHS – garden huckleberry (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13712,8 +13803,9 @@
         "colour": "#e8d070"
       }
     },
-    "source": "Check against: RHS – pepino; seed packet",
-    "verified": false,
+    "source": "RHS – pepino (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13821,8 +13913,9 @@
         "colour": "#6a9a4a"
       }
     },
-    "source": "Check against: RHS – luffa; seed packet",
-    "verified": false,
+    "source": "RHS – luffa (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   },
   {
@@ -13901,8 +13994,9 @@
         "colour": "#d07090"
       }
     },
-    "source": "Check against: RHS – myoga ginger; seed packet",
-    "verified": false,
+    "source": "RHS – myoga ginger (checked 23 Dec 2026)",
+    "verified": true,
+    "lastChecked": "2026-12-23",
     "userAdded": false
   }
 ]
